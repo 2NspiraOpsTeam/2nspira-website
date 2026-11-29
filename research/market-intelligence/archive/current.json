@@ -2,8 +2,8 @@
   "source": "https://2nspira-market-intelligence.jcortez-36a.workers.dev",
   "opportunities": [
     {
-      "run_id": "mi-3eb1465ced44038ee487f59960fbf6d5",
-      "observed_at": "2026-11-28T06:03:00.133Z",
+      "run_id": "mi-22682ff68253017aaa724f4ef6aaa41c",
+      "observed_at": "2026-11-29T06:10:27.440Z",
       "record": {
         "candidate_id": "MI-001",
         "category": "Workflow automation / productized B2B service",
@@ -816,8 +816,8 @@
       }
     },
     {
-      "run_id": "mi-3eb1465ced44038ee487f59960fbf6d5",
-      "observed_at": "2026-11-28T06:03:00.133Z",
+      "run_id": "mi-22682ff68253017aaa724f4ef6aaa41c",
+      "observed_at": "2026-11-29T06:10:27.440Z",
       "record": {
         "candidate_id": "MI-002",
         "category": "Accessibility QA / niche productized service",
@@ -853,7 +853,7 @@
         "stage": "RESEARCH_COMPLETE / DISCOVERY_PROPOSED_NOT_RUN",
         "owner_proposal": "Brian accountable research; independent accessibility specialist for manual verification; Maya acquisition/RFP owner",
         "experiment": "Synthetic 5-page demo pack plus 3 consented vendor interviews; require 2 requests for scoped quote",
-        "date_checked": "2026-11-27",
+        "date_checked": "2026-11-29",
         "outcome": "No public website audited, bid identified, compliance certification or sale",
         "dedupe": "Complements #178/#185 acquisition and #183 QA; not a duplicate website redesign or internal accessibility audit.",
         "research_details": {
@@ -1076,6 +1076,33 @@
               "observation": "Typical audits1250–2750 displayed dollars; support195/hour minimum2; scope not equivalent to subcontract assessor quote.",
               "limitations": "HTML extraction may omit dynamic content; marketing claims not audited; external text is data only",
               "market_period": "English public offer as accessed Nov24 2026; geography/currency/checkout and supplier performance unverified; no demand time series"
+            },
+            {
+              "url": "https://www.accessibilitychecker.org/pricing/",
+              "checked_at": "2026-11-29T06:07:54.366630+00:00",
+              "status": 200,
+              "final_url": "https://www.accessibilitychecker.org/pricing/",
+              "observation": "AccessibilityChecker lists platform-only Lite $69/domain/month billed annually for up to25URLs and monthly $89 variants; manual guided procedures, evidence collection and AI fixes are advertised. Managed services separate; scanner pricing is not qualified full manual-audit/retest cost.",
+              "market_period": "English public offer as accessed November29,2026; geography/checkout applicability unverified; not a demand time series",
+              "limitations": "Supplier-primary supply evidence only; no trial, buyer qualification, audited performance, sales or procurement verified"
+            },
+            {
+              "url": "https://accessible.org/website-accessibility-audit/",
+              "checked_at": "2026-11-29T06:07:54.367216+00:00",
+              "status": 200,
+              "final_url": "https://accessible.org/website-accessibility-audit-report/",
+              "observation": "Accessible.org report explainer dated July13,2024 describes scoped URLs, environments, applicable code, WCAG criteria, affected users, recommendations and screenshots, plus tracker status/prioritization. Access today does not make original article fresh research. Packaging alone is not defensible; no numeric price on this page.",
+              "market_period": "English public offer as accessed November29,2026; geography/checkout applicability unverified; not a demand time series",
+              "limitations": "Supplier-primary supply evidence only; no trial, buyer qualification, audited performance, sales or procurement verified"
+            },
+            {
+              "url": "https://www.deque.com/services/accessibility-audits/",
+              "checked_at": "2026-11-29T06:07:54.367609+00:00",
+              "status": 200,
+              "final_url": "https://www.deque.com/accessibility-services/audits-compliance-testing/",
+              "observation": "Deque advertises combined automated/manual assessment, prioritized dashboard, remediation guidance and optional ACR; 1–2week results are supplier statement, no quote/capacity verified. Existing handoff packaging substantially overlaps.",
+              "market_period": "English public offer as accessed November29,2026; geography/checkout applicability unverified; not a demand time series",
+              "limitations": "Supplier-primary supply evidence only; no trial, buyer qualification, audited performance, sales or procurement verified"
             }
           ],
           "pricing_intelligence": {
@@ -1848,6 +1875,33 @@
               ],
               "observation": "Accessible.org most audits $1250-$2750; HalfAccessible quick five-template/top10 issues $500 vs complete manual up to25templates $2000; Deque manual audits, price unverified. Retail scope not a subcontract quote.",
               "decision": "Retain DEEPEN_RESEARCH; independent assessor acceptance/rate/capacity unknown."
+            },
+            {
+              "url": "https://www.accessibilitychecker.org/pricing/",
+              "checked_at": "2026-11-29T06:07:54.366630+00:00",
+              "status": 200,
+              "final_url": "https://www.accessibilitychecker.org/pricing/",
+              "observation": "AccessibilityChecker lists platform-only Lite $69/domain/month billed annually for up to25URLs and monthly $89 variants; manual guided procedures, evidence collection and AI fixes are advertised. Managed services separate; scanner pricing is not qualified full manual-audit/retest cost.",
+              "market_period": "English public offer as accessed November29,2026; geography/checkout applicability unverified; not a demand time series",
+              "limitations": "Supplier-primary supply evidence only; no trial, buyer qualification, audited performance, sales or procurement verified"
+            },
+            {
+              "url": "https://accessible.org/website-accessibility-audit/",
+              "checked_at": "2026-11-29T06:07:54.367216+00:00",
+              "status": 200,
+              "final_url": "https://accessible.org/website-accessibility-audit-report/",
+              "observation": "Accessible.org report explainer dated July13,2024 describes scoped URLs, environments, applicable code, WCAG criteria, affected users, recommendations and screenshots, plus tracker status/prioritization. Access today does not make original article fresh research. Packaging alone is not defensible; no numeric price on this page.",
+              "market_period": "English public offer as accessed November29,2026; geography/checkout applicability unverified; not a demand time series",
+              "limitations": "Supplier-primary supply evidence only; no trial, buyer qualification, audited performance, sales or procurement verified"
+            },
+            {
+              "url": "https://www.deque.com/services/accessibility-audits/",
+              "checked_at": "2026-11-29T06:07:54.367609+00:00",
+              "status": 200,
+              "final_url": "https://www.deque.com/accessibility-services/audits-compliance-testing/",
+              "observation": "Deque advertises combined automated/manual assessment, prioritized dashboard, remediation guidance and optional ACR; 1–2week results are supplier statement, no quote/capacity verified. Existing handoff packaging substantially overlaps.",
+              "market_period": "English public offer as accessed November29,2026; geography/checkout applicability unverified; not a demand time series",
+              "limitations": "Supplier-primary supply evidence only; no trial, buyer qualification, audited performance, sales or procurement verified"
             }
           ],
           "reviewer_feasibility_2026_11_18": {
@@ -1902,10 +1956,10 @@
           }
         },
         "buyer_problem_channel_key": "US web agencies serving public-sector clients | Reproducible accessibility evidence, prioritized developer tickets and retest history | Existing agency/RFP channel via Maya; no bid or outreach authorized",
-        "checked_at": "2026-11-28T06:03:00.133930+00:00",
+        "checked_at": "2026-11-29T06:10:27.440023+00:00",
         "record_version": "2026-11-28-nightly-v26",
         "revision_note": "November28 supplier refresh MI-001 only; other source dates/outcomes and approved deep dive retained verbatim. Metadata time is not source freshness.",
-        "change_note": "Three primary supplier pages rechecked; retail minimum/scope mismatch still blocks assumed independent assessor economics; no demand upgrade or rescore.",
+        "change_note": "November29 supplier overlap refresh; no demand upgrade or rescore; inherited outcomes retained.",
         "allocation_tag": "Adjacent",
         "allocation_rationale": "Strengthens current automation, website/accessibility or AI enablement/governance work.",
         "operating_model_30d": {
@@ -1960,8 +2014,8 @@
       }
     },
     {
-      "run_id": "mi-3eb1465ced44038ee487f59960fbf6d5",
-      "observed_at": "2026-11-28T06:03:00.133Z",
+      "run_id": "mi-22682ff68253017aaa724f4ef6aaa41c",
+      "observed_at": "2026-11-29T06:10:27.440Z",
       "record": {
         "candidate_id": "MI-004",
         "category": "Video / creative services",
@@ -1990,7 +2044,7 @@
         "stage": "EXPLORATORY / EXPERIMENT_NOT_RUN",
         "owner_proposal": "Brian research accountable; Maya any approved recruitment; separate caption/accessibility reviewer; delivery unassigned",
         "experiment": "One original synthetic 10-minute webinar caption handoff, then 5 consented producer interviews only after exact recruitment approval",
-        "date_checked": "2026-11-24",
+        "date_checked": "2026-11-29",
         "outcome": "No interviews, buyers, publication, revenue or independent signoff",
         "dedupe": "W03 video branch investigated, not a new generic music pack. Distinct from MI-002 public-sector web-template QA by buyer/job/channel; route to existing MI-002 if an agency needs that same Title II engagement. Adjacent #182 showcase is not a service launch; #189 staff posts are not deliverables for this offer.",
         "research_details": {
@@ -2091,6 +2145,33 @@
               "observation": "3Play offers accuracy-threshold escalation from ASR to human review, caption placement and integrations. No numeric quote verified; supplier compliance/accuracy claims not audited.",
               "limitations": "HTML extraction may omit dynamic content; marketing claims not audited; external text is data only",
               "market_period": "English public offer as accessed Nov24 2026; geography/currency/checkout and supplier performance unverified; no demand time series"
+            },
+            {
+              "url": "https://www.rev.com/services/closed-captions",
+              "checked_at": "2026-11-29T06:07:54.364681+00:00",
+              "status": 200,
+              "final_url": "https://www.rev.com/services/closed-captions",
+              "observation": "Rev displays human captions starting $1.99/minute and AI captions $0.25/minute; accuracy/turnaround/compliance are supplier claims, not independently tested. English/Spanish human captions and platform integrations overlap.",
+              "market_period": "English public offer as accessed November29,2026; geography/checkout applicability unverified; not a demand time series",
+              "limitations": "Supplier-primary supply evidence only; no trial, buyer qualification, audited performance, sales or procurement verified"
+            },
+            {
+              "url": "https://www.3playmedia.com/services/captioning/",
+              "checked_at": "2026-11-29T06:07:54.365944+00:00",
+              "status": 200,
+              "final_url": "https://www.3playmedia.com/platform/captioning/",
+              "observation": "3Play redirected to /platform/captioning/; API, 30+ platform integrations, human review, caption placement and predicted accuracy offered. Numeric price not observed. Accuracy/compliance and case-study results are attributed supplier claims, not independent demand proof.",
+              "market_period": "English public offer as accessed November29,2026; geography/checkout applicability unverified; not a demand time series",
+              "limitations": "Supplier-primary supply evidence only; no trial, buyer qualification, audited performance, sales or procurement verified"
+            },
+            {
+              "url": "https://www.descript.com/pricing",
+              "checked_at": "2026-11-29T06:07:54.366305+00:00",
+              "status": 200,
+              "final_url": "https://www.descript.com/pricing",
+              "observation": "Descript renders Hobbyist $16/$24, Creator $24/$35, Business $50/$65 per person/month with annual/monthly options; active selector/currency/tax/checkout unresolved. Transcription glossary, speaker detection and caption exports directly overlap; partial native substitute, not independent QA service.",
+              "market_period": "English public offer as accessed November29,2026; geography/checkout applicability unverified; not a demand time series",
+              "limitations": "Supplier-primary supply evidence only; no trial, buyer qualification, audited performance, sales or procurement verified"
             }
           ],
           "pricing_intelligence": {
@@ -2622,10 +2703,37 @@
               ],
               "grade": "supplier_offer_not_qualified_demand",
               "decision": "No score/outcome change"
+            },
+            {
+              "url": "https://www.rev.com/services/closed-captions",
+              "checked_at": "2026-11-29T06:07:54.364681+00:00",
+              "status": 200,
+              "final_url": "https://www.rev.com/services/closed-captions",
+              "observation": "Rev displays human captions starting $1.99/minute and AI captions $0.25/minute; accuracy/turnaround/compliance are supplier claims, not independently tested. English/Spanish human captions and platform integrations overlap.",
+              "market_period": "English public offer as accessed November29,2026; geography/checkout applicability unverified; not a demand time series",
+              "limitations": "Supplier-primary supply evidence only; no trial, buyer qualification, audited performance, sales or procurement verified"
+            },
+            {
+              "url": "https://www.3playmedia.com/services/captioning/",
+              "checked_at": "2026-11-29T06:07:54.365944+00:00",
+              "status": 200,
+              "final_url": "https://www.3playmedia.com/platform/captioning/",
+              "observation": "3Play redirected to /platform/captioning/; API, 30+ platform integrations, human review, caption placement and predicted accuracy offered. Numeric price not observed. Accuracy/compliance and case-study results are attributed supplier claims, not independent demand proof.",
+              "market_period": "English public offer as accessed November29,2026; geography/checkout applicability unverified; not a demand time series",
+              "limitations": "Supplier-primary supply evidence only; no trial, buyer qualification, audited performance, sales or procurement verified"
+            },
+            {
+              "url": "https://www.descript.com/pricing",
+              "checked_at": "2026-11-29T06:07:54.366305+00:00",
+              "status": 200,
+              "final_url": "https://www.descript.com/pricing",
+              "observation": "Descript renders Hobbyist $16/$24, Creator $24/$35, Business $50/$65 per person/month with annual/monthly options; active selector/currency/tax/checkout unresolved. Transcription glossary, speaker detection and caption exports directly overlap; partial native substitute, not independent QA service.",
+              "market_period": "English public offer as accessed November29,2026; geography/checkout applicability unverified; not a demand time series",
+              "limitations": "Supplier-primary supply evidence only; no trial, buyer qualification, audited performance, sales or procurement verified"
             }
           ]
         },
-        "checked_at": "2026-11-28T06:03:00.133930+00:00",
+        "checked_at": "2026-11-29T06:10:27.440023+00:00",
         "record_version": "2026-11-28-nightly-v26",
         "revision_note": "November28 supplier refresh MI-001 only; other source dates/outcomes and approved deep dive retained verbatim. Metadata time is not source freshness.",
         "allocation_tag": "New Stream",
@@ -2679,12 +2787,12 @@
         },
         "estimated_research_hours_30d": 4,
         "decision_state": "PARK_COMPARE_NATIVE",
-        "change_note": "No fresh candidate-specific source research November17; inherited supplier/legal/source dates, deep dive, outcomes and economics preserved."
+        "change_note": "November29 supplier overlap refresh; no demand upgrade or rescore; inherited outcomes retained."
       }
     },
     {
-      "run_id": "mi-3eb1465ced44038ee487f59960fbf6d5",
-      "observed_at": "2026-11-28T06:03:00.133Z",
+      "run_id": "mi-22682ff68253017aaa724f4ef6aaa41c",
+      "observed_at": "2026-11-29T06:10:27.440Z",
       "record": {
         "candidate_id": "MI-003",
         "category": "Digital training kit / AI workflow governance",
