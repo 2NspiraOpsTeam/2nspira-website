@@ -50,3 +50,30 @@
 @media(hover:hover) and (prefers-reduced-motion:no-preference) { .offer:hover .offerImage { transform:scale(1.035); } }
 @media(prefers-reduced-motion:reduce) { .offerImage { transition:none; } }
 @media(max-width:767px) { .offerVisual { height:220px; } .pathwayImage img { height:220px; } }
+
+/* Page-local accents reuse ServiceEffects/CatalogEffects: once-only entrances,
+   progressive enhancement, and no extra observers or animation library. */
+.offer { position:relative; }
+.fitBand { background:radial-gradient(ellipse at top right,#e3eff3,transparent 60%),#f5f6f3; border-block:1px solid #d4dfe3; }
+.exampleCard { position:relative; overflow:hidden; background:linear-gradient(145deg,#fff,#f4f8fa); }
+.exampleCard:nth-child(2) { background:linear-gradient(145deg,#fff,#eef5f1); }
+.exampleCard:nth-child(3) { background:linear-gradient(145deg,#fff,#f1f0f7); }
+.exampleCard .exampleIcon { margin-bottom:1rem; }
+.exampleCard [data-service-rule] { transform:scaleX(.2); }
+.buyerQuestions details[open] { background:#edf5f8; border-radius:12px; padding-inline:12px; }
+.buyerQuestions details[open] > summary { color:#225d7a; }
+.conversationPanel { position:relative; isolation:isolate; overflow:hidden; border:1px solid #54788d; background:radial-gradient(ellipse at 100% 0,#234e65,transparent 65%),#152a3a; }
+.conversationPanel a { position:relative; }
+@media (prefers-reduced-motion:no-preference) {
+  .choice > svg { transition:transform 220ms ease; }
+  .choice:focus-visible > svg { transform:translateX(3px); }
+  .conversationPanel a { transition:transform 220ms ease,box-shadow 220ms ease; }
+  .conversationPanel a:focus-visible { box-shadow:0 0 0 5px #b6d8ed33; }
+  @media (hover:hover) and (pointer:fine) {
+    .choice:hover > svg { transform:translateX(3px); }
+    .conversationPanel a:hover { transform:translateY(-2px); box-shadow:0 8px 20px #0002; }
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .choice > svg, .conversationPanel a { transition:none; transform:none; }
+}
