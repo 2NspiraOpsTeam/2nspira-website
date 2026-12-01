@@ -16,7 +16,7 @@
 .choice > svg { margin-left:auto; flex-shrink:0; }
 .choice:hover { background:#edf5f8; border-color:#6594ac; }
 .choice:focus-visible, .scopeDetails > summary:focus-visible { outline:2px solid #176c96; outline-offset:4px; }
-.offer { display:flex; flex-direction:column; overflow:hidden; scroll-margin-top:112px; transition:box-shadow .25s, border-color .25s; }
+.offer { display:flex; flex-direction:column; overflow:hidden; scroll-margin-top:112px; transition:transform .25s, box-shadow .25s, border-color .25s; }
 .offer:hover, .offer:target { border-color:#8eafc0; box-shadow:0 12px 32px #173a5010; }
 .offerVisual { position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:190px; isolation:isolate; overflow:hidden; background:radial-gradient(ellipse at 50% 20%,#e0f1f6,transparent 70%),#f1f5f6; color:#225d7a; gap:20px; }
 .offer:nth-child(2) .offerVisual { background:radial-gradient(ellipse at 50% 20%,#e0eceb,transparent 70%),#f2f6f3; color:#35675c; }
@@ -70,10 +70,11 @@
   .conversationPanel a { transition:transform 220ms ease,box-shadow 220ms ease; }
   .conversationPanel a:focus-visible { box-shadow:0 0 0 5px #b6d8ed33; }
   @media (hover:hover) and (pointer:fine) {
+    .offer:hover, .exampleCard:hover { transform:translateY(-4px); }
     .choice:hover > svg { transform:translateX(3px); }
     .conversationPanel a:hover { transform:translateY(-2px); box-shadow:0 8px 20px #0002; }
   }
 }
 @media (prefers-reduced-motion:reduce) {
-  .choice > svg, .conversationPanel a { transition:none; transform:none; }
+  .choice > svg, .conversationPanel a, .offer, .exampleCard { transition:none; transform:none; }
 }
