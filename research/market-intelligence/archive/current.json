@@ -2,8 +2,8 @@
   "source": "https://2nspira-market-intelligence.jcortez-36a.workers.dev",
   "opportunities": [
     {
-      "run_id": "mi-3c820344e9bd1eeade35dcbca691111e",
-      "observed_at": "2026-11-30T06:03:12.457Z",
+      "run_id": "mi-0b103f9b779709b408d34c7077be0b68",
+      "observed_at": "2026-12-01T13:49:51.278Z",
       "record": {
         "candidate_id": "MI-001",
         "category": "Workflow automation / productized B2B service",
@@ -816,8 +816,8 @@
       }
     },
     {
-      "run_id": "mi-3c820344e9bd1eeade35dcbca691111e",
-      "observed_at": "2026-11-30T06:03:12.457Z",
+      "run_id": "mi-0b103f9b779709b408d34c7077be0b68",
+      "observed_at": "2026-12-01T13:49:51.278Z",
       "record": {
         "candidate_id": "MI-002",
         "category": "Accessibility QA / niche productized service",
@@ -853,7 +853,7 @@
         "stage": "RESEARCH_COMPLETE / DISCOVERY_PROPOSED_NOT_RUN",
         "owner_proposal": "Brian accountable research; independent accessibility specialist for manual verification; Maya acquisition/RFP owner",
         "experiment": "Synthetic 5-page demo pack plus 3 consented vendor interviews; require 2 requests for scoped quote",
-        "date_checked": "2026-11-30",
+        "date_checked": "2026-12-01",
         "outcome": "No public website audited, bid identified, compliance certification or sale",
         "dedupe": "Complements #178/#185 acquisition and #183 QA; not a duplicate website redesign or internal accessibility audit.",
         "research_details": {
@@ -1103,6 +1103,30 @@
               "observation": "Deque advertises combined automated/manual assessment, prioritized dashboard, remediation guidance and optional ACR; 1–2week results are supplier statement, no quote/capacity verified. Existing handoff packaging substantially overlaps.",
               "market_period": "English public offer as accessed November29,2026; geography/checkout applicability unverified; not a demand time series",
               "limitations": "Supplier-primary supply evidence only; no trial, buyer qualification, audited performance, sales or procurement verified"
+            },
+            {
+              "name": "Accessible.org",
+              "url": "https://accessible.org/pricing/",
+              "checked_at": "2026-12-01T13:48:32.558Z",
+              "observation": "Fully manual representative-sample audits; primary pages $100–250, most audits $1250–2750; support $195/hour, WCAG ACR $350 extra. Supplier update October29,2026. Truncated extract; certification/credentials not independently verified.",
+              "market_period": "English global public supplier offer as accessed December1,2026; US target segment hypothesis; dollar ISO/taxes/checkout unresolved",
+              "evidence_grade": "supplier_primary_not_buyer_proof"
+            },
+            {
+              "name": "HalfAccessible",
+              "url": "https://halfaccessible.com/pricing/",
+              "checked_at": "2026-12-01T13:48:33.073Z",
+              "observation": "$500 Quick: up to5templates, manual spot checks/top10, NOT complete audit. $2000 Complete: up to25templates/flows, manual screen-reader/keyboard/retest/90day support; fixes and ACR extra-scoped. Truncated extract; no accepted subcontract quote.",
+              "market_period": "English global public supplier offer as accessed December1,2026; US target segment hypothesis; dollar ISO/taxes/checkout unresolved",
+              "evidence_grade": "supplier_primary_not_buyer_proof"
+            },
+            {
+              "name": "Deque",
+              "url": "https://www.deque.com/accessibility-services/audits-compliance-testing/",
+              "checked_at": "2026-12-01T13:48:32.903Z",
+              "observation": "Manual+automated audit, prioritized remediation guidance and optional ACR; supplier claims1–2weeks, no numeric price or capacity verified.",
+              "market_period": "English global public supplier offer as accessed December1,2026; US target segment hypothesis; dollar ISO/taxes/checkout unresolved",
+              "evidence_grade": "supplier_primary_not_buyer_proof"
             }
           ],
           "pricing_intelligence": {
@@ -1305,7 +1329,16 @@
               }
             ],
             "nov24_record_review_at": "2026-11-24T06:02:28.969671+00:00",
-            "nov24_scope": "Supplier-only refresh"
+            "nov24_scope": "Supplier-only refresh",
+            "december1_supplier_refresh": {
+              "urls": [
+                "https://accessible.org/pricing/",
+                "https://halfaccessible.com/pricing/",
+                "https://www.deque.com/accessibility-services/audits-compliance-testing/"
+              ],
+              "checked_at": "2026-12-01T13:49:51.278860+00:00",
+              "limitations": "Supplier supply and scope only; no new legal applicability, buyer intent, assessor availability or funded procurement evidence."
+            }
           },
           "evidence_gaps": [
             "No qualified buyer interviews, purchases or revenue",
@@ -1964,10 +1997,10 @@
           }
         },
         "buyer_problem_channel_key": "US web agencies serving public-sector clients | Reproducible accessibility evidence, prioritized developer tickets and retest history | Existing agency/RFP channel via Maya; no bid or outreach authorized",
-        "checked_at": "2026-11-30T06:03:12.457631+00:00",
-        "record_version": "2026-11-28-nightly-v26",
+        "checked_at": "2026-12-01T13:49:51.278860+00:00",
+        "record_version": "2026-12-01-nightly-v29",
         "revision_note": "November28 supplier refresh MI-001 only; other source dates/outcomes and approved deep dive retained verbatim. Metadata time is not source freshness.",
-        "change_note": "GSA method/environment constraint rechecked; no new assessor quote/demand upgrade/rescore.",
+        "change_note": "Three independent assessor supplier pages refreshed; scope/cost constraint retained, no demand upgrade or score change.",
         "allocation_tag": "Adjacent",
         "allocation_rationale": "Strengthens current automation, website/accessibility or AI enablement/governance work.",
         "operating_model_30d": {
@@ -2022,8 +2055,8 @@
       }
     },
     {
-      "run_id": "mi-3c820344e9bd1eeade35dcbca691111e",
-      "observed_at": "2026-11-30T06:03:12.457Z",
+      "run_id": "mi-0b103f9b779709b408d34c7077be0b68",
+      "observed_at": "2026-12-01T13:49:51.278Z",
       "record": {
         "candidate_id": "MI-004",
         "category": "Video / creative services",
@@ -2799,8 +2832,8 @@
       }
     },
     {
-      "run_id": "mi-3c820344e9bd1eeade35dcbca691111e",
-      "observed_at": "2026-11-30T06:03:12.457Z",
+      "run_id": "mi-0b103f9b779709b408d34c7077be0b68",
+      "observed_at": "2026-12-01T13:49:51.278Z",
       "record": {
         "candidate_id": "MI-003",
         "category": "Digital training kit / AI workflow governance",
