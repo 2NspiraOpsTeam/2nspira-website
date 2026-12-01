@@ -16,7 +16,7 @@
 .choice > svg { margin-left:auto; flex-shrink:0; }
 .choice:hover { background:#edf5f8; border-color:#6594ac; }
 .choice:focus-visible, .scopeDetails > summary:focus-visible { outline:2px solid #176c96; outline-offset:4px; }
-.offer { display:flex; flex-direction:column; overflow:hidden; scroll-margin-top:112px; transition:box-shadow .25s, border-color .25s; }
+.offer { display:flex; flex-direction:column; overflow:hidden; scroll-margin-top:112px; transition:transform .25s, box-shadow .25s, border-color .25s; }
 .offer:hover, .offer:target { border-color:#8eafc0; box-shadow:0 12px 32px #173a5010; }
 .offerVisual { position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:190px; isolation:isolate; overflow:hidden; background:radial-gradient(ellipse at 50% 20%,#e0f1f6,transparent 70%),#f1f5f6; color:#225d7a; gap:20px; }
 .offer:nth-child(2) .offerVisual { background:radial-gradient(ellipse at 50% 20%,#e0eceb,transparent 70%),#f2f6f3; color:#35675c; }
@@ -50,3 +50,31 @@
 @media(hover:hover) and (prefers-reduced-motion:no-preference) { .offer:hover .offerImage { transform:scale(1.035); } }
 @media(prefers-reduced-motion:reduce) { .offerImage { transition:none; } }
 @media(max-width:767px) { .offerVisual { height:220px; } .pathwayImage img { height:220px; } }
+
+/* Page-local accents reuse ServiceEffects/CatalogEffects: once-only entrances,
+   progressive enhancement, and no extra observers or animation library. */
+.offer { position:relative; }
+.fitBand { background:radial-gradient(ellipse at top right,#e3eff3,transparent 60%),#f5f6f3; border-block:1px solid #d4dfe3; }
+.exampleCard { position:relative; overflow:hidden; background:linear-gradient(145deg,#fff,#f4f8fa); }
+.exampleCard:nth-child(2) { background:linear-gradient(145deg,#fff,#eef5f1); }
+.exampleCard:nth-child(3) { background:linear-gradient(145deg,#fff,#f1f0f7); }
+.exampleCard .exampleIcon { margin-bottom:1rem; }
+.exampleCard [data-service-rule] { transform:scaleX(.2); }
+.buyerQuestions details[open] { background:#edf5f8; border-radius:12px; padding-inline:12px; }
+.buyerQuestions details[open] > summary { color:#225d7a; }
+.conversationPanel { position:relative; isolation:isolate; overflow:hidden; border:1px solid #54788d; background:radial-gradient(ellipse at 100% 0,#234e65,transparent 65%),#152a3a; }
+.conversationPanel a { position:relative; }
+@media (prefers-reduced-motion:no-preference) {
+  .choice > svg { transition:transform 220ms ease; }
+  .choice:focus-visible > svg { transform:translateX(3px); }
+  .conversationPanel a { transition:transform 220ms ease,box-shadow 220ms ease; }
+  .conversationPanel a:focus-visible { box-shadow:0 0 0 5px #b6d8ed33; }
+  @media (hover:hover) and (pointer:fine) {
+    .offer:hover, .exampleCard:hover { transform:translateY(-4px); }
+    .choice:hover > svg { transform:translateX(3px); }
+    .conversationPanel a:hover { transform:translateY(-2px); box-shadow:0 8px 20px #0002; }
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .choice > svg, .conversationPanel a, .offer, .exampleCard { transition:none; transform:none; }
+}
