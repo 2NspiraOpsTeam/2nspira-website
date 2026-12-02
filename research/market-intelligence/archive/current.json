@@ -2,8 +2,8 @@
   "source": "https://2nspira-market-intelligence.jcortez-36a.workers.dev",
   "opportunities": [
     {
-      "run_id": "mi-0a6f4fb9fd4b29d54d98afbd9a92d9df",
-      "observed_at": "2026-12-02T06:02:07.112Z",
+      "run_id": "mi-8c2ec28b3359b21996412026229ecad1",
+      "observed_at": "2026-12-02T06:04:23.843Z",
       "record": {
         "candidate_id": "MI-001",
         "category": "Workflow automation / productized B2B service",
@@ -759,9 +759,9 @@
           ]
         },
         "buyer_problem_channel_key": "US B2B service firms / bookkeepers; 2–20 staff is a targeting hypothesis | Overdue-invoice exception review, reconciliation and human-approved follow-up | Bookkeeper/accountant referrals via Maya, subject to recruitment approval",
-        "checked_at": "2026-11-28T06:03:00.133930+00:00",
-        "record_version": "2026-11-28-nightly-v26",
-        "revision_note": "November28 supplier refresh MI-001 only; other source dates/outcomes and approved deep dive retained verbatim. Metadata time is not source freshness.",
+        "checked_at": "2026-12-02T06:04:23.843232+00:00",
+        "record_version": "2026-12-02-nightly-v30-final",
+        "revision_note": "December2 metadata normalization; original source dates retained. MI-002 GSA method evidence only; no demand upgrade.",
         "allocation_tag": "Adjacent",
         "allocation_rationale": "Strengthens current automation, website/accessibility or AI enablement/governance work.",
         "operating_model_30d": {
@@ -816,8 +816,8 @@
       }
     },
     {
-      "run_id": "mi-0a6f4fb9fd4b29d54d98afbd9a92d9df",
-      "observed_at": "2026-12-02T06:02:07.112Z",
+      "run_id": "mi-8c2ec28b3359b21996412026229ecad1",
+      "observed_at": "2026-12-02T06:04:23.843Z",
       "record": {
         "candidate_id": "MI-002",
         "category": "Accessibility QA / niche productized service",
@@ -2005,9 +2005,9 @@
           }
         },
         "buyer_problem_channel_key": "US web agencies serving public-sector clients | Reproducible accessibility evidence, prioritized developer tickets and retest history | Existing agency/RFP channel via Maya; no bid or outreach authorized",
-        "checked_at": "2026-12-01T13:49:51.278860+00:00",
-        "record_version": "2026-12-01-nightly-v29",
-        "revision_note": "November28 supplier refresh MI-001 only; other source dates/outcomes and approved deep dive retained verbatim. Metadata time is not source freshness.",
+        "checked_at": "2026-12-02T06:04:23.843232+00:00",
+        "record_version": "2026-12-02-nightly-v30-final",
+        "revision_note": "December2 metadata normalization; original source dates retained. MI-002 GSA method evidence only; no demand upgrade.",
         "change_note": "GSA ruleset/version/manual adjudication source addendum; commercial evidence and scores unchanged.",
         "allocation_tag": "Adjacent",
         "allocation_rationale": "Strengthens current automation, website/accessibility or AI enablement/governance work.",
@@ -2063,8 +2063,8 @@
       }
     },
     {
-      "run_id": "mi-0a6f4fb9fd4b29d54d98afbd9a92d9df",
-      "observed_at": "2026-12-02T06:02:07.112Z",
+      "run_id": "mi-8c2ec28b3359b21996412026229ecad1",
+      "observed_at": "2026-12-02T06:04:23.843Z",
       "record": {
         "candidate_id": "MI-004",
         "category": "Video / creative services",
@@ -2782,9 +2782,9 @@
             }
           ]
         },
-        "checked_at": "2026-11-29T06:10:27.440023+00:00",
-        "record_version": "2026-11-28-nightly-v26",
-        "revision_note": "November28 supplier refresh MI-001 only; other source dates/outcomes and approved deep dive retained verbatim. Metadata time is not source freshness.",
+        "checked_at": "2026-12-02T06:04:23.843232+00:00",
+        "record_version": "2026-12-02-nightly-v30-final",
+        "revision_note": "December2 metadata normalization; original source dates retained. MI-002 GSA method evidence only; no demand upgrade.",
         "allocation_tag": "New Stream",
         "allocation_rationale": "New video/creative-production revenue offer; not the web-audit service. Reclassify only on documented buyer/job change, never to make ratio look good.",
         "operating_model_30d": {
@@ -2840,8 +2840,8 @@
       }
     },
     {
-      "run_id": "mi-0a6f4fb9fd4b29d54d98afbd9a92d9df",
-      "observed_at": "2026-12-02T06:02:07.112Z",
+      "run_id": "mi-8c2ec28b3359b21996412026229ecad1",
+      "observed_at": "2026-12-02T06:04:23.843Z",
       "record": {
         "candidate_id": "MI-003",
         "category": "Digital training kit / AI workflow governance",
@@ -3548,9 +3548,9 @@
           }
         },
         "buyer_problem_channel_key": "Small EU agencies with at least 10 staff; no customer network established | Role-specific safe AI usage, practical learning records and output verification | Approved EU agency discovery via Maya; no reachable audience verified",
-        "checked_at": "2026-11-28T06:03:00.133930+00:00",
-        "record_version": "2026-11-28-nightly-v26",
-        "revision_note": "November28 supplier refresh MI-001 only; other source dates/outcomes and approved deep dive retained verbatim. Metadata time is not source freshness.",
+        "checked_at": "2026-12-02T06:04:23.843232+00:00",
+        "record_version": "2026-12-02-nightly-v30-final",
+        "revision_note": "December2 metadata normalization; original source dates retained. MI-002 GSA method evidence only; no demand upgrade.",
         "allocation_tag": "Adjacent",
         "allocation_rationale": "Strengthens current automation, website/accessibility or AI enablement/governance work.",
         "operating_model_30d": {
