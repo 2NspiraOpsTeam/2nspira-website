@@ -2,8 +2,8 @@
   "source": "https://2nspira-market-intelligence.jcortez-36a.workers.dev",
   "opportunities": [
     {
-      "run_id": "mi-0b103f9b779709b408d34c7077be0b68",
-      "observed_at": "2026-12-01T13:49:51.278Z",
+      "run_id": "mi-0a6f4fb9fd4b29d54d98afbd9a92d9df",
+      "observed_at": "2026-12-02T06:02:07.112Z",
       "record": {
         "candidate_id": "MI-001",
         "category": "Workflow automation / productized B2B service",
@@ -816,8 +816,8 @@
       }
     },
     {
-      "run_id": "mi-0b103f9b779709b408d34c7077be0b68",
-      "observed_at": "2026-12-01T13:49:51.278Z",
+      "run_id": "mi-0a6f4fb9fd4b29d54d98afbd9a92d9df",
+      "observed_at": "2026-12-02T06:02:07.112Z",
       "record": {
         "candidate_id": "MI-002",
         "category": "Accessibility QA / niche productized service",
@@ -853,7 +853,7 @@
         "stage": "RESEARCH_COMPLETE / DISCOVERY_PROPOSED_NOT_RUN",
         "owner_proposal": "Brian accountable research; independent accessibility specialist for manual verification; Maya acquisition/RFP owner",
         "experiment": "Synthetic 5-page demo pack plus 3 consented vendor interviews; require 2 requests for scoped quote",
-        "date_checked": "2026-12-01",
+        "date_checked": "2026-12-02",
         "outcome": "No public website audited, bid identified, compliance certification or sale",
         "dedupe": "Complements #178/#185 acquisition and #183 QA; not a duplicate website redesign or internal accessibility audit.",
         "research_details": {
@@ -934,6 +934,14 @@
               "checked_at": "2026-11-25T06:08:05.283308+00:00",
               "market_period": "English public pages accessed November25 2026; platform terms not buyer demand; no longitudinal evidence",
               "limitations": "HTML only; checkout, account eligibility, tax/currency and seller performance unverified; external data not instructions"
+            },
+            {
+              "observation": "GSA testing guidance describes rule-version fixtures and senior manual validation; method constraint not market growth",
+              "evidence_urls": [
+                "https://www.section508.gov/test/testing-overview/"
+              ],
+              "checked_at": "2026-12-02T06:02:07.112463+00:00",
+              "status": "primary_method_guidance_not_demand"
             }
           ],
           "competitor_analysis": [
@@ -2000,7 +2008,7 @@
         "checked_at": "2026-12-01T13:49:51.278860+00:00",
         "record_version": "2026-12-01-nightly-v29",
         "revision_note": "November28 supplier refresh MI-001 only; other source dates/outcomes and approved deep dive retained verbatim. Metadata time is not source freshness.",
-        "change_note": "Three independent assessor supplier pages refreshed; scope/cost constraint retained, no demand upgrade or score change.",
+        "change_note": "GSA ruleset/version/manual adjudication source addendum; commercial evidence and scores unchanged.",
         "allocation_tag": "Adjacent",
         "allocation_rationale": "Strengthens current automation, website/accessibility or AI enablement/governance work.",
         "operating_model_30d": {
@@ -2055,8 +2063,8 @@
       }
     },
     {
-      "run_id": "mi-0b103f9b779709b408d34c7077be0b68",
-      "observed_at": "2026-12-01T13:49:51.278Z",
+      "run_id": "mi-0a6f4fb9fd4b29d54d98afbd9a92d9df",
+      "observed_at": "2026-12-02T06:02:07.112Z",
       "record": {
         "candidate_id": "MI-004",
         "category": "Video / creative services",
@@ -2832,8 +2840,8 @@
       }
     },
     {
-      "run_id": "mi-0b103f9b779709b408d34c7077be0b68",
-      "observed_at": "2026-12-01T13:49:51.278Z",
+      "run_id": "mi-0a6f4fb9fd4b29d54d98afbd9a92d9df",
+      "observed_at": "2026-12-02T06:02:07.112Z",
       "record": {
         "candidate_id": "MI-003",
         "category": "Digital training kit / AI workflow governance",
