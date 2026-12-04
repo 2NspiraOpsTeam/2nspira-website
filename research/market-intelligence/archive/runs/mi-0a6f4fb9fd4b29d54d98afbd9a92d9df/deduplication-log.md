@@ -1,0 +1,1 @@
+December2: live issue comments, newest D1 full four records and December1 register reconciled exactly; all-state100-limit backlog reviewed. No new IDs; retain all prior outcomes and source dates. Existing production/listing/content scopes not duplicated.
