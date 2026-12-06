@@ -49,6 +49,7 @@ const pages: Array<{
   { path: "/videos", priority: 0.7, changeFrequency: "weekly" },
   { path: "/studio", priority: 0.8, changeFrequency: "weekly" },
   { path: "/studio/watch", priority: 0.7, changeFrequency: "weekly" },
+  { path: "/studio/listen/pull-my-own-strings", priority: 0.6, changeFrequency: "monthly" },
   { path: "/studio/listen", priority: 0.7, changeFrequency: "weekly" },
   { path: "/resources", priority: 0.9, changeFrequency: "monthly" },
   { path: "/resources/strength-profile", priority: 0.8, changeFrequency: "monthly" },
