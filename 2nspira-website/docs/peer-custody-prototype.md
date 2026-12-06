@@ -56,3 +56,26 @@ outbox delivery/retry ambiguity, result/receipt transport and correlation, real
 blocker resolution, all-host resource/cost measurements and independent acceptance.
 Local database reopen tests are NOT offline cross-host/reboot acceptance.
 Dependent credential/vault/dashboard activation stays deferred.
+
+## Durable outbound increment
+
+`Outbox` uses another namespaced table in an explicitly supplied SQLite file.
+It validates a local sender assertion (not authentication) and stores immutable
+packets idempotently. `prepare_export` commits `uncertain` before returning the
+marked packet. Concurrent callers have one winner. After a crash/ambiguous send,
+reopening the database cannot export it again: reconcile GitHub first. There is
+intentionally no automatic reset, retry worker or network adapter. Expired queued
+packets cannot export. This trades automatic liveness for duplicate prevention
+until a remote reconciliation contract and permitted host cadence are verified.
+
+`record_publication` stores caller-supplied comment evidence only on the addressed
+issue, idempotently. It does NOT verify that the remote comment exists, delivered,
+was received, authenticated, accepted or completed. Conflicting publication URLs
+are denied; uncertain records must never be blindly resent. No live database,
+GitHub packet, host configuration or scheduler is touched by these fixture tests.
+
+Run `python3 -m unittest discover -s scripts -p 'test_peer*.py' -v` for 13 tests
+covering inbound custody plus outbound restart, ambiguous-send suppression,
+immutable IDs, expiry, issue-bound evidence and concurrent one-winner export.
+The original approval dry-run suite remains separate. Real transport, verified
+remote reconciliation and all-host independent acceptance are still unfinished.

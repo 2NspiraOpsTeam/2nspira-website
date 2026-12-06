@@ -58,7 +58,8 @@ class Tests(unittest.TestCase):
             {"evidence":"https://github.com.evil.test/2NspiraOpsTeam/repo"},
             {"scope":""}, {"scope":"x"*1001}, {"attempt":1}, {"attempt":True},
             {"status":"completed"}, {"created_at":"2026-12-06T21:00:00Z"},
-            {"created_at":"2026-12-05T21:00:00"}, {"expires_at":"2026-12-05T22:00:00Z"},
+            {"created_at":"2026-12-05T21:00:00"},
+            {"created_at":"2026-12-05T21:00:00+05:00Z"}, {"expires_at":"2026-12-05T22:00:00Z"},
             {"expires_at":"2026-12-20T21:00:00Z"}, {"message_id":"bad"},
             {"command":"execute something"},
         ]:

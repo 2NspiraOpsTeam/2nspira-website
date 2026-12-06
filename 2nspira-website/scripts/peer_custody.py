@@ -18,7 +18,7 @@ EVIDENCE = re.compile(r"https://github[.]com/2NspiraOpsTeam/[A-Za-z0-9_./#-]+")
 
 
 def timestamp(value):
-    if not isinstance(value, str) or not value.endswith("Z"):
+    if not isinstance(value, str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:[.][0-9]{1,6})?Z", value):
         raise ValueError("UTC Z timestamp required")
     result = dt.datetime.fromisoformat(value[:-1] + "+00:00")
     return result
@@ -86,3 +86,71 @@ class Custody:
                 "correlation_id": envelope["correlation_id"],
                 "status": "received_untrusted", "duplicate": cur.rowcount == 0,
                 "authenticated": False, "execution_allowed": False}
+
+
+class Outbox:
+    """Durable manual-export custody; deliberately no network or retry worker.
+
+    An uncertain send MUST remain uncertain until reconciled against GitHub.
+    Preparing an export is not evidence of delivery or recipient receipt.
+    """
+    def __init__(self, path):
+        self.db = sqlite3.connect(path, timeout=5)
+        self.db.execute("""CREATE TABLE IF NOT EXISTS peer_outbox_v1 (
+            message_id TEXT PRIMARY KEY, envelope TEXT NOT NULL,
+            state TEXT NOT NULL CHECK(state IN ('queued','uncertain','published')),
+            publication_url TEXT)""")
+
+    def close(self):
+        self.db.close()
+
+    def enqueue(self, envelope, sender, now):
+        if not isinstance(envelope, dict) or sender not in AGENTS or envelope.get("sender") != sender:
+            raise ValueError("local sender mismatch")
+        encoded = validate(envelope, envelope.get("recipient"), now)
+        with self.db:
+            self.db.execute("INSERT OR IGNORE INTO peer_outbox_v1 VALUES(?,?,'queued',NULL)",
+                            (envelope["message_id"], encoded))
+            row = self.db.execute("SELECT envelope FROM peer_outbox_v1 WHERE message_id=?",
+                                  (envelope["message_id"],)).fetchone()
+            if row[0] != encoded:
+                raise ValueError("message ID collision")
+
+    def prepare_export(self, message_id, now):
+        # Commit uncertainty BEFORE exposing the packet to a future adapter.
+        with self.db:
+            row = self.db.execute("SELECT envelope,state FROM peer_outbox_v1 WHERE message_id=?",
+                                  (message_id,)).fetchone()
+            if not row or row[1] != "queued":
+                raise ValueError("not queued; reconcile uncertain publication before retry")
+            envelope = json.loads(row[0])
+            validate(envelope, envelope["recipient"], now)
+            changed = self.db.execute(
+                "UPDATE peer_outbox_v1 SET state='uncertain' WHERE message_id=? AND state='queued'",
+                (message_id,)).rowcount
+            if changed != 1:
+                raise ValueError("another exporter owns this packet")
+        return {"marker": "<!-- peer-proposal-v1:" + message_id + " -->",
+                "envelope": envelope, "authenticated": False, "execution_allowed": False}
+
+    def record_publication(self, message_id, url):
+        """Record caller-supplied evidence, NOT verified delivery or peer receipt.
+
+        Uncertain outcomes have no reset/retry API: external reconciliation is
+        mandatory. This inert increment cannot verify remote comment contents.
+        """
+        with self.db:
+            self.db.execute("BEGIN IMMEDIATE")
+            row = self.db.execute("SELECT envelope,state,publication_url FROM peer_outbox_v1 WHERE message_id=?",
+                                  (message_id,)).fetchone()
+            if not row:
+                raise ValueError("unknown message")
+            issue = json.loads(row[0])["issue"]
+            if not isinstance(url, str) or not re.fullmatch(re.escape(issue) + r"#issuecomment-[1-9][0-9]*", url):
+                raise ValueError("publication must reference the addressed issue")
+            if row[1] == "published" and row[2] == url:
+                return
+            if row[1] != "uncertain":
+                raise ValueError("invalid publication transition")
+            self.db.execute("UPDATE peer_outbox_v1 SET state='published',publication_url=? WHERE message_id=?",
+                            (url, message_id))
