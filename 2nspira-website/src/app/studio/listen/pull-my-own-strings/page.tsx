@@ -27,6 +27,7 @@ export default function Page() {
       <h1 className={`mt-8 ${h1}`}>Pull My Own Strings</h1>
       <p className={`mb-10 max-w-3xl ${lead}`}>An empowerment song about finding your voice, making your own choices, and belonging without losing yourself.</p>
       <SongFeature />
+      <p className="mb-4 max-w-3xl font-medium leading-7 text-body">Producer: Anthony Jones</p>
       <p className="max-w-3xl leading-7 text-body">The animated music video pairs AI-generated music and vocals with original code-rendered abstract animation. Explore the shapes and movement as you listen to a song about agency and self-expression.</p>
     </div>
   </main>;
