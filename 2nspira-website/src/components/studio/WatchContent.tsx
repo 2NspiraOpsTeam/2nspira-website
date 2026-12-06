@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import ServiceEffects from "@/components/ServiceEffects";
+import SongFeature from "./SongFeature";
 import StudioTrail from "./StudioTrail";
 import PageIdentity from "@/components/PageIdentity";
 import VideoPlayer from "@/components/VideoPlayer";
@@ -37,7 +38,7 @@ export default function WatchContent({ mode = "all", availableVideoIds }: { mode
           <div data-catalog-reveal>
             <p><EyebrowPill>Creative Studio · {listen ? "Listen — Music & Ambience" : watch ? "Watch" : "The full video collection"}</EyebrowPill></p>
             <h1 id="videos-title" className={h1}>{listen ? <>Find your<br/><span className="text-accent">quiet place.</span></> : watch ? <>AI at work.<br/><span className="text-accent">People at the center.</span></> : <>Ideas you can see.<br/>Atmospheres you can feel.</>}</h1>
-            <p className={lead}>{listen ? "Original instrumental music, rain soundscapes, imagined places, and a little room to exhale. Choose an atmosphere for reading, rest, or a quiet moment." : watch ? "Trying to understand why AI adoption stalls? Start with a four-minute perspective on trust, leadership and the people expected to use the technology." : "From thought-provoking perspectives to immersive rain soundscapes, explore how we bring stories, sound, and imagined worlds to life."}</p>
+            <p className={lead}>{listen ? "Original songs, instrumental music, rain soundscapes, and imagined places. Choose an atmosphere for reading, rest, or a quiet moment." : watch ? "Trying to understand why AI adoption stalls? Start with a four-minute perspective on trust, leadership and the people expected to use the technology." : "From thought-provoking perspectives to immersive rain soundscapes, explore how we bring stories, sound, and imagined worlds to life."}</p>
             <div className="mt-7 flex flex-wrap gap-2"><a href={watch && featured ? `#video-${featured.id}` : listen ? '#listening-moment' : rest.length ? '#latest-videos' : '#creative-range'} className={`gap-2 ${buttonPrimary}`}>{watch && featured ? 'Watch the four-minute perspective' : listen ? 'Choose your listening moment' : rest.length ? 'Explore the collection' : 'Keep exploring'} <ArrowDown size={17} aria-hidden="true"/></a><a href={youtubeChannel} target="_blank" rel="noopener noreferrer" className={buttonSecondary} aria-label="Our YouTube channel (opens in a new tab)">Our YouTube channel <ArrowUpRight size={17} aria-hidden="true" /></a></div>
             <p className="mt-6 text-sm leading-6 text-body">{collection.length} public {collection.length===1?'video':'videos'} · {listen?'Original soundscapes':watch?'Leadership & ideas':'Soundscapes & leadership'}</p>
           </div>
@@ -52,6 +53,7 @@ export default function WatchContent({ mode = "all", availableVideoIds }: { mode
       </div>
     </section>
     <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+      {listen && <SongFeature />}
       {listen&&<section aria-labelledby="listening-moment" className="mb-12">
         <p className={eyebrow}>Start with your moment</p><h2 id="listening-moment" className={`mt-3 ${h2}`}>What would you like to settle into?</h2>
         <div className="mt-7 grid gap-4 md:grid-cols-3">{[
