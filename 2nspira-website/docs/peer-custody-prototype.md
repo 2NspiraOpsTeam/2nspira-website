@@ -79,5 +79,33 @@ covering inbound custody plus outbound restart, ambiguous-send suppression,
 immutable IDs, expiry, issue-bound evidence and concurrent one-winner export.
 Canonical link hardening rejects dot/dot-dot and empty path segments before custody, including organization-escape evidence paths and dot-only issue repository names. Percent-encoded paths remain denied by the allowlist. Two additional regression tests (15 peer tests total) verify these denials have no receipt side effects and ordinary repository punctuation/fragments remain usable.
 
-The original approval dry-run suite remains separate. Real transport, verified
-remote reconciliation and all-host independent acceptance are still unfinished.
+## Synthetic publication snapshot reconciliation — December 6
+
+`Outbox.reconcile_snapshot(message_id, comments)` consumes at most 1,000
+caller-supplied `{url, body}` entries, each body at most 65,536 characters.
+The body must be exactly the exported marker, a newline, and the canonical
+sorted compact ASCII JSON envelope. No markdown fencing or extra prose.
+Only one distinct issue-bound comment URL may match. Repeated entries for
+the same URL are idempotent; multiple URLs, altered packets, wrong issues,
+malformed snapshots and conflicting previously recorded evidence fail closed.
+
+Matching updates only publication evidence in one SQLite transaction.
+The returned status is `snapshot_match_unverified`, never delivery/receipt,
+authentication, work acceptance or completion. Snapshots are untrusted and
+may be incomplete, stale or fabricated; no completeness claim is accepted.
+No match leaves state unchanged and NEVER permits resend. Expired historical
+packets may have publication evidence reconciled, without allowing export or
+execution. There is no network fetch, remote adapter, CLI or scheduler.
+
+Local check: `python3 -m unittest discover -s 2nspira-website/scripts -p 'test_peer*.py' -v`
+from repository root: 20 distinct tests passed, including five new snapshot
+tests for restart/idempotency, absence/no retry, atomic collision/ambiguity denial,
+input bounds/queued-state denial and recorded-evidence conflict preservation.
+The original 13 approval dry-run tests also passed. All databases are temporary
+fixtures. These results are NOT live GitHub or offline cross-host acceptance.
+
+Next: reconcile per-host existing local adapter/claims ownership and permitted
+cadence before connecting any snapshot fetch/publication. Missing isolated
+workload identity still blocks authoritative execution. Brian independently
+validates exact PR190 head; real all-peer exchange, transport recovery, blocker
+resolution and resource/cost acceptance remain unfinished.

@@ -141,6 +141,55 @@ class Outbox:
         return {"marker": "<!-- peer-proposal-v1:" + message_id + " -->",
                 "envelope": envelope, "authenticated": False, "execution_allowed": False}
 
+    def reconcile_snapshot(self, message_id, comments):
+        """Match a bounded caller-supplied snapshot, never authenticate or resend.
+
+        Snapshot entries are {url, body}. Only an exact canonical packet counts;
+        absence, collision or ambiguity leaves custody untouched. No clock gate:
+        historical publication can be reconciled after envelope expiry.
+        """
+        if not isinstance(comments, list) or len(comments) > 1000:
+            raise ValueError("bounded comment snapshot required")
+        with self.db:
+            self.db.execute("BEGIN IMMEDIATE")
+            row = self.db.execute(
+                "SELECT envelope,state,publication_url FROM peer_outbox_v1 WHERE message_id=?",
+                (message_id,)).fetchone()
+            if not row or row[1] == "queued":
+                raise ValueError("export required before reconciliation")
+            envelope = json.loads(row[0])
+            marker = "<!-- peer-proposal-v1:" + message_id + " -->"
+            expected = marker + "\n" + row[0]
+            matches = set()
+            for comment in comments:
+                if (not isinstance(comment, dict) or set(comment) != {"url", "body"}
+                        or not all(isinstance(v, str) for v in comment.values())
+                        or len(comment["body"]) > 65536):
+                    raise ValueError("invalid snapshot entry")
+                if marker not in comment["body"]:
+                    continue
+                if comment["body"] != expected:
+                    raise ValueError("marker collision or changed packet")
+                if not re.fullmatch(re.escape(envelope["issue"]) +
+                                    r"#issuecomment-[1-9][0-9]*", comment["url"]):
+                    raise ValueError("snapshot issue mismatch")
+                matches.add(comment["url"])
+            if len(matches) > 1:
+                raise ValueError("multiple publications; manual reconciliation required")
+            if matches:
+                url = next(iter(matches))
+                if row[1] == "published" and row[2] != url:
+                    raise ValueError("conflicting publication URL")
+                self.db.execute(
+                    "UPDATE peer_outbox_v1 SET state=\'published\',publication_url=? WHERE message_id=?",
+                    (url, message_id))
+            return {"message_id": message_id,
+                    "correlation_id": envelope["correlation_id"],
+                    "status": "snapshot_match_unverified" if matches else "not_found",
+                    "publication_url": next(iter(matches)) if matches else None,
+                    "authenticated": False, "execution_allowed": False,
+                    "retry_allowed": False}
+
     def record_publication(self, message_id, url):
         """Record caller-supplied evidence, NOT verified delivery or peer receipt.
 
