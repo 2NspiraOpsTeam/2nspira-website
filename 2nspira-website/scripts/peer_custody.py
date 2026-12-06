@@ -17,6 +17,15 @@ ISSUE = re.compile(r"https://github[.]com/2NspiraOpsTeam/[A-Za-z0-9_.-]+/issues/
 EVIDENCE = re.compile(r"https://github[.]com/2NspiraOpsTeam/[A-Za-z0-9_./#-]+")
 
 
+def canonical_org_link(value, pattern):
+    # Reject browser-normalized path escapes, empty segments and dot-only repos.
+    # The allowlist regex excludes percent encoding, backslashes and query text.
+    if not isinstance(value, str) or not pattern.fullmatch(value):
+        return False
+    path = value.split("#", 1)[0].removeprefix("https://github.com/")
+    return all(segment and segment not in (".", "..") for segment in path.split("/"))
+
+
 def timestamp(value):
     if not isinstance(value, str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:[.][0-9]{1,6})?Z", value):
         raise ValueError("UTC Z timestamp required")
@@ -37,13 +46,12 @@ def validate(envelope, recipient, now):
     if (recipient not in AGENTS or envelope["recipient"] != recipient
             or envelope["sender"] not in AGENTS or envelope["sender"] == recipient):
         raise ValueError("sender/recipient denied")
-    if not isinstance(envelope["issue"], str) or not ISSUE.fullmatch(envelope["issue"]):
+    if not canonical_org_link(envelope["issue"], ISSUE):
         raise ValueError("organization issue required")
     if (not isinstance(envelope["scope"], str) or not envelope["scope"].strip()
             or len(envelope["scope"]) > 1000):
         raise ValueError("bounded scope required")
-    if (not isinstance(envelope["evidence"], str)
-            or not EVIDENCE.fullmatch(envelope["evidence"])):
+    if not canonical_org_link(envelope["evidence"], EVIDENCE):
         raise ValueError("organization evidence required")
     if envelope["status"] != "proposal" or type(envelope["attempt"]) is not int or envelope["attempt"] != 0:
         raise ValueError("only initial untrusted proposals accepted")

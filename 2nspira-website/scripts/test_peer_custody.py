@@ -67,6 +67,27 @@ class Tests(unittest.TestCase):
                 self.receive(**changes)
         self.assertEqual(self.custody.db.execute("SELECT count(*) FROM peer_proposals_v1").fetchone()[0], 0)
 
+    def test_noncanonical_links_denied_without_receipt(self):
+        prefix = "https://github.com/2NspiraOpsTeam/"
+        for field, suffix in [
+            ("evidence", "../../elsewhere/repo"),
+            ("evidence", "repo/../../../elsewhere/repo"),
+            ("evidence", "./repo/issues/175"),
+            ("evidence", "repo//issues/175"),
+            ("evidence", "repo/%2e%2e/issues/175"),
+            ("issue", "../issues/175"),
+            ("issue", "./issues/175"),
+        ]:
+            with self.subTest(field=field, suffix=suffix), self.assertRaises(ValueError):
+                self.receive(**{field: prefix + suffix})
+        self.assertEqual(self.custody.db.execute(
+            "SELECT count(*) FROM peer_proposals_v1").fetchone()[0], 0)
+
+    def test_canonical_links_preserve_repo_punctuation_and_fragments(self):
+        self.receive(
+            issue="https://github.com/2NspiraOpsTeam/repo.name-test_1/issues/175",
+            evidence="https://github.com/2NspiraOpsTeam/repo.name-test_1/blob/main/docs/a.md#scope")
+
     def test_expired_replay_denied_even_after_receipt(self):
         self.receive()
         with self.assertRaises(ValueError):

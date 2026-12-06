@@ -77,5 +77,7 @@ GitHub packet, host configuration or scheduler is touched by these fixture tests
 Run `python3 -m unittest discover -s scripts -p 'test_peer*.py' -v` for 13 tests
 covering inbound custody plus outbound restart, ambiguous-send suppression,
 immutable IDs, expiry, issue-bound evidence and concurrent one-winner export.
+Canonical link hardening rejects dot/dot-dot and empty path segments before custody, including organization-escape evidence paths and dot-only issue repository names. Percent-encoded paths remain denied by the allowlist. Two additional regression tests (15 peer tests total) verify these denials have no receipt side effects and ordinary repository punctuation/fragments remain usable.
+
 The original approval dry-run suite remains separate. Real transport, verified
 remote reconciliation and all-host independent acceptance are still unfinished.
