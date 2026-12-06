@@ -17,10 +17,9 @@ export default function Page() {
   const video = {
     "@context": "https://schema.org", "@type": "VideoObject", "@id": `${url}#video`,
     name: song.title, description: song.description, thumbnailUrl: image,
-    duration: song.duration, embedUrl: `https://www.youtube-nocookie.com/embed/${song.id}`,
+    uploadDate: "2026-12-05T18:03:10-08:00", duration: song.duration, embedUrl: `https://www.youtube-nocookie.com/embed/${song.id}`,
     url: `https://www.youtube.com/watch?v=${song.id}`, mainEntityOfPage: url,
   };
-  // Omit uploadDate until the public YouTube publication timestamp is verified.
   return <main id="main-content" className={pageMain}>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(video).replace(/</g, "\\u003c") }} />
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
