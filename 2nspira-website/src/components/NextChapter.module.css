@@ -14,7 +14,7 @@
  .chapter[data-spread="false"] .card:first-child { transform: rotateY(10deg) rotateZ(-2deg); }
  .chapter[data-spread="false"] .card:last-child { transform: rotateY(-10deg) rotateZ(2deg); }
  .chapter[data-spread="false"] .card:nth-child(2) { transform: translateZ(24px) translateY(-8px); }
- .chapter .card:is(:hover, :focus-visible) { transform: translateY(-8px); box-shadow: 0 6px 0 -2px #b8ccdf, 0 28px 48px -22px #23364b77; }
+ .chapter[data-enabled="true"] .card:is(:hover, :focus-visible) { transform: translateY(-8px); box-shadow: 0 6px 0 -2px #b8ccdf, 0 28px 48px -22px #23364b77; }
 }
 @media (max-width: 767px) { .heading { align-items: start; flex-direction: column; } .cards { grid-template-columns: 1fr; gap: 22px; } .card { min-height: 170px; } .card h3 { margin-top: 18px; } .heading button { display: none; } }
 @media (prefers-reduced-motion: reduce) { .card { transform: none; transition: none; } .heading button { display: none; } }

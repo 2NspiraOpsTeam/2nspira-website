@@ -20,7 +20,7 @@ export default function NextChapter({ pathname, enabled }: { pathname: string; e
     : /^\/(resources|post|insights|blog)/.test(pathname) ? collections.resources
     : /^\/(about|our-story|team-delivery|careers|contact)/.test(pathname) ? collections.company : collections.services;
   const items = group.items.filter(item => item[2] !== pathname);
-  return <section className={styles.chapter} data-tone={group === collections.studio ? "creative" : group === collections.industries ? "connected" : "clarity"} data-spread={spread || !enabled} aria-label="Keep exploring 2Nspira">
+  return <section className={styles.chapter} data-tone={group === collections.studio ? "creative" : group === collections.industries ? "connected" : "clarity"} data-enabled={enabled} data-spread={spread || !enabled} aria-label="Keep exploring 2Nspira">
     <div className={styles.heading}><div><p>KEEP EXPLORING</p><h2>{group.title}</h2></div><button hidden={!ready || !enabled} type="button" aria-pressed={spread} onClick={() => setSpread(!spread)}>{spread ? "Show layered view" : "Spread the cards"}<span aria-hidden="true"> ↗</span></button></div>
     <div className={styles.cards}>{items.map(([title, text, href], i) => <Link key={href} href={href} className={styles.card}><span className={styles.number} aria-hidden="true">0{i + 1}</span><h3>{title}</h3><p>{text}</p><span className={styles.arrow} aria-hidden="true">↗</span></Link>)}</div>
   </section>;
