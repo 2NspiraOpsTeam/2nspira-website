@@ -180,3 +180,7 @@
 .home[data-effects=paused] .heroProject,.home[data-effects=paused] .portfolioCard[data-depth],.home[data-effects=paused] .deviceStage>img{transform:none!important;transition:none!important}.home[data-effects=paused] *{animation:none!important}.home[data-effects=paused] [aria-hidden=true]{transition:none!important}
 @media(prefers-reduced-motion:reduce){.heroProject,.portfolioCard[data-depth]{transform:none!important;transition:none!important}}
 .home[data-effects=paused] [data-motion] [class*="scene"]{transform:none!important;transition:none!important}
+
+/* Service gallery: generous sculptural canvases instead of small repeated icons. */
+.coreServices{background:linear-gradient(180deg,#fff,#f4f5f0);max-width:none}.coreGrid{gap:26px}.coreCard{border-radius:22px;overflow:hidden;box-shadow:0 18px 50px #172b3a0b}.coreCard h3{font-size:clamp(1.4rem,1.9vw,1.85rem);max-width:20ch}.coreCard .serviceNumber{font-size:.68rem;letter-spacing:.15em}.coreCard>p{font-size:.94rem}.coreCard .capabilities li{font-size:.8rem}.coreServices .sectionHead{margin-bottom:42px}
+@media(min-width:1001px){.coreServices{padding-top:90px;padding-bottom:80px}}
