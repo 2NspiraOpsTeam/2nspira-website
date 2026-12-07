@@ -16,3 +16,4 @@
   .step { transition: transform 240ms ease, box-shadow 240ms ease; }
   .step:hover { transform: translateY(-5px); box-shadow: 0 16px 36px rgb(35 41 54 / 8%); }
 }
+.imageCaption{pointer-events:none}.heroImage>button>span{top:16px;bottom:auto}

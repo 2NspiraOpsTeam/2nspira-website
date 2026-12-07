@@ -1,3 +1,4 @@
+import ServiceSignature from "@/components/ServiceSignature";
 import BreadcrumbList from "@/components/BreadcrumbList";
 import ExecutiveLensesCarousel from "@/components/ExecutiveLensesCarousel";
 import ServiceJourney from "@/components/ServiceJourney";
@@ -6,7 +7,7 @@ import polish from "@/components/ServicePolish.module.css";
 import ServiceEffects from "@/components/ServiceEffects";
 import { publicPageMetadata } from "@/lib/pageMetadata";
 import type { Metadata } from "next";
-import Image from "next/image";
+import Image from "@/components/InteractiveImage";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import ServiceConversation from "@/components/ServiceConversation";
@@ -117,12 +118,12 @@ export default function TechnologyAdvisoryPage() {
           { title: "Vendor guidance", text: "Assess solution fit, compare proposals and clarify vendor responsibilities, renewal questions and delivery expectations. Your organization retains purchasing and contract approval." },
           { title: "Leadership support", text: "Bring experienced judgment to initiatives, governance and coordination across your team and partners. Establish clear owners, decision checkpoints and a workable review cadence." },
           { title: "Fractional CIO", text: "Ongoing, part-time senior technology leadership for organizations that need CIO-level direction without a full-time appointment. Align strategy, investment, governance and delivery oversight through an agreed remit; decision authority remains yours unless explicitly delegated." },
-        ].map(offering => <article key={offering.title} className={`p-6 ${cardFlat}`}><h3 className={h3}>{offering.title}</h3><p className="mt-3 text-sm leading-7 text-body">{offering.text}</p></article>)}</div>
+        ].map(offering => <article key={offering.title} className={`p-6 ${cardFlat}`}><h3 className={h3}>{offering.title}</h3><details className="mt-3"><summary className="min-h-11 cursor-pointer py-3 text-sm font-medium text-accent">Explore the details</summary><p className="text-sm leading-7 text-body">{offering.text}</p></details></article>)}</div>
       </div></section>
       <section className={sectionBand} aria-labelledby="approach-heading">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <p className={eyebrow}>Clarity → Direction → Execution</p><h2 id="approach-heading" className={`mt-4 max-w-3xl ${h2}`}>From competing priorities to coordinated progress</h2>
-          <div className="mt-10 grid gap-6 md:grid-cols-3">{approach.map((step, index) => <Reveal key={step.title} delay={index * 80} className="h-full"><article data-process-step className={`h-full p-7 ${card} ${styles.step}`}><span className={styles.stepNumber}>{String(index + 1).padStart(2, "0")}</span><h3 className={`mt-5 ${h3}`}>{step.title}</h3><p className="mt-3 text-sm leading-7 text-body">{step.text}</p></article></Reveal>)}</div>
+          <div className="mt-10 grid gap-6 md:grid-cols-3">{approach.map((step, index) => <Reveal key={step.title} delay={index * 80} className="h-full"><article data-process-step className={`h-full p-7 ${card} ${styles.step}`}><span className={styles.stepNumber}>{String(index + 1).padStart(2, "0")}</span><h3 className={`mt-5 ${h3}`}>{step.title}</h3><details className="mt-3"><summary className="min-h-11 cursor-pointer py-3 text-sm font-medium text-accent">Explore the details</summary><p className="text-sm leading-7 text-body">{step.text}</p></details></article></Reveal>)}</div>
         </div>
       </section>
       <section className={section} aria-labelledby="deliverables-heading">
@@ -130,12 +131,13 @@ export default function TechnologyAdvisoryPage() {
           <div><p className={eyebrow}>Practical direction, not shelfware</p><h2 id="deliverables-heading" className={`mt-4 ${h2}`}>Know what to do next—and why.</h2><p className={`mt-4 ${lead}`}>A shared roadmap connects your goals, investment, people, and delivery.</p>
             <Reveal><figure className={`mt-8 ${styles.editorialImage}`}><Image src="/images/advisory/advisory-ideas-to-impact.webp" alt="Conceptual illustration of an advisory conversation at a strategy wall." width={1672} height={941} sizes="(min-width: 1024px) 520px, calc(100vw - 32px)" className="aspect-[4/3] w-full object-cover" /></figure></Reveal>
           </div>
-          <div><div className="grid gap-4">{outcomes.map((outcome, index) => <Reveal key={outcome.title} delay={index * 60}><article className={`p-6 ${cardFlat}`}><h3 className={h3}>{outcome.title}</h3><p className="mt-2 text-sm leading-7 text-body">{outcome.text}</p></article></Reveal>)}</div>
+          <div><div className="grid gap-4">{outcomes.map((outcome, index) => <Reveal key={outcome.title} delay={index * 60}><article className={`p-6 ${cardFlat}`}><h3 className={h3}>{outcome.title}</h3><details className="mt-3"><summary className="min-h-11 cursor-pointer py-3 text-sm font-medium text-accent">Explore the details</summary><p className="text-sm leading-7 text-body">{outcome.text}</p></details></article></Reveal>)}</div>
             <details className={styles.disclosure}><summary>Explore example working documents</summary><p className="mt-4 text-sm leading-7 text-muted">Depending on agreed scope; examples, not published client artifacts.</p><ul className="mt-4 space-y-4">{[["Technology roadmap", "Priorities, dependencies, owners, and delivery sequence."], ["Vendor assessment", "Service fit, responsibilities, and renewal questions."], ["Investment priorities", "Options weighed against value, cost, capacity, and risk."], ["Governance structure", "Decision rights, checkpoints, and escalation routes."]].map(([title, text]) => <li key={title}><h4 className="font-semibold text-ink">{title}</h4><p className="mt-1 text-sm leading-6 text-body">{text}</p></li>)}</ul></details>
           </div>
         </div>
       </section>
-      <ServiceJourney service="advisory" />
+      <ServiceSignature kind="advisory" />
+    <ServiceJourney service="advisory" />
       <section id="executive-profile" className={section} aria-labelledby="executive-profile-heading"><div className="mx-auto grid max-w-6xl items-center gap-8 px-4 sm:px-6 lg:grid-cols-[0.65fr_1.35fr]">
         <Reveal><Image src="/images/leadership/jeffrey-cortez-linkedin-20261103.jpg" alt="Jeffrey V. Cortez" width={400} height={400} sizes="(min-width: 1024px) 320px, 240px" className="mx-auto aspect-square w-60 rounded-[2rem] object-cover lg:w-80" /></Reveal>
         <div><p className={eyebrow}>Featured technology partner</p><h2 id="executive-profile-heading" className={`mt-4 ${h2}`}>Experienced judgment. Independent perspective.</h2><p className="mt-5 leading-7 text-body">Jeffrey V. Cortez is one of our featured technology partners. He brings 20+ years of technology leadership across education, financial services, conservation, and enterprise operations. His collaborative approach connects executive direction with practical implementation.</p><p className="mt-4 leading-7 text-body">Our recommendations follow your needs—not a platform or license we need to sell.</p><div className="mt-5 flex flex-wrap gap-x-6 gap-y-2"><Link href="/about#executive-profile" className={`inline-flex min-h-11 items-center ${linkInline}`}>Meet Jeffrey →</Link><Link href="/work#internal-engineering" className={`inline-flex min-h-11 items-center ${linkInline}`}>Explore our engineering practice →</Link></div></div>
