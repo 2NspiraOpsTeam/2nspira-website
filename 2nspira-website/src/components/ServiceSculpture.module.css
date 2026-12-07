@@ -11,3 +11,15 @@
 @media(max-width:360px){.sculpture{scale:.88}.caption{font-size:8px;left:16px;right:16px}.caption>span:last-child{font-size:9px}}
 @media(max-width:760px){.sculpture{scale:.92}}
 @media(max-width:360px){.sculpture{scale:.8}}
+
+@media(prefers-reduced-motion:no-preference){
+:global(main[data-effects=enabled]) .sculpture{animation:sculptureFlight 5s ease-in-out infinite;will-change:translate,rotate}
+:global(main[data-effects=enabled]) .stage[data-kind="1"] .sculpture{animation-delay:-1.7s}
+:global(main[data-effects=enabled]) .stage[data-kind="2"] .sculpture{animation-delay:-3.3s}
+:global(main[data-effects=enabled]) .orbit{animation:sculptureOrbit 12s linear infinite}
+:global(main[data-effects=enabled]) .orbitTwo{animation-direction:reverse;animation-duration:16s}
+:global(main[data-effects=enabled]) .wires{animation:workflowTravel 3s linear infinite}
+@keyframes sculptureFlight{0%,100%{translate:0 10px;rotate:-4deg}50%{translate:0 -19px;rotate:5deg}}
+@keyframes sculptureOrbit{to{rotate:360deg}}
+@keyframes workflowTravel{to{stroke-dashoffset:-36}}
+}
