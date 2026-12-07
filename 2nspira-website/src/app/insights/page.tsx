@@ -4,10 +4,9 @@ import { posts } from "@/lib/posts";
 import PageIdentity from "@/components/PageIdentity";
 import { publicPageMetadata } from "@/lib/pageMetadata";
 import type { Metadata } from "next";
-import Link from "next/link";
 import BlogLibrary from "@/components/BlogLibrary";
 import { AmbientField, EyebrowPill } from "@/components/VisualAccents";
-import { lead, linkInline, pageMain } from "@/components/ui";
+import { lead, pageMain } from "@/components/ui";
 
 export const metadata: Metadata = publicPageMetadata({
   title: "Practical Insights for Better Business Operations",
@@ -32,12 +31,7 @@ export default function InsightsPage() {
             reflections on cutting through systemic noise to establish trust as
             the operating system.
           </p>
-          <Link
-            href="/blog/categories/trust-is-the-operating-system"
-            className={`mt-6 ${linkInline}`}
-          >
-            Explore Trust Is the Operating System →
-          </Link>
+
         </EditorialHero>
       </section>
 

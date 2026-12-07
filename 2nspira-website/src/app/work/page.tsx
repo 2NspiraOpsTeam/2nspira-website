@@ -244,8 +244,8 @@ export default async function WorkPage() {
               <div className="flex flex-col justify-center p-6 sm:p-8">
                 <p className="text-sm font-semibold text-accent">Field notes · Internal AI experiment</p>
                 <h3 className="mt-3 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">Multi-agent AI workflow</h3>
-                <p className="mt-4 leading-7 text-body">Jeffrey’s field notes examine coordination, local and cloud models, and the importance of human oversight in an internal AI environment.</p>
-                <Link href="/post/building-ai-team-multi-agent-workflow-lessons" className={styles.projectLink}>Explore the engineering lessons <span aria-hidden="true">→</span></Link>
+                <p className="mt-4 leading-7 text-body">Our internal engineering practice examines coordination, local and cloud models, and the importance of human oversight in an internal AI environment.</p>
+                <Link href="/ai-team" className={styles.projectLink}>Explore the engineering lessons <span aria-hidden="true">→</span></Link>
               </div>
             </article>
             {supportingProjects.filter(project => ["2Nspira", "Briarcrypt Books", "Breadcrumb", "CalmLoop"].includes(project.name)).map(project => {

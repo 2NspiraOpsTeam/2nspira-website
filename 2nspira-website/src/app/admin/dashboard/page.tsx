@@ -60,7 +60,7 @@ export default function AdminDashboardPage() {
 
   if (!stats) return null;
 
-  const admin = { name: "Jeffrey C", email: "jcortez@waterbearmecca.com" };
+  const admin = { name: "Administrator", email: "" };
 
   const cards = [
     { label: "Clients", value: stats.clients ?? 0 },

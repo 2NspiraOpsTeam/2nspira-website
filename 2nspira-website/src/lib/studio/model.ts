@@ -93,7 +93,8 @@ export function upgradeStudio(content: Studio): Studio {
   return upgradeStudio(c);
 }
 export function publicStudio(content: Studio): Studio {
-  const c = upgradeStudio(content);
+  const upgraded = upgradeStudio(content);
+  const c = { ...upgraded, items: upgraded.items.map(item => item.type === "Article" && /jeffrey|cortez/i.test(item.author) ? { ...item, author: "2Nspira" } : item) };
   const groups = c.groups.filter((g) => g.visible);
   const categories = c.categories.filter(
     (cat) =>
@@ -102,6 +103,8 @@ export function publicStudio(content: Studio): Studio {
   const items = c.items.filter(
     (i) =>
       i.status === "published" &&
+      !/jeffrey|cortez/i.test(JSON.stringify(i)) &&
+      i.url !== "/books" &&
       i.categoryIds.some((id) => categories.some((cat) => cat.id === id)),
   );
   const populated = categories.filter((cat) =>
@@ -118,6 +121,8 @@ export function publicStudio(content: Studio): Studio {
     links: c.links.filter(
       (l) =>
         l.visible &&
+        l.url !== "/books" &&
+        !l.url.includes("trust-is-the-operating-system") &&
         (!l.groupId || active.some((g) => g.id === l.groupId)) &&
         (!l.categoryId ||
           populated.some(
@@ -240,6 +245,8 @@ export function validateStudio(value: unknown): Studio {
     };
     if (
       i.status === "published" &&
+      !/jeffrey|cortez/i.test(JSON.stringify(i)) &&
+      i.url !== "/books" &&
       (!item.description ||
         (item.image && !item.imageAlt) ||
         (!item.url && !item.body))
@@ -250,6 +257,8 @@ export function validateStudio(value: unknown): Studio {
     if (
       item.type.toLowerCase() === "book" &&
       i.status === "published" &&
+      !/jeffrey|cortez/i.test(JSON.stringify(i)) &&
+      i.url !== "/books" &&
       !item.purchaseUrl
     )
       throw Error(`${item.title}: provide the direct purchase URL.`);

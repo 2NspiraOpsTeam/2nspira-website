@@ -7,7 +7,7 @@ export const companyStory = {
     "Founded in New York in 2019 as EKM IT Solutions, 2Nspira began with a commitment to helping businesses and community organizations solve real-world challenges through practical technology solutions.",
     "What started as a technology services business evolved through years of hands-on experience, supporting organizations as they adapted to changing operating environments, modernized digital platforms, and embraced new ways of working.",
     "From helping more than 20 community organizations navigate the post-pandemic landscape to reaching our 100th website launch, each milestone strengthened our technical expertise, expanded our perspective, and refined how we approach complex business challenges.",
-    "In 2025, under the leadership of technology executive Jeffrey Cortez, EKM IT Solutions transformed into 2Nspira. This evolution represented more than a new identity. We redefined our services, modernized our technical infrastructure, and expanded our capabilities to support artificial intelligence, automation, cloud technologies, and strategic technology leadership.",
+    "In 2025, EKM IT Solutions transformed into 2Nspira. This evolution represented more than a new identity. We redefined our services, modernized our technical infrastructure, and expanded our capabilities to support artificial intelligence, automation, cloud technologies, and strategic technology leadership.",
     "Today, 2Nspira combines years of practical implementation experience with executive-level technology expertise to help organizations modernize operations, make better technology decisions, and remain competitive in an increasingly digital world.",
     "Our mission remains grounded in a simple principle: technology should solve meaningful problems, create measurable value, and help organizations move forward with confidence.",
   ],
@@ -40,7 +40,7 @@ export const companyMilestones = [
     title: "EKM IT Solutions Becomes 2Nspira",
     subtitle: "A new identity. A broader vision. Built for the AI era.",
     paragraphs: [
-      "Under the leadership of technology executive Jeffrey Cortez, EKM IT Solutions evolved into 2Nspira to better address the changing needs of modern organizations. We redefined our service offerings, expanded into AI enablement, automation, technology strategy, and fractional CTO leadership, and rebuilt our technical infrastructure to support modern cloud and AI-powered solutions.",
+      "EKM IT Solutions evolved into 2Nspira to better address the changing needs of modern organizations. We redefined our service offerings, expanded into AI enablement, automation, technology strategy, and fractional CTO leadership, and rebuilt our technical infrastructure to support modern cloud and AI-powered solutions.",
       "This transformation positioned 2Nspira to move beyond traditional IT services, combining strategic leadership with hands-on engineering to help organizations navigate technological change and adopt emerging capabilities with confidence.",
     ],
     image: "history-technology", alt: "Server racks in a modern data center",

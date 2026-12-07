@@ -1,4 +1,3 @@
-import LeadershipProfile from "@/components/LeadershipProfile";
 import styles from "./about.module.css";
 import { ArrowUpRight, Compass, HeartHandshake, Wrench } from "lucide-react";
 import CatalogEffects from "@/components/catalog/CatalogEffects";
@@ -65,18 +64,12 @@ export default function AboutPage() {
         <div><strong>100th</strong><span>Website launch reached in 2024</span></div>
       </div>
 
-      <LeadershipProfile />
       <div className="mx-auto max-w-6xl px-4 pb-20 sm:px-6">
-        <Reveal className="mt-16"><section id="our-book" aria-labelledby="our-book-heading" className={styles.bookFeature}>
-          <Link href="/books" className={styles.bookCoverLink} aria-label="Explore Trust Is the Operating System"><Image src="/images/books/trust-is-the-operating-system.jpg" alt="Trust Is the Operating System by Jeffrey Cortez" width={1600} height={2560} sizes="(max-width: 640px) 180px, 220px" className="h-auto w-full shadow-xl" /></Link>
-          <div><p className={styles.eyebrow}>The thinking behind our work</p><h2 id="our-book-heading" className={`mt-4 ${h2}`}>Trust Is the Operating System</h2><p className="mt-3 text-sm font-medium text-accent">A book by Jeffrey Cortez</p><p className="mt-5 max-w-2xl text-lg leading-8 text-body">Technology moves quickly. Trust makes progress possible. Explore Jeffrey’s perspective on leadership, AI, and the human judgment that holds organizations together.</p><Link href="/books" className={`mt-6 ${buttonPrimary}`}>Explore the book <ArrowUpRight size={17} className="ml-2" aria-hidden="true" /></Link></div>
-        </section></Reveal>
-
         <Reveal className="mt-20"><section className={styles.story} aria-labelledby="our-story-heading">
           <div><AccentRule className="mb-6" /><p className={styles.eyebrow}>Our story</p><h2 id="our-story-heading" className={`mt-4 ${h2}`}>Built through experience.<br />Driven by possibility.</h2></div>
           <div>
             <p className="text-xl leading-9 text-ink">{companyStory.paragraphs[0]}</p>
-            <p className="mt-5 leading-8 text-body">In 2025, under the leadership of Jeffrey Cortez, EKM IT Solutions became 2Nspira—bringing AI, automation, modern digital platforms, and executive technology leadership into one connected practice.</p>
+            <p className="mt-5 leading-8 text-body">In 2025, EKM IT Solutions became 2Nspira—bringing AI, automation, modern digital platforms, and executive technology leadership into one connected practice.</p>
             <p className="mt-5 leading-8 text-body">Our name evolved. Our purpose stayed the same: make technology work for the people and organizations it serves.</p>
             <details className={styles.details}><summary>The story behind the evolution</summary><div className="pt-4 space-y-4">{companyStory.paragraphs.slice(1).map(paragraph => <p key={paragraph} className="leading-8 text-body">{paragraph}</p>)}</div></details>
           </div>
