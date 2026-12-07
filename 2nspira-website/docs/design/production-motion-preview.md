@@ -1,0 +1,13 @@
+# Production-matched dimensional preview
+
+Design sandbox only. Base exact observed production commit 049afd66ab76169be03b6fbce48581630ec8b9ed; do not base a new design on the mutable shared preview. Preserve production content, navigation, images and routes before adding effects. Reusable components: HomepageEffects.tsx and ConnectedExperience.tsx; CSS lives in homepage.module.css and ConnectedExperience.module.css.
+
+HomepageEffects progressively enhances existing markup: mouse-only requestAnimationFrame tilt, one-time viewport translate reveals, keyboard-operable pause, reduced-motion listener with cleanup. All content remains visible without JS; mobile avoids pointer depth. No new dependency, billing or generated assets. Preference intentionally resets on refresh. Connected explorer choices are local UI state without network submissions.
+
+Dedicated design host: https://2nspira-homepage-preview.jcortez-36a.workers.dev/ . Existing deploy-homepage-preview.mjs strips production bindings and blocks writes/account/API paths. Public studio navigation and team-publication presence are an explicit design-only snapshot in designPreviewSnapshot.ts, not production fail-open behavior. This snapshot override must be removed before any production proposal; full dynamic public content, private records, forms and portal behavior are not cloned or qualified by this design exercise.
+
+The mutable website-preview alias was overwritten by an independent publisher during QA. Do not redeploy repeatedly to compete or change its schedules. Use the separate homepage design Worker and verify deployment.json against the intended commit, then inspect a fresh rendered document.
+
+Verification: lint zero errors/four pre-existing AI-team warnings; canonical build and built-Worker smoke; TypeScript; 20 rendered checks across 1440/768/390/320. Public production headings, homepage images and existing links match after excluding the added explorer. Images decode, no overflow, pointer/keyboard/pause/double-activation/reduced-motion/refresh verified, no browser exceptions. Desktop/mobile screenshots inspected. Detailed script/results under workspace tasks/2nspira-motion-concept/designer-qa.*. Preview 200/noindex. Production stayed 049afd6; no merge, release or new subscription.
+
+Reference reels: https://www.instagram.com/reel/DdJ5ynbDxqS/ and https://www.instagram.com/reel/Dgdlkdcz1UP/ . Visual samples and captions inspected, not fully audio-transcribed. Second names Hallmark/Astryx/Hairline/21st/Unslop; isometric linework and stronger art direction are relevant techniques, not evidence that installing all plugins improves quality. Qualify exact source/license/cost before adopting third-party code. Original CSS implementation avoids that dependency.
