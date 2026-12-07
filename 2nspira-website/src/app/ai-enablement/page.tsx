@@ -1,3 +1,4 @@
+import ServiceSignature from "@/components/ServiceSignature";
 import InvoiceDemoFeature from "@/components/demos/InvoiceDemoFeature";
 import offersStyles from "./offers.module.css";
 import PlatformCarousel from "@/components/platforms/PlatformCarousel";
@@ -104,6 +105,8 @@ export default function Page() {
         <p className="mt-8 border-t border-line pt-5 text-sm font-medium text-muted">We don’t just help you adopt AI. We help you build the capabilities to succeed with it.</p>
       </div>
     </section>
+    <ServiceSignature kind="ai" />
+
     <PageSections items={[["ai-offers-heading", "Choose your starting point"], ["ai-training", "Team training"], ["invoice-workflow-demo", "Try the invoice demo"], ["ai-roadmap-heading", "See the path"], ["ai-work-heading", "Explore our work"]]} />
     <section className={sectionBand} aria-labelledby="ai-offers-heading"><div className="mx-auto max-w-6xl px-4 sm:px-6">
       <EyebrowPill>Four ways forward</EyebrowPill>

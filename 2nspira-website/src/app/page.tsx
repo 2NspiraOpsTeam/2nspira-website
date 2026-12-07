@@ -1,3 +1,5 @@
+import HomeTransformation from "@/components/HomeTransformation";
+import WorkRail from "@/components/WorkRail";
 import EffectsGallery from "@/components/EffectsGallery";
 import ServiceSculpture from "@/components/ServiceSculpture";
 import HomepageEffects from "@/components/HomepageEffects";
@@ -83,31 +85,31 @@ export default function Home() {
         <Link href="/work#teams-management" className={styles.projectCaption}><span>Teams Management<br /><small>Published property website</small></span><span aria-hidden="true">↗</span></Link>
       </div>
     </section>
+    <HomeTransformation />
     <section id="find-the-right-service" className={`${styles.section} ${styles.coreServices}`} aria-labelledby="services-heading">
-      <div className={styles.sectionHead}><div><p className={styles.eyebrow}>Three ways to move forward</p><h2 id="services-heading">What does your business need next?</h2></div><p>Three core services. Start with your website, your operations or your team’s use of AI.</p></div>
-      <div className={styles.coreGrid}>{serviceNeeds.map((service, i) => <article key={service.href} className={styles.coreCard} data-reveal="true"><ServiceSculpture kind={i} /><span className={styles.serviceNumber}>0{i + 1}</span><h3>{service.name}</h3><p>{serviceHighlights[i].value}</p><ul className={styles.capabilities}>{serviceHighlights[i].capabilities.map(item => <li key={item}>{item}</li>)}</ul><Link href={service.href} className={styles.textLink}>{service.href === "/ai-enablement" ? "AI consulting and employee training" : service.link} <span aria-hidden="true">↗</span></Link></article>)}</div>
+      <div className={styles.sectionHead}><div><p className={styles.eyebrow}>Three ways to move forward</p><h2 id="services-heading">Make your next move.</h2></div><p>A stronger presence. A smoother operation. A more capable team.</p></div>
+      <div className={styles.coreGrid}>{serviceNeeds.map((service, i) => <article key={service.href} className={styles.coreCard} data-reveal="true"><ServiceSculpture kind={i} /><span className={styles.serviceNumber}>0{i + 1}</span><h3>{service.name}</h3><p>{serviceHighlights[i].value}</p><details className={styles.serviceDetails}><summary>Explore the possibilities</summary><ul className={styles.capabilities}>{serviceHighlights[i].capabilities.map(item => <li key={item}>{item}</li>)}</ul></details><Link href={service.href} className={styles.textLink}>{service.href === "/ai-enablement" ? "AI consulting and employee training" : service.link} <span aria-hidden="true">↗</span></Link></article>)}</div>
       <div className={styles.moreServices}><h3>Support across all three</h3><p>Technology guidance and ongoing care, scoped to your needs.</p><Link href="/technology-advisory" className={styles.textLink}>Technology advisory →</Link><Link href="/managed-services-support" className={styles.textLink}>Maintenance &amp; support →</Link></div>
     </section>
 
-    <EffectsGallery />
-
     <ConnectedExperience />
 
-    <InvoiceDemoFeature />
+    <InvoiceDemoFeature editorial productScreen />
 
     <section id="featured-websites" className={`${styles.section} ${styles.portfolio}`} aria-labelledby="portfolio-heading">
       <div className={styles.sectionHead}><div><p className={styles.eyebrow}>Selected websites · Live and explorable</p><h2 id="portfolio-heading">Different businesses.<br />Distinct digital experiences.</h2></div><Link href="/work" className={styles.textLink}>Explore our work <span aria-hidden="true">→</span></Link></div>
-      <div className={styles.portfolioGrid}>{[featuredProjects[1], featuredProjects[2], featuredProjects[0], featuredProjects[3]].map(project => <article key={project.name} className={styles.portfolioCard} data-reveal="true">
+      <WorkRail>{[featuredProjects[1], featuredProjects[2], featuredProjects[0], featuredProjects[3]].map(project => <article key={project.name} className={styles.portfolioCard} data-reveal="true">
           <div className={styles.portfolioImage}><div className={styles.browserBar}><span aria-hidden="true">● ● ●</span><span>{new URL(project.url).hostname.replace(/^www\./, "")}</span></div><Image src={project.image === "bookstore" ? "/images/work/briarcrypt-storefront-20261113.jpg" : `/images/work/${project.image}-homepage-20261113.webp`} alt={project.alt} width={1008} height={700} unoptimized sizes="(max-width: 760px) calc(100vw - 48px), 44vw" /></div>
         <a href={project.url} className={styles.portfolioLink}><div className={styles.portfolioCopy}><p className={styles.portfolioType}>{project.type}</p><h3>{project.name}<span aria-hidden="true">↗</span></h3><p><strong className={styles.projectChallenge}>{project.challenge}</strong>{project.description}</p><span className={styles.portfolioStatus}>{project.status}</span><span className={styles.portfolioVisit}>{project.image === "bookstore" ? "Visit bookstore" : "Visit website"} <span aria-hidden="true">→</span></span></div>
         </a>
-      </article>)}</div>
+      </article>)}</WorkRail>
     </section>
     <div className={styles.proofBand} aria-label="Experience and project evidence"><p>Building practical technology <strong>since 2019.</strong></p><Link href="/work#teams-management">Explore Teams’ website &amp; staff workspace ↗</Link></div>
 
 
     <section id="our-purpose" className={`${styles.section} ${styles.whyUs}`} aria-labelledby="why-heading"><div><p className={styles.eyebrow}>Why 2Nspira</p><h2 id="why-heading">Human judgment.<br />Hands-on delivery.</h2><Link href="/about" className={styles.textLink}>Our story, since 2019 <span aria-hidden="true">→</span></Link></div><div><article><Users aria-hidden="true" size={25} strokeWidth={1.5} /><h3>People before technology</h3><p>Your customers and team shape the decisions.</p></article><article><ScanLine aria-hidden="true" size={25} strokeWidth={1.5} /><h3>Purpose in every build</h3><p>Accessible, tested and made to maintain.</p></article><article><Handshake aria-hidden="true" size={25} strokeWidth={1.5} /><h3>A clear working relationship</h3><p>Shared scope, visible progress, defined support.</p></article></div></section>
+    <EffectsGallery />
     <aside className={styles.studioNote} aria-label="Creative Studio"><p>Another side of 2Nspira: original ideas, stories and experiments.</p><Link href="/studio" className={styles.textLink}>Explore Creative Studio <span aria-hidden="true">↗</span></Link></aside>
-    <section className={styles.contact} aria-labelledby="contact-heading"><p className={styles.eyebrow}>Your next project starts here</p><h2 id="contact-heading">What would you like to improve?</h2><Link href="/contact" className={styles.lightButton}>Discuss Your Project <span aria-hidden="true">↗</span></Link><p>Tell us what is getting in the way. Send a message or book an introductory call to discuss a useful next step.</p></section>
+    <section className={styles.contact} aria-labelledby="contact-heading"><p className={styles.eyebrow}>Your next project starts here</p><h2 id="contact-heading">Let’s build<br />what’s next.</h2><Link href="/contact" className={styles.lightButton}>Discuss Your Project <span aria-hidden="true">↗</span></Link><p>Bring the challenge. We’ll help shape the next move.</p></section>
   </main>;
 }
