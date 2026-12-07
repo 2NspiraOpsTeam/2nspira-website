@@ -1,3 +1,4 @@
+import FeaturedWebsite from "@/components/FeaturedWebsite";
 import HomeTransformation from "@/components/HomeTransformation";
 import WorkRail from "@/components/WorkRail";
 import ServiceSculpture from "@/components/ServiceSculpture";
@@ -78,11 +79,7 @@ export default function Home() {
         <p>Websites, software and practical AI—designed around your business, built for the people who use them.</p>
         <div className={styles.actions}><Link href="/contact" className={styles.primaryButton}>Discuss Your Project <span aria-hidden="true">↗</span></Link><Link href="#find-the-right-service" className={styles.textLink}>Explore Our Services <span aria-hidden="true">→</span></Link></div>
       </div>
-      <div className={styles.heroProject}>
-        <div className={styles.browserBar}><span aria-hidden="true">● ● ●</span><span>Selected client work</span></div>
-        <div className={styles.deviceStage}><span className={styles.deviceLabel}>Designed for real life.<br />Ready for every screen.</span><Image src="/images/work/teams-mobile-20261113.webp" alt="Teams Management responsive property website on a mobile screen" width={420} height={740} priority unoptimized sizes="(max-width: 900px) 100vw, 50vw" /></div>
-        <Link href="/work#teams-management" className={styles.projectCaption}><span>Teams Management<br /><small>Published property website</small></span><span aria-hidden="true">↗</span></Link>
-      </div>
+      <FeaturedWebsite projects={featuredProjects.map(project => ({name:project.name,url:project.url,status:project.status,alt:project.alt,image:project.image === "bookstore" ? "/images/work/briarcrypt-storefront-20261113.jpg" : `/images/work/${project.image}-homepage-20261113.webp`}))} />
     </section>
     <HomeTransformation />
     <section id="find-the-right-service" className={`${styles.section} ${styles.coreServices}`} aria-labelledby="services-heading">
