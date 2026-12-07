@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/InteractiveImage";
 import type { ReactNode } from "react";
 import styles from "./EditorialHero.module.css";
 

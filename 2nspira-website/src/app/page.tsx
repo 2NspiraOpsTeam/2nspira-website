@@ -1,8 +1,9 @@
+import EffectsGallery from "@/components/EffectsGallery";
 import ServiceSculpture from "@/components/ServiceSculpture";
 import HomepageEffects from "@/components/HomepageEffects";
 import ConnectedExperience from "@/components/ConnectedExperience";
 import InvoiceDemoFeature from "@/components/demos/InvoiceDemoFeature";
-import Image from "next/image";
+import Image from "@/components/InteractiveImage";
 import { PanelsTopLeft, Workflow, Compass, Users, ScanLine, Handshake } from "lucide-react";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -76,11 +77,11 @@ export default function Home() {
         <p>We build and improve business websites, connect operations with custom software, and help organizations adopt AI responsibly. Human-led expertise, built around your customers and your team.</p>
         <div className={styles.actions}><Link href="/contact" className={styles.primaryButton}>Discuss Your Project <span aria-hidden="true">↗</span></Link><Link href="#find-the-right-service" className={styles.textLink}>Explore Our Services <span aria-hidden="true">→</span></Link></div>
       </div>
-      <Link href="/work#teams-management" className={styles.heroProject} data-depth="hero">
+      <div className={styles.heroProject}>
         <div className={styles.browserBar}><span aria-hidden="true">● ● ●</span><span>Selected client work</span></div>
         <div className={styles.deviceStage}><span className={styles.deviceLabel}>Designed for real life.<br />Ready for every screen.</span><Image src="/images/work/teams-mobile-20261113.webp" alt="Teams Management responsive property website on a mobile screen" width={420} height={740} priority unoptimized sizes="(max-width: 900px) 100vw, 50vw" /></div>
-        <div className={styles.projectCaption}><span>Teams Management<br /><small>Published property website</small></span><span aria-hidden="true">↗</span></div>
-      </Link>
+        <Link href="/work#teams-management" className={styles.projectCaption}><span>Teams Management<br /><small>Published property website</small></span><span aria-hidden="true">↗</span></Link>
+      </div>
     </section>
     <section id="find-the-right-service" className={`${styles.section} ${styles.coreServices}`} aria-labelledby="services-heading">
       <div className={styles.sectionHead}><div><p className={styles.eyebrow}>Three ways to move forward</p><h2 id="services-heading">What does your business need next?</h2></div><p>Three core services. Start with your website, your operations or your team’s use of AI.</p></div>
@@ -88,16 +89,17 @@ export default function Home() {
       <div className={styles.moreServices}><h3>Support across all three</h3><p>Technology guidance and ongoing care, scoped to your needs.</p><Link href="/technology-advisory" className={styles.textLink}>Technology advisory →</Link><Link href="/managed-services-support" className={styles.textLink}>Maintenance &amp; support →</Link></div>
     </section>
 
+    <EffectsGallery />
+
     <ConnectedExperience />
 
     <InvoiceDemoFeature />
 
     <section id="featured-websites" className={`${styles.section} ${styles.portfolio}`} aria-labelledby="portfolio-heading">
       <div className={styles.sectionHead}><div><p className={styles.eyebrow}>Selected websites · Live and explorable</p><h2 id="portfolio-heading">Different businesses.<br />Distinct digital experiences.</h2></div><Link href="/work" className={styles.textLink}>Explore our work <span aria-hidden="true">→</span></Link></div>
-      <div className={styles.portfolioGrid}>{[featuredProjects[1], featuredProjects[2], featuredProjects[0], featuredProjects[3]].map(project => <article key={project.name} className={styles.portfolioCard} data-depth="project" data-reveal="true">
-        <a href={project.url} className={styles.portfolioLink}>
+      <div className={styles.portfolioGrid}>{[featuredProjects[1], featuredProjects[2], featuredProjects[0], featuredProjects[3]].map(project => <article key={project.name} className={styles.portfolioCard} data-reveal="true">
           <div className={styles.portfolioImage}><div className={styles.browserBar}><span aria-hidden="true">● ● ●</span><span>{new URL(project.url).hostname.replace(/^www\./, "")}</span></div><Image src={project.image === "bookstore" ? "/images/work/briarcrypt-storefront-20261113.jpg" : `/images/work/${project.image}-homepage-20261113.webp`} alt={project.alt} width={1008} height={700} unoptimized sizes="(max-width: 760px) calc(100vw - 48px), 44vw" /></div>
-          <div className={styles.portfolioCopy}><p className={styles.portfolioType}>{project.type}</p><h3>{project.name}<span aria-hidden="true">↗</span></h3><p><strong className={styles.projectChallenge}>{project.challenge}</strong>{project.description}</p><span className={styles.portfolioStatus}>{project.status}</span><span className={styles.portfolioVisit}>{project.image === "bookstore" ? "Visit bookstore" : "Visit website"} <span aria-hidden="true">→</span></span></div>
+        <a href={project.url} className={styles.portfolioLink}><div className={styles.portfolioCopy}><p className={styles.portfolioType}>{project.type}</p><h3>{project.name}<span aria-hidden="true">↗</span></h3><p><strong className={styles.projectChallenge}>{project.challenge}</strong>{project.description}</p><span className={styles.portfolioStatus}>{project.status}</span><span className={styles.portfolioVisit}>{project.image === "bookstore" ? "Visit bookstore" : "Visit website"} <span aria-hidden="true">→</span></span></div>
         </a>
       </article>)}</div>
     </section>

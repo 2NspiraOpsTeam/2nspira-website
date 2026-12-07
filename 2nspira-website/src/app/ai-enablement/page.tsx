@@ -7,7 +7,7 @@ import { Compass, UsersRound, Workflow, Database, ShieldCheck, ChartNoAxesCombin
 import polish from "@/components/ServicePolish.module.css";
 import { publicPageMetadata } from "@/lib/pageMetadata";
 import type { Metadata } from "next";
-import Image from "next/image";
+import Image from "@/components/InteractiveImage";
 import Link from "next/link";
 import ServiceEffects from "@/components/ServiceEffects";
 import ServiceQuestions from "@/components/ServiceQuestions";
@@ -97,8 +97,8 @@ export default function Page() {
             <p className="mt-4 leading-7 text-body">Get AI-ready. Put AI to work. Keep it accountable.</p>
             <div className="mt-7 flex flex-wrap gap-3"><Link href="/contact?service=ai#contact-message" className={buttonPrimary}>Discuss Your Project</Link><Link href="/resources/ai-readiness-scorecard" className={buttonSecondary}>Take the free readiness scorecard</Link><a href="#ai-offers-heading" className={buttonSecondary}>Find your starting point ↓</a></div>
           </div>
-          <figure className="overflow-hidden rounded-[2rem] border border-line bg-white shadow-xl"><Link href="/resources/ai-readiness-scorecard" className="block focus-visible:outline-2 focus-visible:outline-accent" aria-label="Explore the AI Readiness Scorecard">
-            <Image src="/images/engagement/ai-readiness-screen-20261116.webp" alt="Actual AI Readiness Scorecard showing assessment sectors and practical readiness priorities." width={1440} height={1000} sizes="(min-width: 1024px) 552px, calc(100vw - 32px)" unoptimized fetchPriority="high" className="h-auto w-full" /></Link><figcaption className="border-t border-line px-5 py-4 text-xs leading-6 text-muted">Our AI Readiness Scorecard · Explore your starting point</figcaption>
+          <figure className="overflow-hidden rounded-[2rem] border border-line bg-white shadow-xl"><div>
+            <Image src="/images/engagement/ai-readiness-screen-20261116.webp" alt="Actual AI Readiness Scorecard showing assessment sectors and practical readiness priorities." width={1440} height={1000} sizes="(min-width: 1024px) 552px, calc(100vw - 32px)" unoptimized fetchPriority="high" className="h-auto w-full" /></div><figcaption className="border-t border-line px-5 py-4 text-xs leading-6 text-muted">Our AI Readiness Scorecard · Explore your starting point</figcaption>
           </figure>
         </div>
         <p className="mt-8 border-t border-line pt-5 text-sm font-medium text-muted">We don’t just help you adopt AI. We help you build the capabilities to succeed with it.</p>
@@ -141,7 +141,7 @@ export default function Page() {
           { image: "", width: 1672, height: 941, alt: "", eyebrow: "Hands-on AI practice", title: "An AI team still needs a human lead.", text: "Jeffrey shares lessons from building a multi-agent workflow: coordination, model choices, and human oversight.", href: "/post/building-ai-team-multi-agent-workflow-lessons", label: "Read the field notes" },
           { image: "/images/work/teams-homepage-20261113.webp", width: 1440, height: 1000, alt: "Teams Management property discovery website built by 2Nspira.", eyebrow: "Published project · Teams Management", title: "Make the next step easier to find.", text: "The challenge: help residents and businesses find the right property and reach the right team. We connected property discovery, galleries, location information and inquiry journeys in one website.", href: "/work", label: "Explore the project story" }
         ].map(item => <article key={item.title} className={`overflow-hidden ${cardFlat} ${!item.image ? "flex flex-col justify-center" : ""}`}>
-          {item.image && <a href={item.href} className="block focus-visible:outline-2 focus-visible:outline-accent"><Image src={item.image} alt={item.alt} width={item.width} height={item.height} sizes="(min-width: 768px) 540px, calc(100vw - 32px)" unoptimized className="aspect-[16/9] w-full object-cover" /></a>}
+          {item.image && <div><Image src={item.image} alt={item.alt} width={item.width} height={item.height} sizes="(min-width: 768px) 540px, calc(100vw - 32px)" unoptimized className="aspect-[16/9] w-full object-cover" /></div>}
           <div className="p-6 sm:p-8"><p className="text-xs font-semibold uppercase tracking-widest text-accent">{item.eyebrow}</p><h3 className={`mt-3 ${h3}`}>{item.title}</h3><p className="mt-3 leading-7 text-body">{item.text}</p><a href={item.href} className={`mt-4 inline-flex min-h-11 items-center ${linkInline}`}>{item.label} →</a></div>
         </article>)}
       </div>

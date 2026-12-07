@@ -3,7 +3,7 @@ import Link from "next/link";
 import ServiceConversation from "./ServiceConversation";
 import ServiceFit from "./ServiceFit";
 import ServiceQuestions, { type ServiceQuestion } from "./ServiceQuestions";
-import Image from "next/image";
+import Image from "./InteractiveImage";
 import Reveal from "./Reveal";
 import { AccentRule, AmbientField, EyebrowPill } from "./VisualAccents";
 import {
@@ -173,7 +173,7 @@ export default function ServicePage({
                 <Reveal key={item.title} delay={index * 60} variant={isEditorial && index % 2 === 1 ? "fade" : "rise"}>
                   <article className={`h-full p-6 ${card} ${isEditorial ? "motion-safe:md:hover:-translate-y-1" : ""}`}>
                     <h3 className={h3}>{item.title}</h3>
-                    <p className="mt-3 text-sm leading-7 text-body">{item.text}</p>
+                    <details className="mt-3"><summary className="min-h-11 cursor-pointer py-3 text-sm font-medium text-accent">Explore {item.title.toLowerCase()}</summary><p className="text-sm leading-7 text-body">{item.text}</p></details>
                     {item.details && <details className="mt-5 border-t border-line pt-4">
                       <summary className="min-h-11 cursor-pointer rounded py-2 text-sm font-medium text-accent focus-visible:outline-2 focus-visible:outline-accent">What this can include</summary>
                       <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-7 text-body">{item.details.map(detail => <li key={detail}>{detail}</li>)}</ul>
@@ -210,9 +210,7 @@ export default function ServicePage({
                   {String(index + 1).padStart(2, "0")}
                 </p>
                 <h3 className={`mt-4 ${h3}`}>{step.title}</h3>
-                <p className={`mt-3 text-sm leading-7 ${""}`}>
-                  <span className="text-body">{step.text}</span>
-                </p>
+                <details className="mt-3"><summary className="min-h-11 cursor-pointer py-3 text-sm font-medium text-accent">How this works</summary><p className="text-sm leading-7 text-body">{step.text}</p></details>
               </article></Reveal>
             ))}
           </div>
@@ -278,7 +276,7 @@ export default function ServicePage({
                     <div className={isEditorial ? `h-full p-6 ${cardFlat}` : ""}>
                       <p className="text-xs font-semibold uppercase tracking-widest text-accent">Stage {index + 1}</p>
                       <h3 className={`mt-3 ${h3}`}>{stage.title}</h3>
-                      <p className="mt-3 text-sm leading-7 text-body">{stage.text}</p>
+                      <details className="mt-3"><summary className="min-h-11 cursor-pointer py-3 text-sm font-medium text-accent">Explore this stage</summary><p className="text-sm leading-7 text-body">{stage.text}</p></details>
                     </div>
                   </div>
                 </Reveal>
