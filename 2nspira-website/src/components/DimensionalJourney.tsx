@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { ArrowRight, Check, Compass, Layers3, Route, ShieldCheck, Search, PanelsTopLeft, Rocket, Workflow, KeyRound, Navigation, MessageSquare, ClipboardCheck, ChartNoAxesCombined } from "lucide-react";
+import { ArrowRight, Check, Compass, Route, ShieldCheck, Search, PanelsTopLeft, Rocket, Workflow, KeyRound, Navigation, MessageSquare, ClipboardCheck, ChartNoAxesCombined } from "lucide-react";
 import styles from "./DimensionalJourney.module.css";
 type Step = { title: string; text: string; output?: string };
 const icons = { websites: [Search, PanelsTopLeft, Rocket], software: [Route, Workflow, KeyRound], ai: [Search, Compass, ShieldCheck, Workflow, ChartNoAxesCombined], advisory: [Compass, Route, Navigation], support: [MessageSquare, ShieldCheck, ClipboardCheck] };
