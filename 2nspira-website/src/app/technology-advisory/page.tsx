@@ -1,3 +1,4 @@
+import DimensionalJourney from "@/components/DimensionalJourney";
 import ServiceSignature from "@/components/ServiceSignature";
 import BreadcrumbList from "@/components/BreadcrumbList";
 import ExecutiveLensesCarousel from "@/components/ExecutiveLensesCarousel";
@@ -14,7 +15,6 @@ import ServiceConversation from "@/components/ServiceConversation";
 import ServiceQuestions from "@/components/ServiceQuestions";
 import { AmbientField, EyebrowPill } from "@/components/VisualAccents";
 import {
-  card,
   cardFlat,
   eyebrow,
   h2,
@@ -123,7 +123,7 @@ export default function TechnologyAdvisoryPage() {
       <section className={sectionBand} aria-labelledby="approach-heading">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <p className={eyebrow}>Clarity → Direction → Execution</p><h2 id="approach-heading" className={`mt-4 max-w-3xl ${h2}`}>From competing priorities to coordinated progress</h2>
-          <div className="mt-10 grid gap-6 md:grid-cols-3">{approach.map((step, index) => <Reveal key={step.title} delay={index * 80} className="h-full"><article data-process-step className={`h-full p-7 ${card} ${styles.step}`}><span className={styles.stepNumber}>{String(index + 1).padStart(2, "0")}</span><h3 className={`mt-5 ${h3}`}>{step.title}</h3><details className="mt-3"><summary className="min-h-11 cursor-pointer py-3 text-sm font-medium text-accent">Explore the details</summary><p className="text-sm leading-7 text-body">{step.text}</p></details></article></Reveal>)}</div>
+          <DimensionalJourney kind="advisory" steps={approach} />
         </div>
       </section>
       <section className={section} aria-labelledby="deliverables-heading">

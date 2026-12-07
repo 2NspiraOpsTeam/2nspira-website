@@ -1,3 +1,5 @@
+import DimensionalJourney from "@/components/DimensionalJourney";
+import AIStartingPoints from "@/components/AIStartingPoints";
 import ServiceSignature from "@/components/ServiceSignature";
 import InvoiceDemoFeature from "@/components/demos/InvoiceDemoFeature";
 import offersStyles from "./offers.module.css";
@@ -112,8 +114,8 @@ export default function Page() {
       <EyebrowPill>Four ways forward</EyebrowPill>
       <h2 id="ai-offers-heading" className={`mt-5 scroll-mt-28 ${h2}`}>Start where you are.</h2>
       <p className={`max-w-2xl ${lead}`}>Choose the help your team needs now.</p>
-      <nav aria-label="AI engagement options" className={offersStyles.choices}>{offers.map((offer, i) => <a key={offer.id} href={`#${offer.id}`} className={offersStyles.choice}><span>0{i + 1}</span>{["We need a plan", "We need team training", "We need implementation", "We need ongoing support"][i]}<ArrowRight size={18} aria-hidden="true" /></a>)}</nav>
-      <div className="mt-8 grid gap-6 lg:grid-cols-2">{offers.map((offer) => { return <article id={offer.id} key={offer.id} aria-labelledby={`${offer.id}-title`} className={`${offersStyles.offer} ${cardFlat}`}>
+      <AIStartingPoints />
+      <div className="mt-8 grid gap-6 lg:grid-cols-2">{offers.map((offer) => { return <article id={offer.id} tabIndex={-1} key={offer.id} aria-labelledby={`${offer.id}-title`} className={`${offersStyles.offer} ${cardFlat}`}>
         <div className={offersStyles.offerBody}><p className="text-xs font-semibold uppercase tracking-widest text-accent">{offer.step}</p>
         <h3 id={`${offer.id}-title`} className={`mt-3 ${h3}`}>{offer.title}</h3>
         <p className="mt-3 leading-7 text-body">{offer.problem}</p>
@@ -130,8 +132,8 @@ export default function Page() {
       <EyebrowPill>A clear path, not a leap</EyebrowPill>
       <h2 id="ai-roadmap-heading" className={`mt-5 scroll-mt-28 ${h2}`}>Small steps. Shared confidence.</h2>
       <p className={`max-w-2xl ${lead}`}>Move from understanding the opportunity to improving real work. We adapt the path to your priorities.</p>
-      <p className="mt-6 text-sm font-semibold tracking-wide text-accent">Discover → Align → Prepare → Implement → Improve</p>
-      <details className={offersStyles.scopeDetails}><summary>Explore the five-stage approach</summary><div className="mt-5 grid gap-5 sm:grid-cols-2">{stages.map(stage => <div key={stage.title}><h3 className="font-medium text-ink">{stage.title}</h3><p className="mt-2 text-sm leading-6 text-body">{stage.text}</p><p className="mt-2 text-sm font-medium text-accent">{stage.output}</p></div>)}</div><p className="mt-5 text-sm leading-6 text-muted">Choose only the stages you need. Deliverables and responsibilities are agreed in your scope.</p></details>
+      <DimensionalJourney kind="ai" steps={stages} />
+      <p className="mt-5 text-sm leading-6 text-muted">Choose only the stages you need. Deliverables and responsibilities are agreed in your scope.</p>
       <details id="ai-capabilities-heading" className={offersStyles.scopeDetails}><summary>What makes an organization AI-ready?</summary><div className="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{dimensions.map((item, i) => { const Icon = dimensionIcons[i]; return <div key={item.title}><Icon aria-hidden="true" size={24} className="text-accent" /><h3 className="mt-3 font-medium text-ink">{item.title}</h3><p className="mt-2 text-sm leading-6 text-body">{item.text}</p></div>; })}</div></details>
     </div></section>
     <section className={sectionBand} aria-labelledby="ai-work-heading"><div className="mx-auto max-w-6xl px-4 sm:px-6">

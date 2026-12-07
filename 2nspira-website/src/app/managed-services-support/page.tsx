@@ -1,14 +1,14 @@
+import DimensionalJourney from "@/components/DimensionalJourney";
 import ServiceSignature from "@/components/ServiceSignature";
-import { ClipboardCheck, ShieldCheck, RefreshCw, Check } from "lucide-react";
+import { Check } from "lucide-react";
 import ManagedSupportOptions from "@/components/ManagedSupportOptions";
 import ServiceEffects from "@/components/ServiceEffects";
-import Reveal from "@/components/Reveal";
 import Link from "next/link";
 import EditorialHero from "@/components/EditorialHero";
 import ServiceJourney from "@/components/ServiceJourney";
 import ServiceQuestions from "@/components/ServiceQuestions";
 import { publicPageMetadata } from "@/lib/pageMetadata";
-import { buttonPrimary, buttonSecondary, cardFlat, h1, h2, h3, lead, pageMain, section, sectionBand } from "@/components/ui";
+import { buttonPrimary, buttonSecondary, cardFlat, h1, h2, lead, pageMain, section, sectionBand } from "@/components/ui";
 const description = "Scoped hosting coordination, website maintenance, monitoring and enhancements, with clear responsibilities and an agreed support process.";
 export const metadata = publicPageMetadata({ title: "Managed Services & Support", description, path: "/managed-services-support" });
 export default function ManagedSupportPage() {
@@ -18,11 +18,11 @@ export default function ManagedSupportPage() {
     <section id="support-options" className={`${section} scroll-mt-24`} aria-labelledby="support-options-heading"><div className="mx-auto max-w-6xl px-4 sm:px-6"><h2 id="support-options-heading" className={h2}>What would you like to keep moving?</h2><p className="mt-4 max-w-2xl leading-7 text-body">Choose a starting point. We confirm system suitability, responsibilities and fees before work begins.</p><ManagedSupportOptions /></div></section>
     <ServiceSignature kind="support" />
     <ServiceJourney service="support" />
-    <section className={sectionBand} aria-labelledby="support-process-heading"><div className="mx-auto max-w-6xl px-4 sm:px-6"><p className="text-sm font-semibold uppercase tracking-widest text-accent">A clear path forward</p><h2 id="support-process-heading" className={`mt-3 ${h2}`}>Request. Agree. Follow through.</h2><ol className="mt-8 grid gap-5 md:grid-cols-3">{[
-      { title: "Understand the request", short: "The right context. A clear owner.", detail: "Describe the issue or desired change. Confirm priority, ownership and whether it falls within the agreement.", Icon: ClipboardCheck },
-      { title: "Agree the change", short: "Your approval. An agreed plan.", detail: "Agree any additional scope or cost, review risks and carry out the authorized change.", Icon: ShieldCheck },
-      { title: "Check and follow through", short: "Verification. A recorded next step.", detail: "Check the affected experience, record the outcome and identify follow-up or third-party dependencies.", Icon: RefreshCw },
-    ].map(({title,short,detail,Icon},index) => <li key={title}><Reveal delay={index*70} className="h-full"><article data-service-card className={`relative h-full overflow-hidden p-6 ${cardFlat}`}><span data-service-rule aria-hidden="true" /><div className="flex items-start justify-between"><span data-service-icon><Icon size={24} aria-hidden="true" /></span><span className="text-sm font-semibold text-accent">0{index+1}</span></div><h3 className={h3}>{title}</h3><p className="mt-3 text-sm leading-6 text-body">{short}</p><details className="mt-3"><summary className="min-h-11 cursor-pointer rounded py-2 text-sm font-medium text-accent focus-visible:outline-2 focus-visible:outline-accent">See this step</summary><p className="mt-2 text-sm leading-7 text-body">{detail}</p></details></article></Reveal></li>)}</ol>
+    <section className={sectionBand} aria-labelledby="support-process-heading"><div className="mx-auto max-w-6xl px-4 sm:px-6"><p className="text-sm font-semibold uppercase tracking-widest text-accent">A clear path forward</p><h2 id="support-process-heading" className={`mt-3 ${h2}`}>Request. Agree. Follow through.</h2><DimensionalJourney kind="support" steps={[
+      { title: "Understand the request", text: "Describe the issue or desired change. Confirm priority, ownership and whether it falls within the agreement." },
+      { title: "Agree the change", text: "Agree any additional scope or cost, review risks and carry out the authorized change." },
+      { title: "Check and follow through", text: "Check the affected experience, record the outcome and identify follow-up or third-party dependencies." }
+    ]} />
     <details className={`mt-6 p-6 ${cardFlat}`}><summary className="min-h-11 cursor-pointer rounded py-2 font-medium text-ink focus-visible:outline-2 focus-visible:outline-accent">What does a service report cover?</summary><p className="mt-3 text-sm leading-6 text-muted">Example fields—not a client report or performance claim.</p><div className="mt-5 grid gap-4 md:grid-cols-3">{[["Reviewed", "Systems, checks and findings."], ["Changed", "Authorized work and verification evidence."], ["Next", "Open dependencies, owners and upcoming priorities."]].map(([title,text]) => <div key={title} className="rounded-xl bg-canvas-deep p-4"><h3 className="font-medium text-ink">{title}</h3><p className="mt-2 text-sm leading-6 text-body">{text}</p></div>)}</div></details></div></section>
     <ServiceQuestions items={[{ question: "Can you support a system built by someone else?", answer: "Tell us what you have. We review the technology, documentation, access and dependencies before deciding whether we can propose support. Acceptance or takeover is not guaranteed." }, { question: "Does this include emergency or 24/7 support?", answer: "No round-the-clock coverage, response time, uptime guarantee or unlimited changes are implied. Coverage, escalation, backup responsibilities and response expectations must be agreed explicitly." }, { question: "What remains outside the agreement?", answer: "Unlisted systems, third-party outages, license fees and new project work are not automatically included. We identify dependencies and agree any additional scope before proceeding." }, { question: "What should I share first?", answer: "Your public site or system description, current provider if relevant, priorities and desired coverage. Do not send passwords, credentials or sensitive client records through the public form." }]} />
     <section className={section}><div className="mx-auto max-w-3xl px-4 text-center sm:px-6"><h2 className={h2}>Make ongoing support easier to understand.</h2><p className={lead}>Bring your system, priorities and questions. We’ll establish whether there is a practical fit before proposing coverage.</p><Link href="/contact?service=support#contact-message" className={`mt-7 ${buttonPrimary}`}>Discuss managed support</Link></div></section>
