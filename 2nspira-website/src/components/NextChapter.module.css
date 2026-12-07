@@ -1,0 +1,23 @@
+.chapter { max-width: 1200px; margin: 0 auto; padding: 64px 24px 48px; color: #23364b; }
+.heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; }
+.heading p { font-size: 11px; letter-spacing: .16em; color: #4a6fa5; font-weight: 700; }
+.heading h2 { font-size: clamp(24px, 3vw, 36px); line-height: 1.2; max-width: 680px; margin-top: 12px; letter-spacing: -.035em; }
+.heading button { flex-shrink: 0; min-height: 44px; padding: 10px 16px; border: 1px solid #a8bed4; border-radius: 99px; font-size: 12px; cursor: pointer; background: white; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 24px; padding: 36px 0 24px; perspective: 1200px; }
+.card { position: relative; display: block; min-height: 220px; padding: 28px; border-radius: 20px; border: 1px solid #b8c9da; background: linear-gradient(145deg, #fff, #edf2f7); box-shadow: 0 6px 0 -2px #d3deea, 0 12px 0 -4px #e0e7ef, 0 25px 40px -24px #23364b66; transition: transform 600ms cubic-bezier(.2,.8,.2,1), box-shadow 400ms ease; }
+.number { color: #557699; font-size: 12px; letter-spacing: .1em; }
+.card h3 { margin-top: 30px; font-size: 22px; letter-spacing: -.03em; font-weight: 600; }
+.card p { margin-top: 12px; font-size: 14px; line-height: 1.7; max-width: 26ch; }
+.arrow { position: absolute; right: 22px; top: 22px; font-size: 24px; }
+.card:focus-visible, .heading button:focus-visible { outline: 3px solid #4a6fa5; outline-offset: 5px; }
+@media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+ .chapter[data-spread="false"] .card:first-child { transform: rotateY(10deg) rotateZ(-2deg); }
+ .chapter[data-spread="false"] .card:last-child { transform: rotateY(-10deg) rotateZ(2deg); }
+ .chapter[data-spread="false"] .card:nth-child(2) { transform: translateZ(24px) translateY(-8px); }
+ .chapter .card:is(:hover, :focus-visible) { transform: translateY(-8px); box-shadow: 0 6px 0 -2px #b8ccdf, 0 28px 48px -22px #23364b77; }
+}
+@media (max-width: 767px) { .heading { align-items: start; flex-direction: column; } .cards { grid-template-columns: 1fr; gap: 22px; } .card { min-height: 170px; } .card h3 { margin-top: 18px; } .heading button { display: none; } }
+@media (prefers-reduced-motion: reduce) { .card { transform: none; transition: none; } .heading button { display: none; } }
+
+.chapter[data-tone="creative"] .card { background: linear-gradient(145deg, #fff, #f0edf6); border-color: #c7bedb; }
+.chapter[data-tone="connected"] .card { background: linear-gradient(145deg, #fff, #e9f2ee); border-color: #afcec0; }
