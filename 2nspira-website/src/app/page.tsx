@@ -72,9 +72,9 @@ export default function Home() {
     <section className={styles.launchHero} aria-labelledby="hero-heading">
       <div className={styles.launchCopy}>
         <HomepageEffects />
-        <p className={styles.eyebrow}>Human-led. AI-enabled. Built for your business.</p>
-        <h1 id="hero-heading">Websites. Custom software.<br /><span>AI that works for your team.</span></h1>
-        <p>We build and improve business websites, connect operations with custom software, and help organizations adopt AI responsibly. Human-led expertise, built around your customers and your team.</p>
+        <p className={styles.eyebrow}>Websites · Custom software · Practical AI</p>
+        <h1 id="hero-heading">Better websites.<br /><span>Smarter ways to work.</span></h1>
+        <p>Websites, software and practical AI—designed around your business, built for the people who use them.</p>
         <div className={styles.actions}><Link href="/contact" className={styles.primaryButton}>Discuss Your Project <span aria-hidden="true">↗</span></Link><Link href="#find-the-right-service" className={styles.textLink}>Explore Our Services <span aria-hidden="true">→</span></Link></div>
       </div>
       <div className={styles.heroProject}>
