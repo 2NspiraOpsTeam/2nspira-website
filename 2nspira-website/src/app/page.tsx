@@ -1,6 +1,5 @@
 import HomeTransformation from "@/components/HomeTransformation";
 import WorkRail from "@/components/WorkRail";
-import EffectsGallery from "@/components/EffectsGallery";
 import ServiceSculpture from "@/components/ServiceSculpture";
 import HomepageEffects from "@/components/HomepageEffects";
 import ConnectedExperience from "@/components/ConnectedExperience";
@@ -108,7 +107,6 @@ export default function Home() {
 
 
     <section id="our-purpose" className={`${styles.section} ${styles.whyUs}`} aria-labelledby="why-heading"><div><p className={styles.eyebrow}>Why 2Nspira</p><h2 id="why-heading">Human judgment.<br />Hands-on delivery.</h2><Link href="/about" className={styles.textLink}>Our story, since 2019 <span aria-hidden="true">→</span></Link></div><div><article><Users aria-hidden="true" size={25} strokeWidth={1.5} /><h3>People before technology</h3><p>Your customers and team shape the decisions.</p></article><article><ScanLine aria-hidden="true" size={25} strokeWidth={1.5} /><h3>Purpose in every build</h3><p>Accessible, tested and made to maintain.</p></article><article><Handshake aria-hidden="true" size={25} strokeWidth={1.5} /><h3>A clear working relationship</h3><p>Shared scope, visible progress, defined support.</p></article></div></section>
-    <EffectsGallery />
     <aside className={styles.studioNote} aria-label="Creative Studio"><p>Another side of 2Nspira: original ideas, stories and experiments.</p><Link href="/studio" className={styles.textLink}>Explore Creative Studio <span aria-hidden="true">↗</span></Link></aside>
     <section className={styles.contact} aria-labelledby="contact-heading"><p className={styles.eyebrow}>Your next project starts here</p><h2 id="contact-heading">Let’s build<br />what’s next.</h2><Link href="/contact" className={styles.lightButton}>Discuss Your Project <span aria-hidden="true">↗</span></Link><p>Bring the challenge. We’ll help shape the next move.</p></section>
   </main>;

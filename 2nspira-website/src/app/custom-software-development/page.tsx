@@ -6,8 +6,7 @@ import { ArrowRight, LayoutDashboard, PanelsTopLeft, Workflow } from "lucide-rea
 import Reveal from "@/components/Reveal";
 import ServiceQuestions from "@/components/ServiceQuestions";
 import PlatformCarousel from "@/components/platforms/PlatformCarousel";
-import { initialContent } from "@/lib/platforms/seed";
-import { publicContent } from "@/lib/platforms/model";
+import { publishedContent } from "@/lib/platforms/server";
 import { publicPageMetadata } from "@/lib/pageMetadata";
 import { buttonPrimary, buttonSecondary, cardFlat, h1, h2, h3, lead, linkInline, pageMain, section, sectionBand } from "@/components/ui";
 import styles from "./software.module.css";
@@ -22,7 +21,7 @@ const capabilities = [
 ];
 export const dynamic = "force-dynamic";
 export default async function SoftwarePage() {
-  const platforms = publicContent(initialContent()); // Read-only design sandbox: no production D1 binding.
+  const platforms = await publishedContent();
   return <main id="main-content" className={`${pageMain} ${styles.page}`}>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Service", name: "Custom Software Development", description, url: "https://2nspira.com/custom-software-development", provider: { "@id": "https://2nspira.com/#organization" } }).replace(/</g, "\\u003c") }} />
     <section className={styles.hero} aria-labelledby="software-heading"><div className={styles.heroGrid}>
