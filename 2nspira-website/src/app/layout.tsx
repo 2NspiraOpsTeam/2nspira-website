@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { publishedStudio } from "@/lib/studio/server";
 import { studioNavigation } from "@/lib/studio/model";
 import { StudioNavigationProvider } from "@/components/studio/StudioNavigation";
+import SiteDimensions from "@/components/SiteDimensions";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import Analytics from "@/components/Analytics";
@@ -156,7 +157,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <StudioNavigationProvider initial={studioLinks}><Header />
         <MarketingEvents />
         <WebsiteChat />
-        {children}
+        <SiteDimensions>{children}</SiteDimensions>
         <Footer />
         </StudioNavigationProvider>
       </Analytics>

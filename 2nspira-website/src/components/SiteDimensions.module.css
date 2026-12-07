@@ -1,0 +1,35 @@
+.scope { flex: 1; min-width: 0; }
+/* A dimensional chapter marker, including quiet legal and reading pages. */
+.scope main h1::after {
+  content: ""; display: block; width: 62px; height: 5px; margin-top: 24px;
+  border-radius: 8px; background: linear-gradient(90deg, #4a6fa5, #aac6d5);
+  box-shadow: 5px 5px 0 #4a6fa526, 10px 10px 0 #4a6fa512;
+  transform: perspective(180px) rotateY(-22deg);
+}
+.scope main :is(:global(.effect-card), [data-catalog-card], figure) { perspective: 1000px; }
+/* Only visual children rotate: link/button hit planes and readable text stay fixed. */
+.scope main :is(:global(.effect-card), [data-catalog-card], figure) img {
+  transform-origin: center; transition: rotate 350ms ease, filter 350ms ease;
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+  .scope[data-site-depth="on"] main [data-depth-active="true"] img {
+    rotate: 1 0 0 var(--depth-y, 0deg);
+    transform: perspective(900px) rotateY(var(--depth-x, 0deg));
+    filter: drop-shadow(0 10px 12px #23364b16);
+  }
+  .scope[data-site-depth="on"] main :is(:global(.effect-card), [data-catalog-card]):is(:hover, :focus-within) {
+    box-shadow: 0 2px 0 #fff inset, 0 8px 0 -4px #cbd6e2, 0 22px 40px -18px #23364b55;
+    border-color: #8ca8c8;
+  }
+  .scope[data-site-depth="on"] main h1::after { animation: arrive 850ms ease both; }
+  @keyframes arrive { from { opacity: .4; transform: perspective(180px) rotateY(-65deg) translateX(-12px); } }
+}
+.preference { display: flex; justify-content: flex-end; max-width: 80rem; margin: auto; padding: 12px 24px; }
+.preference button { min-height: 44px; padding: 8px 14px; border: 1px solid #bac9d9; border-radius: 99px; background: #fafaf9; color: #334a65; font-size: 12px; cursor: pointer; }
+.preference button:hover { background: #e8eef5; }
+.preference button:focus-visible { outline: 3px solid #4a6fa5; outline-offset: 3px; }
+.scope[data-site-depth="off"] main h1::after { transform: none; box-shadow: none; }
+@media (prefers-reduced-motion: reduce) {
+  .scope main h1::after { animation: none; transform: none; }
+  .scope main [data-depth-active] img { rotate: none; transform: none; filter: none; }
+}
