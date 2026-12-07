@@ -2,8 +2,8 @@
   "source": "https://2nspira-market-intelligence.jcortez-36a.workers.dev",
   "opportunities": [
     {
-      "run_id": "mi-fe88d059ef7df039c4076e010ccada66",
-      "observed_at": "2026-12-05T06:02:53.476Z",
+      "run_id": "mi-19b6cbb3ba389666c20b7cf26104f842",
+      "observed_at": "2026-12-07T06:02:34.315Z",
       "record": {
         "candidate_id": "MI-001",
         "category": "Workflow automation / productized B2B service",
@@ -35,7 +35,7 @@
         "stage": "RESEARCH_COMPLETE / EXPERIMENT_PROPOSED_NOT_RUN",
         "owner_proposal": "Brian accountable; Adam prototype; Maya authorized recruitment only; independent QA reviewer not Brian",
         "experiment": "Local synthetic 30-invoice prototype, then 5 consented target-user sessions after approval",
-        "date_checked": "2026-11-28",
+        "date_checked": "2026-12-06",
         "outcome": "No interviews, purchases, revenue or product launch; unvalidated offer",
         "dedupe": "Adjacent to #185 acquisition; no new campaign. Excludes #186 Business Hub and payment-pilot checkout.",
         "change_note": "Three native supplier groups refreshed; Wave billing cadence now explicit in receipt. No demand upgrade/rescore; original71/current68 preserved.",
@@ -759,9 +759,9 @@
           ]
         },
         "buyer_problem_channel_key": "US B2B service firms / bookkeepers; 2–20 staff is a targeting hypothesis | Overdue-invoice exception review, reconciliation and human-approved follow-up | Bookkeeper/accountant referrals via Maya, subject to recruitment approval",
-        "checked_at": "2026-12-05T06:02:53.476032+00:00",
-        "record_version": "2026-12-05-nightly-v33",
-        "revision_note": "v33: inherited evidence dates preserved; MI002 scope-methodology only refreshed; no experiment outcome change",
+        "checked_at": "2026-12-06T06:03:14.713941+00:00",
+        "record_version": "2026-12-06-nightly-v34",
+        "revision_note": "Sunday decision review; MI002 scope/economics primary checks; unchanged candidate supply dates otherwise, no commercial evidence upgrade",
         "allocation_tag": "Adjacent",
         "allocation_rationale": "Strengthens current automation, website/accessibility or AI enablement/governance work.",
         "operating_model_30d": {
@@ -816,8 +816,8 @@
       }
     },
     {
-      "run_id": "mi-fe88d059ef7df039c4076e010ccada66",
-      "observed_at": "2026-12-05T06:02:53.476Z",
+      "run_id": "mi-19b6cbb3ba389666c20b7cf26104f842",
+      "observed_at": "2026-12-07T06:02:34.315Z",
       "record": {
         "candidate_id": "MI-002",
         "category": "Accessibility QA / niche productized service",
@@ -853,7 +853,7 @@
         "stage": "RESEARCH_COMPLETE / DISCOVERY_PROPOSED_NOT_RUN",
         "owner_proposal": "Brian accountable research; independent accessibility specialist for manual verification; Maya acquisition/RFP owner",
         "experiment": "Synthetic 5-page demo pack plus 3 consented vendor interviews; require 2 requests for scoped quote",
-        "date_checked": "2026-12-05",
+        "date_checked": "2026-12-06",
         "outcome": "No public website audited, bid identified, compliance certification or sale",
         "dedupe": "Complements #178/#185 acquisition and #183 QA; not a duplicate website redesign or internal accessibility audit.",
         "research_details": {
@@ -2040,6 +2040,29 @@
                 "https://www.deque.com/accessibility-services/audits-compliance-testing/"
               ],
               "evidence_grade": "supplier_only_no_demand_upgrade"
+            },
+            {
+              "date": "2026-12-06",
+              "observations": "# MI-002 Adjacent — sell a bounded repair workflow, not a marked-up audit\n## Decision / why now\nKeep score60 and deepest Adjacent research priority; not ready to offer a $1499 all-inclusive audit. Today's supplier checks make the cost/positioning conflict explicit, not a new demand trend. Accessible.org pricing says updated October29,2026: fully manual representative audits $1250–2750, technical support $195/hour and optional WCAG ACR $350. HalfAccessible offers $500 quick/top10/up to5templates versus $2000 complete/up to25templates, plus white-label agency services. Deque offers assessment, prioritized guidance and optional ACR, claiming 1–2week delivery; no numeric quote observed. Three independent supplier groups; scopes are not interchangeable subcontract bids. US public-sector web vendors/existing clients remain a targeting hypothesis, not verified buyers. Agency resale and report packaging alone are already served.\n## Concrete hypothesis and smallest next step\nHypothesis: remediation implementation and a traceable before/after acceptance ledger for existing websites may be useful *alongside a buyer's existing assessor*, rather than buying a retail audit inside our fixed price. This is the same MI002 buyer/problem/channel, not a new opportunity or approved repositioning. Before proposing recurring revenue, specify who authorizes each change, independent manual retest, supported templates, update frequency and scope-change orders. No compliance guarantee or new legal applicability claim.\nResearch-only next task: two-hour internal scope/cost comparison of buyer-supplied audit versus full outsourced assessment, using existing synthetic findings; reject if it requires unverified assessor substitution or cannot fit delivery ceiling. This planning task does not execute the separately gated customer experiment. Brian owns evidence; Adam engineering/Cleo protected frontend/Maya acquisition and qualified assessor are proposed dependencies, not accepted staffing. Brian cannot independently approve own build. Client code/data permissions, qualified human judgement, accounts, ongoing fixes/support and maintenance capacity remain gates.\n## Economics (assumptions, not margin proof)\nRetained proposed1499USD offer minus16h*$50,100tools and5%fee/refund reserve leaves524.05 before independent review/acquisition/build/support. Adding retail500 leaves24.05; retail1250 leaves-725.95. Do not double-count full internal and outsourced assessment: these are sensitivity bounds, not procurement quotes. Existing acquisition-adjusted conservative/base/optimistic first30day results remain -3660/-3085.95/-2111.90 with inputs preserved below and in v2 record; unknown compute/tax excluded. A recurring monitoring price is null until scope and support measured. No sold terms or customer revenue observed.\n## Conditional validation\nRetain10days/$150cash/12human-hour alternative experiment only after exact participant/channel/budget approval: independent qualified assessor accepts original five-template evidence/manual retest, modeled delivery<=975USD AND2/3eligible consenting clients request scoped1499USDquote with budget/path. Fail zero requests or unfilled reviewer gate; mixed/recruitment shortfall inconclusive. No test conducted. MI001 remains the preferred *commercial experiment proposal*, not an execution instruction.\n## Source limitations\nEnglish public current offers accessed December6; geography/taxes/currency checkout, availability and subcontract terms unverified. Publication date unknown except Accessible.org's stated update. These are supply/positioning constraints, not funded procurement, paid demand or an emerging trend. Exact URLs, UTC timestamps and full extracts below/in source-snapshots.json. Earlier legal/methodology/deep-dive source dates remain unchanged.\n",
+              "sources": [
+                {
+                  "url": "https://accessible.org/pricing/",
+                  "checked_at": "2026-12-06T06:01:22.517935+00:00",
+                  "status": 200
+                },
+                {
+                  "url": "https://www.deque.com/services/accessibility-audits/",
+                  "checked_at": "2026-12-06T06:01:22.518996+00:00",
+                  "status": 200
+                },
+                {
+                  "url": "https://www.halfaccessible.com/pricing",
+                  "checked_at": "2026-12-06T06:01:22.519487+00:00",
+                  "status": 200
+                }
+              ],
+              "decision": "DEEPEN_RESEARCH; reject unconditional audit resale at1499; investigate buyer-supplied assessment scope",
+              "demand_validated": false
             }
           ],
           "acceptance_scope_refresh_2026_12_05": {
@@ -2063,13 +2086,37 @@
               }
             ],
             "commercial_evidence_upgrade": false
-          }
+          },
+          "research_updates": [
+            {
+              "checked_at": "2026-12-07T06:02:34.315744+00:00",
+              "observation": "MI002 acceptance methodology",
+              "evidence_file": "source-snapshots.json",
+              "decision": "unchanged; supplier/methodology evidence only, no demand upgrade"
+            }
+          ],
+          "source_receipts": [
+            {
+              "url": "https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/",
+              "checked_at": "2026-12-07T06:01:20.640271+00:00",
+              "status": 200,
+              "final_url": "https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/",
+              "limitations": "Public supplier/methodology claim, not independently tested performance or demand. English current page; publication date/region applicability unknown."
+            },
+            {
+              "url": "https://www.w3.org/WAI/test-evaluate/",
+              "checked_at": "2026-12-07T06:01:20.641319+00:00",
+              "status": 200,
+              "final_url": "https://www.w3.org/WAI/test-evaluate/",
+              "limitations": "Public supplier/methodology claim, not independently tested performance or demand. English current page; publication date/region applicability unknown."
+            }
+          ]
         },
         "buyer_problem_channel_key": "US web agencies serving public-sector clients | Reproducible accessibility evidence, prioritized developer tickets and retest history | Existing agency/RFP channel via Maya; no bid or outreach authorized",
-        "checked_at": "2026-12-05T06:02:53.476032+00:00",
-        "record_version": "2026-12-05-nightly-v33",
-        "revision_note": "v33: inherited evidence dates preserved; MI002 scope-methodology only refreshed; no experiment outcome change",
-        "change_note": "W3C report generator not evaluation; quick checks not comprehensive. No demand upgrade.",
+        "checked_at": "2026-12-06T06:03:14.713941+00:00",
+        "record_version": "2026-12-06-nightly-v34",
+        "revision_note": "Sunday decision review; MI002 scope/economics primary checks; unchanged candidate supply dates otherwise, no commercial evidence upgrade",
+        "change_note": "MI002 acceptance methodology; no rescore, no commercial evidence upgrade; prior outcomes preserved.",
         "allocation_tag": "Adjacent",
         "allocation_rationale": "Strengthens current automation, website/accessibility or AI enablement/governance work.",
         "operating_model_30d": {
@@ -2124,8 +2171,8 @@
       }
     },
     {
-      "run_id": "mi-fe88d059ef7df039c4076e010ccada66",
-      "observed_at": "2026-12-05T06:02:53.476Z",
+      "run_id": "mi-19b6cbb3ba389666c20b7cf26104f842",
+      "observed_at": "2026-12-07T06:02:34.315Z",
       "record": {
         "candidate_id": "MI-004",
         "category": "Video / creative services",
@@ -2154,7 +2201,7 @@
         "stage": "EXPLORATORY / EXPERIMENT_NOT_RUN",
         "owner_proposal": "Brian research accountable; Maya any approved recruitment; separate caption/accessibility reviewer; delivery unassigned",
         "experiment": "One original synthetic 10-minute webinar caption handoff, then 5 consented producer interviews only after exact recruitment approval",
-        "date_checked": "2026-12-03",
+        "date_checked": "2026-12-06",
         "outcome": "No interviews, buyers, publication, revenue or independent signoff",
         "dedupe": "W03 video branch investigated, not a new generic music pack. Distinct from MI-002 public-sector web-template QA by buyer/job/channel; route to existing MI-002 if an agency needs that same Title II engagement. Adjacent #182 showcase is not a service launch; #189 staff posts are not deliverables for this offer.",
         "research_details": {
@@ -2847,11 +2894,40 @@
               "source_receipts": "source-snapshots.json",
               "evidence_grade": "supplier_or_methodology_only_not_buyer_intent"
             }
+          ],
+          "research_updates": [
+            {
+              "checked_at": "2026-12-07T06:02:34.315744+00:00",
+              "observation": "MI004 native substitution",
+              "evidence_file": "source-snapshots.json",
+              "decision": "unchanged; supplier/methodology evidence only, no demand upgrade"
+            }
+          ],
+          "source_receipts": [
+            {
+              "url": "https://www.3playmedia.com/services/captioning/",
+              "checked_at": "2026-12-07T06:01:20.642212+00:00",
+              "status": 200,
+              "final_url": "https://www.3playmedia.com/platform/captioning/",
+              "limitations": "Public supplier/methodology claim, not independently tested performance or demand. English current page; publication date/region applicability unknown."
+            },
+            {
+              "url": "https://www.rev.com/services/closed-captions",
+              "checked_at": "2026-12-07T06:01:41.195376+00:00",
+              "status": 200,
+              "final_url": "https://www.rev.com/services/closed-captions"
+            },
+            {
+              "url": "https://support.wistia.com/en/articles/8274062-transcripts-and-captions",
+              "checked_at": "2026-12-07T06:01:41.306000+00:00",
+              "status": 200,
+              "final_url": "https://support.wistia.com/en/articles/8274062-transcripts-and-captions"
+            }
           ]
         },
-        "checked_at": "2026-12-05T06:02:53.476032+00:00",
-        "record_version": "2026-12-05-nightly-v33",
-        "revision_note": "v33: inherited evidence dates preserved; MI002 scope-methodology only refreshed; no experiment outcome change",
+        "checked_at": "2026-12-06T06:03:14.713941+00:00",
+        "record_version": "2026-12-06-nightly-v34",
+        "revision_note": "Sunday decision review; MI002 scope/economics primary checks; unchanged candidate supply dates otherwise, no commercial evidence upgrade",
         "allocation_tag": "New Stream",
         "allocation_rationale": "New video/creative-production revenue offer; not the web-audit service. Reclassify only on documented buyer/job change, never to make ratio look good.",
         "operating_model_30d": {
@@ -2903,12 +2979,12 @@
         },
         "estimated_research_hours_30d": 4,
         "decision_state": "PARK_COMPARE_NATIVE",
-        "change_note": "# December3 — MI-004 New Stream: native glossary weakens generic caption-QA differentiation"
+        "change_note": "MI004 native substitution; no rescore, no commercial evidence upgrade; prior outcomes preserved."
       }
     },
     {
-      "run_id": "mi-fe88d059ef7df039c4076e010ccada66",
-      "observed_at": "2026-12-05T06:02:53.476Z",
+      "run_id": "mi-19b6cbb3ba389666c20b7cf26104f842",
+      "observed_at": "2026-12-07T06:02:34.315Z",
       "record": {
         "candidate_id": "MI-003",
         "category": "Digital training kit / AI workflow governance",
@@ -2939,7 +3015,7 @@
         "stage": "RESEARCH_COMPLETE / RULE_RECHECK_REQUIRED",
         "owner_proposal": "Brian research; independent EU-qualified reviewer for legal positioning; Maya owns any approved distribution",
         "experiment": "Synthetic agency case and 5 consented managers; require 3 task completions and 2 specific price-qualified requests",
-        "date_checked": "2026-11-20",
+        "date_checked": "2026-12-06",
         "outcome": "No certification/compliance guarantee; no buyer validation; current FAQ has legacy text and legal extract incomplete",
         "dedupe": "Distinct from #189 staff LinkedIn content and #184 Etsy/KDP listing work; no generic marketplace listing recommendation.",
         "research_details": {
@@ -3615,9 +3691,9 @@
           }
         },
         "buyer_problem_channel_key": "Small EU agencies with at least 10 staff; no customer network established | Role-specific safe AI usage, practical learning records and output verification | Approved EU agency discovery via Maya; no reachable audience verified",
-        "checked_at": "2026-12-05T06:02:53.476032+00:00",
-        "record_version": "2026-12-05-nightly-v33",
-        "revision_note": "v33: inherited evidence dates preserved; MI002 scope-methodology only refreshed; no experiment outcome change",
+        "checked_at": "2026-12-06T06:03:14.713941+00:00",
+        "record_version": "2026-12-06-nightly-v34",
+        "revision_note": "Sunday decision review; MI002 scope/economics primary checks; unchanged candidate supply dates otherwise, no commercial evidence upgrade",
         "allocation_tag": "Adjacent",
         "allocation_rationale": "Strengthens current automation, website/accessibility or AI enablement/governance work.",
         "operating_model_30d": {
