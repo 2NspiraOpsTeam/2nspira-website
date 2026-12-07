@@ -1,3 +1,4 @@
+import AIStartingPoints from "@/components/AIStartingPoints";
 import ServiceSignature from "@/components/ServiceSignature";
 import InvoiceDemoFeature from "@/components/demos/InvoiceDemoFeature";
 import offersStyles from "./offers.module.css";
@@ -112,8 +113,8 @@ export default function Page() {
       <EyebrowPill>Four ways forward</EyebrowPill>
       <h2 id="ai-offers-heading" className={`mt-5 scroll-mt-28 ${h2}`}>Start where you are.</h2>
       <p className={`max-w-2xl ${lead}`}>Choose the help your team needs now.</p>
-      <nav aria-label="AI engagement options" className={offersStyles.choices}>{offers.map((offer, i) => <a key={offer.id} href={`#${offer.id}`} className={offersStyles.choice}><span>0{i + 1}</span>{["We need a plan", "We need team training", "We need implementation", "We need ongoing support"][i]}<ArrowRight size={18} aria-hidden="true" /></a>)}</nav>
-      <div className="mt-8 grid gap-6 lg:grid-cols-2">{offers.map((offer) => { return <article id={offer.id} key={offer.id} aria-labelledby={`${offer.id}-title`} className={`${offersStyles.offer} ${cardFlat}`}>
+      <AIStartingPoints />
+      <div className="mt-8 grid gap-6 lg:grid-cols-2">{offers.map((offer) => { return <article id={offer.id} tabIndex={-1} key={offer.id} aria-labelledby={`${offer.id}-title`} className={`${offersStyles.offer} ${cardFlat}`}>
         <div className={offersStyles.offerBody}><p className="text-xs font-semibold uppercase tracking-widest text-accent">{offer.step}</p>
         <h3 id={`${offer.id}-title`} className={`mt-3 ${h3}`}>{offer.title}</h3>
         <p className="mt-3 leading-7 text-body">{offer.problem}</p>
