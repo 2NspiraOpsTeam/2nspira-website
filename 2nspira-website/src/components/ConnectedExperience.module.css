@@ -9,3 +9,10 @@
 @keyframes connectedFloatBold{0%,100%{transform:translateY(8px) translateZ(45px) rotate(-8deg)}50%{transform:translateY(-22px) translateZ(65px) rotate(4deg)}}
 @keyframes connectedOrbit{to{rotate:360deg}}
 }
+/* Owner-requested rotation is confined to the illustration, never its controls. */
+@media(prefers-reduced-motion:no-preference){
+:global(main[data-effects=enabled]) .section:not([data-motion=paused]) .scene{animation:connectedSceneTurn 10s ease-in-out infinite}
+:global(main[data-effects=enabled]) .section:not([data-motion=paused]) .core{animation:connectedCoreTurn 7s ease-in-out infinite}
+@keyframes connectedSceneTurn{0%,100%{rotate:y -10deg}50%{rotate:y 12deg}}
+@keyframes connectedCoreTurn{0%,100%{rotate:y -18deg;translate:0 7px}50%{rotate:y 24deg;translate:0 -14px}}
+}
