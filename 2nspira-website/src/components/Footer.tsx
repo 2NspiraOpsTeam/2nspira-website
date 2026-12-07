@@ -1,3 +1,4 @@
+import { designPreviewTeamPublished } from "@/lib/designPreviewSnapshot";
 import { serviceLinks, moreServiceLinks } from "@/lib/navigation";
 import { StudioFooterLinks } from "@/components/studio/StudioNavigation";
 import Link from "next/link";
@@ -31,7 +32,7 @@ const legal = [
 ];
 
 export default async function Footer() {
-  const teamPublished = await hasPublishedTeam();
+  const teamPublished = designPreviewTeamPublished ?? await hasPublishedTeam();
   return <footer className={styles.footer}>
     <div className={styles.container}>
       <FooterInvitation><section className={styles.invitation} aria-labelledby="footer-invitation-heading">

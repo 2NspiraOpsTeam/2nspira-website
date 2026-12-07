@@ -1,3 +1,4 @@
+import { designPreviewNavigation } from "@/lib/designPreviewSnapshot";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { publishedStudio } from "@/lib/studio/server";
@@ -98,7 +99,7 @@ export const metadata: Metadata = {
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   // Fail closed for navigation/discovery without taking unrelated pages offline.
-  const studioLinks = studioNavigation(await publishedStudio());
+  const studioLinks = designPreviewNavigation ?? studioNavigation(await publishedStudio());
   const siteJsonLd = {
     "@context": "https://schema.org",
     "@graph": [
