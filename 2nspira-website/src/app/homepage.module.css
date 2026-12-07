@@ -165,3 +165,18 @@
 /* Give the three core service paths equal visual weight. */
 .coreGrid{grid-template-columns:repeat(3,minmax(0,1fr))}.coreCard:first-child{border-top:1px solid #dce0da}.coreServices .sectionHead>p{max-width:38ch}.coreServices .sectionHead h2{max-width:17ch}
 @media(max-width:1000px){.coreGrid{grid-template-columns:1fr}}
+
+/* Preview art direction: production content, enhanced with real CSS perspective. */
+.launchHero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 88% 28%,#dce8df 0,transparent 48%),#f4f3ee}
+.launchHero:before{content:"";position:absolute;z-index:-1;width:650px;height:650px;right:-200px;top:-250px;border:1px solid #52695324;border-radius:50%;box-shadow:0 0 0 65px #52695307,0 0 0 130px #52695305;pointer-events:none}
+.heroProject{position:relative;overflow:visible;transform:perspective(1100px) rotateX(var(--depth-x,2deg)) rotateY(var(--depth-y,-7deg)) rotateZ(-1deg);transform-style:preserve-3d;transition:transform .35s ease-out,box-shadow .35s;border-radius:16px;box-shadow:18px 32px 60px #172b3a23}
+.heroProject:before,.heroProject:after{content:"";position:absolute;inset:0;border:1px solid #a4b5a3;border-radius:16px;pointer-events:none;transform:translateZ(-24px) translate(12px,12px);background:#d9e1d5;z-index:-1}
+.heroProject:after{transform:translateZ(-48px) translate(24px,24px);background:#e5e9df;border-color:#bfccba}
+.heroProject .browserBar{border-radius:15px 15px 0 0}.heroProject .projectCaption{border-radius:0 0 15px 15px;background:#fff}.deviceStage{overflow:hidden}.heroProject .deviceStage>img{box-shadow:18px 24px 30px #172b3a40;transition:transform .5s ease-out}
+.portfolioCard[data-depth]{transform:perspective(1100px) rotateX(var(--depth-x,0deg)) rotateY(var(--depth-y,0deg));transition:transform .35s ease-out,box-shadow .35s,border-color .35s;box-shadow:0 12px 28px #172b3a08}
+.coreCard{transition:box-shadow .3s,border-color .3s}.home :global(.homepage-motion-control){display:inline-flex;align-items:center;min-height:44px;margin:0 0 20px;padding:8px 13px;border:1px solid #a5b3a0;border-radius:30px;font-size:.75rem;font-weight:500;background:#ffffffa8;color:#314b39;cursor:pointer}.home :global(.homepage-motion-control):focus-visible{outline:3px solid #305a83;outline-offset:4px}
+@media(hover:hover) and (pointer:fine){.heroProject:hover{box-shadow:24px 38px 70px #172b3a2e}.heroProject:hover .deviceStage>img{transform:translateY(-8px) rotate(2deg)}.coreCard:hover{border-color:#81977c;box-shadow:0 18px 35px #172b3a12}}
+@media(max-width:760px){.heroProject{transform:none;margin-right:12px}.heroProject:before{transform:translate(6px,6px)}.heroProject:after{transform:translate(12px,12px)}.portfolioCard[data-depth]{transform:none!important}}
+.home[data-effects=paused] .heroProject,.home[data-effects=paused] .portfolioCard[data-depth],.home[data-effects=paused] .deviceStage>img{transform:none!important;transition:none!important}.home[data-effects=paused] *{animation:none!important}.home[data-effects=paused] [aria-hidden=true]{transition:none!important}
+@media(prefers-reduced-motion:reduce){.heroProject,.portfolioCard[data-depth]{transform:none!important;transition:none!important}}
+.home[data-effects=paused] [data-motion] [class*="scene"]{transform:none!important;transition:none!important}
