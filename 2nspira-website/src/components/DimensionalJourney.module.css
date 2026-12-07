@@ -41,3 +41,9 @@
 @keyframes rotate { to { rotate:z 360deg; } }
 @media(max-width:767px) { .path { display:grid; grid-template-columns:1fr; gap:24px; } .step { display:grid; grid-template-columns:110px minmax(0,1fr); align-items:start; } .scene { height:160px; transform:scale(.75); transform-origin:center; overflow:visible; border-radius:24px; } .details { padding:24px 20px 24px 0; } .details h3 { font-size:20px; } .step:not(:last-child)::after { top:100%; left:54px; width:2px; height:24px; } .number { left:0; top:0; } }
 @media(prefers-reduced-motion:reduce) { .journey * { animation:none!important; transition:none!important; } }
+
+/* Move from scattered inputs to an ordered, connected delivery. */
+.scene[data-phase="0"] .layer:nth-child(2) { transform:rotateX(55deg) rotateZ(-44deg) translateX(-12px); }
+.scene[data-phase="0"] .layer:nth-child(4) { transform:rotateX(45deg) rotateZ(-8deg) translateX(12px); }
+.scene[data-final=true] .layer { transform:rotateX(55deg) rotateZ(-28deg); }
+.scene[data-final=true] .emblem { border-color:var(--accent); box-shadow:0 0 0 5px #ffffff80,0 14px 24px #17374730; }
