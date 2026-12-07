@@ -66,6 +66,50 @@ class ReconcileTests(unittest.TestCase):
                 self.outbox.reconcile_snapshot("message-0001", snapshot)
             self.assertEqual(self.state(), ("uncertain", None))
 
+    def test_competing_manual_and_snapshot_evidence_has_one_durable_winner(self):
+        # Real independent connections race both evidence entry points. Conflicting
+        # callers must not overwrite whichever URL first commits.
+        import concurrent.futures
+        import threading
+        from peer_custody import Outbox
+
+        self.start()
+        barrier = threading.Barrier(8)
+        original = self.snapshot()
+        urls = (original["url"], original["url"] + "1")
+
+        def publish(index):
+            box = Outbox(self.path)
+            url = urls[index % 2]
+            try:
+                barrier.wait(timeout=10)
+                try:
+                    if index < 4:
+                        box.record_publication("message-0001", url)
+                    else:
+                        result = box.reconcile_snapshot(
+                            "message-0001", [dict(original, url=url)])
+                        for flag in ("authenticated", "execution_allowed", "retry_allowed"):
+                            self.assertFalse(result[flag])
+                    return url, True
+                except ValueError:
+                    return url, False
+            finally:
+                box.close()
+
+        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+            results = list(pool.map(publish, range(8)))
+        winner = self.state()[1]
+        self.assertIn(winner, urls)
+        self.assertEqual(sum(ok for _, ok in results), 4)
+        for url, ok in results:
+            self.assertEqual(ok, url == winner)
+        self.outbox.close()
+        self.outbox = Outbox(self.path)
+        self.assertEqual(self.state(), ("published", winner))
+        with self.assertRaises(ValueError):
+            self.outbox.prepare_export("message-0001", NOW)
+
     def test_recorded_evidence_conflict_does_not_overwrite(self):
         self.start()
         original = self.snapshot()
