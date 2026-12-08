@@ -25,14 +25,13 @@ import {
 export const metadata: Metadata = publicPageMetadata({
   title: "Websites, Custom Software & Organizational AI Enablement",
   shareTitle: "Websites, Custom Software & Organizational AI Enablement",
-  description: "Websites, custom software development and organizational AI enablement for growing organizations, with selective executive advisory and clearly scoped ongoing support.",
+  description: "Explore 2Nspira’s three core services: business websites, custom software development and organizational AI enablement for growing organizations.",
   path: "/services"
 });
 
 const servicesJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "Service", name: "Managed Maintenance & Support", url: "https://2nspira.com/managed-services-support", provider: { "@id": "https://2nspira.com/#organization" } },
     {
       "@type": "CollectionPage",
       "@id": "https://2nspira.com/services#webpage",
@@ -76,16 +75,6 @@ const servicesJsonLd = {
       provider: { "@id": "https://2nspira.com/#organization" },
       areaServed: "Worldwide",
     },
-    {
-      "@type": "Service",
-      "@id": "https://2nspira.com/services#fractional-leadership",
-      name: "Technology Leadership & Advisory",
-      description:
-        "Technology strategy, planning, vendor guidance and leadership support, including Fractional CIO engagements, aligned with your business goals.",
-      url: "https://2nspira.com/technology-advisory",
-      provider: { "@id": "https://2nspira.com/#organization" },
-      areaServed: "Worldwide",
-    },
   ],
 };
 
@@ -111,7 +100,7 @@ export default function ServicesPage() {
         aria-labelledby="hero-heading"
       >
         <AmbientField />
-        <EditorialHero image="/images/pages/services-advisory.webp" alt="Illustrative technology advisory discussion connecting business priorities and practical decisions.">
+        <EditorialHero image="/images/pages/services-advisory.webp" alt="Illustrative project planning discussion connecting business priorities and practical decisions.">
           <p><EyebrowPill>People. Strategy. Technology.</EyebrowPill></p>
           <h1
             id="hero-heading"
@@ -120,7 +109,7 @@ export default function ServicesPage() {
             A stronger business starts with your next right move.
           </h1>
           <p className={`mx-auto mt-6 max-w-2xl ${lead}`}>
-            Build or improve your website, simplify operations with custom software, or help your organization put AI to work responsibly. Start with one of our three core offerings; leadership and ongoing support are available as your needs evolve.
+            Build or improve your website, simplify operations with custom software, or help your organization put AI to work responsibly. Start with one of our three core offerings; ongoing support is available as your needs evolve.
           </p>
           <ServiceConversation label="Let’s talk about your next step" />
           <a href="#find-the-right-service" className={`mt-4 min-h-11 ${linkInline}`}>Find the right service <span aria-hidden="true"> ↓</span></a>
@@ -172,7 +161,7 @@ export default function ServicesPage() {
 
       <section className={section} aria-labelledby="connected-services-heading"><div className="mx-auto max-w-6xl px-4 sm:px-6">
         <h2 id="connected-services-heading" className={h2}>One challenge. The right combination of support.</h2>
-        <p className="mt-4 max-w-3xl leading-8 text-body">A growing business might begin with <Link className={linkInline} href="/technology-advisory">technology leadership</Link>, identify a disconnected handoff, then prioritize <Link className={linkInline} href="/automation-systems-optimization">workflow automation</Link> or a <Link className={linkInline} href="/custom-software-development">customer portal</Link>. Each step is scoped around the need—not a requirement to buy every service.</p>
+        <p className="mt-4 max-w-3xl leading-8 text-body">A growing business might identify a disconnected handoff, then prioritize <Link className={linkInline} href="/automation-systems-optimization">workflow automation</Link> or a <Link className={linkInline} href="/custom-software-development">customer portal</Link>. Each step is scoped around the need—not a requirement to buy every service.</p>
         <p className="mt-4 font-medium text-ink">Understand the challenge. Set the direction. Make it work.</p>
       </div></section>
       <section className={section} aria-labelledby="explore-heading">
@@ -198,7 +187,7 @@ export default function ServicesPage() {
       <ServiceQuestions items={[
         { question: "Do I need to know which service I need?", answer: "No. Start with your goals, current challenges, and the decisions you need to make. The introductory conversation helps us understand your situation and explore which service may fit." },
         { question: "What happens after the introductory conversation?", answer: "If there is a fit, we agree the priorities, scope, responsibilities, and next steps before an engagement begins. The conversation itself does not commit you to an engagement." },
-        { question: "Can services work together?", answer: "Yes. For example, a technology roadmap may identify an automation priority or an AI workflow to explore. We agree which advisory, implementation, training, or ongoing support activities are included." },
+        { question: "Can services work together?", answer: "Yes. For example, a technology roadmap may identify an automation priority or an AI workflow to explore. We agree which planning, implementation, training, or ongoing support activities are included." },
       ]} />
       {/* CTA */}
       <section className={section} aria-labelledby="cta-heading">

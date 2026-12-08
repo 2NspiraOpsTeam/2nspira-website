@@ -12,7 +12,7 @@ import type { Metadata } from "next";
 import { serviceNeeds } from "@/lib/serviceNeeds";
 import styles from "./homepage.module.css";
 
-const homepageDescription = "Build a better business website, connect your operations with custom software, and help your team use AI responsibly. Explore 2Nspira’s services and work.";
+const homepageDescription = "Build a better business website, connect your operations with custom software, and help your team use AI responsibly. Explore 2Nspira’s three core services.";
 const homepageShareTitle = "Website Design, Custom Software & AI Enablement | 2Nspira";
 export const metadata: Metadata = {
   title: { absolute: homepageShareTitle }, description: homepageDescription,
@@ -85,7 +85,7 @@ export default function Home() {
     <section id="find-the-right-service" className={`${styles.section} ${styles.coreServices}`} aria-labelledby="services-heading">
       <div className={styles.sectionHead}><div><p className={styles.eyebrow}>Three ways to move forward</p><h2 id="services-heading">Make your next move.</h2></div><p>A stronger presence. A smoother operation. A more capable team.</p></div>
       <div className={styles.coreGrid}>{serviceNeeds.map((service, i) => <article key={service.href} className={styles.coreCard} data-reveal="true"><ServiceSculpture kind={i} /><span className={styles.serviceNumber}>0{i + 1}</span><h3>{service.name}</h3><p>{serviceHighlights[i].value}</p><details className={styles.serviceDetails}><summary>Explore the possibilities</summary><ul className={styles.capabilities}>{serviceHighlights[i].capabilities.map(item => <li key={item}>{item}</li>)}</ul></details><Link href={service.href} className={styles.textLink}>{service.href === "/ai-enablement" ? "AI consulting and employee training" : service.link} <span aria-hidden="true">↗</span></Link></article>)}</div>
-      <div className={styles.moreServices}><h3>Support across all three</h3><p>Technology guidance and ongoing care, scoped to your needs.</p><Link href="/technology-advisory" className={styles.textLink}>Technology advisory →</Link><Link href="/managed-services-support" className={styles.textLink}>Maintenance &amp; support →</Link></div>
+      <div className={styles.moreServices}><h3>Support across all three</h3><p>Ongoing care, scoped to your needs.</p><Link href="/managed-services-support" className={styles.textLink}>Maintenance &amp; support →</Link></div>
     </section>
 
     <ConnectedExperience />

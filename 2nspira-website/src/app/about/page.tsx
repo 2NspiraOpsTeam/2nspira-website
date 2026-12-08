@@ -45,7 +45,7 @@ export default function AboutPage() {
         <div className={styles.heroCopy}>
           <p><EyebrowPill>New York roots. Forward-looking thinking.</EyebrowPill></p>
           <h1 className={styles.headline}>Big possibilities.<br /><span>A human approach.</span></h1>
-          <p className={lead}>You shouldn’t need a bigger organization to think bigger. We bring technology leadership and hands-on expertise together to help you turn what’s next into something real.</p>
+          <p className={lead}>You shouldn’t need a bigger organization to think bigger. We bring websites, custom software and organizational AI enablement together to help you turn what’s next into something real.</p>
           <div className={styles.actions}>
             <Link href="/contact" className={buttonPrimary}>Let’s build what’s next <ArrowUpRight size={17} className="ml-2" aria-hidden="true" /></Link>
             <Link href="/work" className={buttonSecondary}>Explore our work →</Link>

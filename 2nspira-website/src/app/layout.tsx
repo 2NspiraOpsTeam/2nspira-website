@@ -9,6 +9,7 @@ import Header from "@/components/Header";
 import Analytics from "@/components/Analytics";
 import WebsiteChat from "@/components/WebsiteChat";
 import MarketingEvents from "@/components/MarketingEvents";
+import { serviceNeeds } from "@/lib/serviceNeeds";
 import { socialLinks } from "@/lib/socialLinks";
 import "./globals.css";
 
@@ -25,25 +26,25 @@ const geistMono = Geist_Mono({
 const siteName = "2Nspira";
 const siteDomain = "https://2nspira.com";
 const siteDescription =
-  "Make your business work better with 2Nspira. Reduce manual work, improve operations, serve customers better, and support growth through practical technology.";
-const socialTitle = "Your business, working better. Technology with purpose.";
+  "2Nspira builds business websites and custom software, and helps organizations adopt AI responsibly through practical strategy, team training and implementation.";
+const socialTitle = "Websites, Custom Software & Organizational AI Enablement | 2Nspira";
 const socialImageUrl = `${siteDomain}/images/logo/og-image-v2.png`;
 export const metadata: Metadata = {
   title: {
-    default: `${siteName} | Business Transformation for Practical Results`,
+    default: `${siteName} | Websites, Custom Software & AI Enablement`,
     template: `%s | ${siteName}`,
   },
   description: siteDescription,
   keywords: [
     "AI enablement",
     "AI governance",
-    "technology transformation",
-    "systems optimization",
-    "fractional CIO",
+    "business website development",
+    "custom software development",
+    "organizational AI enablement",
+    "software integrations",
     "practical AI adoption",
     "human-centered technology",
     "process optimization",
-    "technology leadership",
   ],
   authors: [{ name: siteName }],
   creator: siteName,
@@ -116,6 +117,14 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         },
         description:
           siteDescription,
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: "2Nspira core services",
+          itemListElement: serviceNeeds.map(service => ({
+            "@type": "Offer",
+            itemOffered: { "@type": "Service", name: service.name, description: service.help, url: `https://2nspira.com${service.href}` },
+          })),
+        },
         email: "hello@2nspira.com",
         telephone: "+1-347-496-6211",
         address: {
