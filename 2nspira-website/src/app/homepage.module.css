@@ -213,3 +213,55 @@
 .deviceStage[data-featured]>button{width:min(100%,360px)}
 .deviceStage[data-featured]>button>img{width:100%;height:auto;aspect-ratio:1.44;object-fit:cover;object-position:top;border-width:6px;border-radius:15px}
 @media(max-width:760px){.deviceStage[data-featured]{min-height:355px;gap:28px;padding:28px 24px}.deviceStage[data-featured] .deviceLabel{font-size:1.15rem}}
+
+/* Editorial homepage. Scoped so service, article and portal layouts stay intact. */
+.premiumHome .launchHero{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:5%;min-height:780px;padding:100px max(6vw,24px) 125px;background:radial-gradient(ellipse at 85% 25%,#294b49 0,transparent 55%),#101f29;color:#f7f4e9}
+.premiumHome .launchHero:before{width:850px;height:850px;right:-220px;top:-300px;border-color:#d9c27b35;box-shadow:0 0 0 100px #d9c27b06,0 0 0 200px #d9c27b04;animation:none}
+.premiumHome .launchHero:after{display:none}
+.premiumHome .launchCopy{position:relative;z-index:1}
+.premiumHome .launchCopy .eyebrow{color:#dac78a;font-size:.68rem;letter-spacing:.17em;margin-bottom:30px!important}
+.premiumHome .launchCopy h1{font-size:clamp(3.3rem,5.5vw,6.2rem);font-weight:500;line-height:1.02;letter-spacing:-.065em;max-width:12ch;animation:none}
+.premiumHome .launchCopy h1 span{color:#dfc987}
+.premiumHome .launchCopy>p:not(.eyebrow){font-size:1.08rem;color:#c4d0d1;max-width:37ch;line-height:1.75;margin:30px 0 34px}
+.premiumHome .actions{gap:15px 26px}
+.premiumHome .primaryButton{background:#e7ce87;color:#14272d;min-height:54px;padding:16px 25px;box-shadow:0 8px 30px #0002;transition:background .2s,translate .2s}
+.premiumHome .primaryButton:hover{background:#f4dda0;translate:0 -2px}
+.premiumHome .actions .textLink{color:#f7f4e9;border-bottom-color:#70817f;font-size:.85rem}
+.premiumHome .heroProject{position:relative;border-radius:14px;border:1px solid #ffffff30;background:#e9ede6;box-shadow:0 35px 80px #0005;overflow:hidden}
+.premiumHome .heroProject:before,.premiumHome .heroProject:after{display:none}
+.premiumHome .heroProject .browserBar{background:#dce4dc;color:#42564c;padding:15px 20px;font-size:.7rem}
+.premiumHome .deviceStage[data-featured]{min-height:0;padding:30px 0 0;gap:24px;background:linear-gradient(145deg,#ecf0e8,#c4d3c3)}
+.premiumHome .deviceStage[data-featured] .deviceLabel{font-size:.7rem;text-transform:uppercase;letter-spacing:.14em;color:#3c5946;margin-inline:25px}
+.premiumHome .deviceStage[data-featured]>button{width:calc(100% - 44px);margin:0 22px}
+.premiumHome .deviceStage[data-featured]>button>img{border:0;border-radius:5px 5px 0 0;aspect-ratio:1.44;object-fit:contain;object-position:top;box-shadow:0 12px 30px #14272d30;animation:none!important;transform:none!important;rotate:none;translate:none;will-change:auto}
+.premiumHome .heroProject .projectCaption{background:#f6f7f2;color:#182c31;padding:20px 24px;border-radius:0;font-size:1rem;gap:20px}
+.premiumHome .projectCaption>span:last-child{display:grid;place-items:center;width:40px;height:40px;border:1px solid #c9d3c5;border-radius:50%;font-size:1.3rem;flex-shrink:0}
+.premiumHome .projectCaption small{font-size:.73rem;color:#536456}
+.heroSignature{position:absolute;left:max(6vw,24px);right:max(6vw,24px);bottom:25px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 30px;border-top:1px solid #ffffff25;padding-top:20px;color:#b3c4c3;font-size:.72rem;letter-spacing:.025em}
+.heroSignature>a{margin-left:auto;min-height:44px;display:inline-flex;align-items:center;gap:25px;color:#f7f4e9}
+.premiumHome .heroSignature :global(.homepage-motion-control){margin:0;padding:8px 13px;min-height:40px;font-size:.68rem;color:#c9d5cf;background:transparent;border-color:#607775}
+.premiumHome .coreServices{background:#f7f6f0;padding-block:105px}
+.premiumHome .coreServices .eyebrow,.premiumHome .portfolio .eyebrow,.premiumHome .whyUs .eyebrow{color:#536751;letter-spacing:.15em;font-size:.68rem}
+.premiumHome .coreServices .sectionHead h2,.premiumHome .portfolio .sectionHead h2{font-size:clamp(2.6rem,4.5vw,4.5rem);letter-spacing:-.055em}
+.premiumHome .coreGrid{gap:24px}
+.premiumHome .coreCard{border-radius:12px;box-shadow:none;padding:30px;background:#fff;border-color:#dce1d7}
+.premiumHome .coreCard h3{font-size:clamp(1.5rem,2vw,2rem);letter-spacing:-.04em}
+.premiumHome .coreCard>p{font-size:1rem;line-height:1.7}
+.premiumHome .coreCard .textLink,.premiumHome .serviceDetails summary{font-size:.85rem}
+.premiumHome .coreCard:hover{box-shadow:0 18px 35px #172b3a0b}
+.premiumHome .portfolio{background:#eeeee7;padding-block:100px}
+.premiumHome .portfolioCard{border-radius:12px;box-shadow:none}
+.premiumHome .portfolioCopy>p:not(.portfolioType){font-size:.95rem;line-height:1.7}
+.premiumHome .portfolioStatus{font-size:.75rem}
+.premiumHome .whyUs{background:#e2e9dd;padding-block:100px}
+.premiumHome .contact{background:radial-gradient(ellipse at 50% 100%,#294b49,transparent 65%),#101f29;padding-block:110px}
+.premiumHome .contact h2{color:#f7f4e9;font-size:clamp(4rem,8vw,7.8rem)}
+.premiumHome .contact .lightButton{background:#e7ce87;color:#14272d}
+.premiumHome .contact:before{border-color:#d9c27b30;animation:none}
+.premiumHome :is(a,button,summary):focus-visible{outline-color:#b79b43}
+@media(min-width:1450px){.premiumHome .launchHero{padding-inline:max(6vw,calc((100vw - 1400px)/2));gap:80px}.heroSignature{left:max(6vw,calc((100vw - 1400px)/2));right:max(6vw,calc((100vw - 1400px)/2))}}
+@media(min-width:761px) and (max-width:1100px){.premiumHome .launchHero{padding-top:75px;min-height:700px;gap:30px}.premiumHome .launchCopy h1{font-size:clamp(3rem,5.3vw,4rem)}.premiumHome .launchCopy>p:not(.eyebrow){font-size:1rem}.premiumHome .deviceStage[data-featured] .deviceLabel{font-size:.6rem;letter-spacing:.08em}}
+@media(max-width:760px){.premiumHome .launchHero{grid-template-columns:1fr;gap:42px;padding:55px 24px 30px;min-height:0}.premiumHome .launchCopy h1{font-size:clamp(3.35rem,11.5vw,5rem);max-width:13ch}.premiumHome .launchCopy .eyebrow{font-size:.6rem;letter-spacing:.1em;margin-bottom:25px!important}.premiumHome .launchCopy>p:not(.eyebrow){font-size:1rem;max-width:36ch;margin:25px 0 28px}.premiumHome .heroProject{margin:0}.premiumHome .deviceStage[data-featured]{padding-top:23px;gap:20px}.premiumHome .deviceStage[data-featured]>button>img{aspect-ratio:1.45}.premiumHome .deviceStage[data-featured] .deviceLabel{font-size:.62rem}.premiumHome .heroProject .projectCaption{padding:16px 20px}.heroSignature{position:static;grid-column:1;gap:8px 18px;padding-top:22px;font-size:.68rem}.heroSignature>span{width:100%}.heroSignature>a{margin:0 auto 0 0}.premiumHome .coreServices,.premiumHome .portfolio,.premiumHome .whyUs{padding-block:65px}.premiumHome .portfolioCopy>p:not(.portfolioType){font-size:.92rem}.premiumHome .contact{padding-block:80px}.premiumHome .coreCard{padding:26px}}
+@media(max-width:360px){.premiumHome .launchHero{padding-inline:20px}.premiumHome .launchCopy h1{font-size:3.05rem}.premiumHome .actions{gap:8px}.premiumHome .launchCopy .eyebrow{font-size:.57rem}.premiumHome .heroProject .projectCaption{padding:14px}.premiumHome .projectCaption small{font-size:.67rem}}
+.premiumHome .launchCopy h1::after{background:linear-gradient(90deg,#dfc987,#b9a467);box-shadow:5px 5px 0 #dfc98718,10px 10px 0 #dfc9870b}
+@media(prefers-reduced-motion:no-preference){.premiumHome .heroProject{animation:editorialArrive .8s cubic-bezier(.16,1,.3,1) both}@keyframes editorialArrive{from{opacity:.4;translate:0 18px}to{opacity:1;translate:0 0}}}

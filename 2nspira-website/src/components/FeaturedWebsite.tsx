@@ -31,7 +31,7 @@ export default function FeaturedWebsite({projects}:{projects:Project[]}) {
   const project = projects[selected];
   return <div className={styles.heroProject} data-featured-project={project.name}>
     <div className={styles.browserBar}><span aria-hidden="true">● ● ●</span><span>{new URL(project.url).hostname.replace(/^www\./, '')}</span></div>
-    <div className={styles.deviceStage} data-featured="true"><span className={styles.deviceLabel}>Real businesses.<br />Distinct experiences.</span><Image src={project.image} alt={project.alt} width={1008} height={700} priority unoptimized sizes="(max-width: 760px) 80vw, 360px" /></div>
+    <div className={styles.deviceStage} data-featured="true"><span className={styles.deviceLabel}>Real businesses.<br />Distinct experiences.</span><Image src={project.image} alt={project.alt} width={1008} height={700} priority unoptimized sizes="(max-width: 760px) calc(100vw - 64px), (max-width: 1100px) 45vw, 600px" /></div>
     <a href={project.url} className={styles.projectCaption}><span>{project.name}<br /><small>{project.status}</small></span><span aria-hidden="true">↗</span></a>
   </div>;
 }

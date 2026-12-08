@@ -1,26 +1,21 @@
 "use client";
-import StudioSubnav from "@/components/studio/StudioSubnav";
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { KeyboardEvent as ReactKeyboardEvent, RefObject } from "react";
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import type { NavigationLink } from "@/lib/studio/model";
-import { demoNavigationLinks } from "@/lib/demos";
 
-import { serviceLinks, moreServiceLinks, aboutLinks } from "@/lib/navigation";
+import { serviceLinks, moreServiceLinks, aboutLinks, workLinks, ideaLinks } from "@/lib/navigation";
 
 export default function MobileMenu({
   isOpen,
   onClose,
-  studioLinks,
 }: {
   isOpen: boolean;
   onClose: () => void;
-  studioLinks: NavigationLink[];
 }) {
-  const ideaLinks = studioLinks;
+
   const dialogRef = useRef<HTMLDivElement>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
   const serviceButtonRef = useRef<HTMLButtonElement>(null);
@@ -156,9 +151,7 @@ export default function MobileMenu({
             </Link>
           ))}
           {key === "services" && <div className="mt-2 border-t border-line pt-2" role="group" aria-label="More Services"><p className="px-4 py-2 text-xs font-semibold uppercase tracking-wider text-muted">More Services</p>{moreServiceLinks.map(link => <Link key={link.href} href={link.href} onClick={handleClose} aria-current={isCurrent(link.href) ? "page" : undefined} className="flex min-h-11 items-center rounded-xl px-4 py-3 text-sm text-body hover:bg-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">{link.name}</Link>)}</div>}
-            {key === "about" && (
-            <StudioSubnav links={ideaLinks} onNavigate={handleClose} />
-          )}
+
         </div>
       </>
     );
@@ -219,32 +212,10 @@ export default function MobileMenu({
 
         <nav className="space-y-1 py-5" aria-label="Mobile navigation">
           {accordion("services", "Services", serviceLinks, serviceButtonRef)}
-          <Link
-            href="/work"
-            onClick={handleClose}
-            aria-current={pathname === "/work" ? "page" : undefined}
-            className="block rounded-xl px-4 py-3.5 text-lg font-medium text-ink transition-colors hover:bg-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent [aria-current=page]:bg-accent-soft"
-          >
-            Our Work
-          </Link>
-          <Link
-            href="/who-we-serve"
-            onClick={handleClose}
-            aria-current={isCurrent("/who-we-serve") ? "page" : undefined}
-            className="block rounded-xl px-4 py-3.5 text-lg font-medium text-ink transition-colors hover:bg-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent [aria-current=page]:bg-accent-soft"
-          >
-            Who We Serve
-          </Link>
-          {accordion("demos", "Demos", demoNavigationLinks, demosButtonRef)}
-          {accordion("about", "About Us", aboutLinks, aboutButtonRef)}
-          <Link
-            href="/contact"
-            onClick={handleClose}
-            aria-current={isCurrent("/contact") ? "page" : undefined}
-            className="block rounded-xl px-4 py-3.5 text-lg font-medium text-ink transition-colors hover:bg-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent [aria-current=page]:bg-accent-soft"
-          >
-            Contact Us
-          </Link>
+          {accordion("demos", "Work", workLinks, demosButtonRef)}
+          {accordion("ideas", "Ideas", ideaLinks, ideasButtonRef)}
+          {accordion("about", "About", aboutLinks, aboutButtonRef)}
+          <Link href="/portal/login" onClick={handleClose} className="block rounded-xl px-4 py-3.5 text-lg font-medium text-ink hover:bg-accent-soft focus-visible:ring-2 focus-visible:ring-accent">Client Hub</Link>
           <div className="my-3 border-t border-line" />
           <Link
             href="/contact"

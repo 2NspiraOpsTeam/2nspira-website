@@ -55,3 +55,19 @@
   @media (hover: hover) and (pointer: fine) { .contact:hover svg, .socialLink:hover svg { transform: translate(2px, -2px); } }
 }
 @media (prefers-reduced-motion: reduce) { .link, .contact, .socialLink, .contact svg, .socialLink svg { transition: none; } }
+
+/* Compact, evenly grouped site directory; the page owns its primary invitation. */
+.footer{background:#101f29;padding-top:2.5rem}
+.columns{padding-block:1.5rem 2.5rem;gap:2rem}
+.supportList{margin-top:0}
+.brand{padding:8px 11px;border-radius:7px}
+.description{font-size:.9rem;line-height:1.7;max-width:26ch}
+.heading{font-size:.68rem;letter-spacing:.16em;color:#dfc987}
+.contactHeading{margin-top:1.25rem}
+.list{margin-top:.7rem}
+.link{font-size:.86rem;min-height:40px;line-height:1.55}
+.bottom{border-top:1px solid #ffffff24;padding-top:1.25rem;margin-top:0;color:#a7b8bf}
+.legal{gap:0 1rem}
+.legal .link{font-size:.72rem}
+@media(min-width:1024px){.columns{grid-template-columns:1.25fr 1.2fr .8fr .8fr;gap:3rem;padding-block:1.5rem 3rem}.footer{padding-top:3rem}}
+@media(max-width:639px){.brandColumn{grid-column:1/-1}.services{grid-column:1/-1}.services .list,.supportList{display:grid;grid-template-columns:1fr 1fr;column-gap:20px}.company,.ideas{grid-column:auto}.columns{row-gap:2rem}.description{max-width:35ch}.legal{gap:0 1rem}.invitation{margin-bottom:2rem}}
