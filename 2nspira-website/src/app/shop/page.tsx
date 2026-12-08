@@ -12,7 +12,7 @@ import { AmbientField, EyebrowPill } from "@/components/VisualAccents";
 import { EtsyShopLink, ProductGrid } from "@/components/shop/ShopCollection";
 import ColoringBookCard from "@/components/shop/ColoringBookCard";
 import { coloringBooks } from "@/content/shop/coloring-books";
-import { activityBooks, artPrints, leadershipBooks, printables } from "@/content/shop/products";
+import { activityBooks, artPrints, printables } from "@/content/shop/products";
 import { buttonPrimary, h1, h2, lead, linkInline, pageMain } from "@/components/ui";
 
 const description = catalogPages.shop.description;
@@ -60,14 +60,7 @@ export default function ShopPage() {
         </aside>
         <nav aria-label="Shop departments" className="flex flex-wrap gap-3">{[{name:"Our published books",href:"#published-books"},{name:"Rare & collectible books",href:"#shop-bookstore-title"},{name:"Other creative products",href:"#creative-products"}].map(link=><a key={link.href} href={link.href} className={buttonPrimary}>{link.name}</a>)}</nav>
         <h2 id="published-books" className={`mt-14 scroll-mt-24 ${h2}`}>Our published books</h2>
-        <p className="mx-auto mt-6 max-w-3xl text-center text-sm leading-6 text-body">Explore all our books in one place: leadership, family activities, and cozy coloring—plus printable games and thoughtful wall art. Choose a collection, then complete your purchase on Etsy or Amazon.</p>
-        <section aria-labelledby="leadership-books-title" className="mt-14">
-          <div data-catalog-reveal className="mb-8">
-            <h3 id="leadership-books-title" className={h2}>Leadership Books</h3>
-            <p className="mt-3 max-w-2xl leading-7 text-body">Ideas for human-centered leadership in an AI-saturated world. <Link href="/books" className={linkInline}>Explore the book and selected excerpts →</Link></p>
-          </div>
-          <ProductGrid products={leadershipBooks} headingLevel="h3" />
-        </section>
+        <p className="mx-auto mt-6 max-w-3xl text-center text-sm leading-6 text-body">Explore all our books in one place: family activities and cozy coloring—plus printable games and thoughtful wall art. Choose a collection, then complete your purchase on Etsy or Amazon.</p>
         <section aria-labelledby="family-activity-books-title" className="mt-14">
           <div data-catalog-reveal className="mb-8">
             <h2 id="family-activity-books-title" className={h2}>Family Activity Books</h2>

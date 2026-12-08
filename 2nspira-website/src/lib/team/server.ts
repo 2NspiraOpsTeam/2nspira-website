@@ -25,7 +25,9 @@ export async function contentRow() {
 }
 export async function publishedContent(): Promise<TeamContent | null> {
   const row = await contentRow();
-  return row?.published_json ? JSON.parse(row.published_json) : null;
+  if (!row?.published_json) return null;
+  const content: TeamContent = JSON.parse(row.published_json);
+  return { ...content, people: content.people.filter(person => !/jeffrey|cortez/i.test(JSON.stringify(person))) };
 }
 export async function handle(request: Request) {
   return route(async () => {

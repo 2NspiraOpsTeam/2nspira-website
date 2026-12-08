@@ -1,5 +1,5 @@
 import { catalogPages, type CatalogPage } from "@/content/catalog/seo";
-import { activityBooks, leadershipBooks, printables, artPrints, type ShopProduct } from "@/content/shop/products";
+import { activityBooks, printables, artPrints, type ShopProduct } from "@/content/shop/products";
 import { coloringBooks, type ColoringBook } from "@/content/shop/coloring-books";
 
 const site = "https://2nspira.com";
@@ -27,12 +27,7 @@ function paperback(book: ColoringBook) {
 export default function CatalogSchema({ page }: { page: CatalogPage }) {
   const seo = catalogPages[page];
   const items = page === "shop"
-    ? [...leadershipBooks.map(book => ({
-        "@type": "Book", "@id": `${site}/shop#${book.id}`, url: `${site}/shop#${book.id}`,
-        name: book.title, description: book.description, image: `${site}${book.image}`, sameAs: book.href,
-        author: { "@type": "Person", name: "Jeffrey Cortez" },
-        bookFormat: ["https://schema.org/Paperback", "https://schema.org/EBook"], inLanguage: "en",
-      })), ...activityBooks.map(book => ({
+    ? [...activityBooks.map(book => ({
         "@type": "Book", "@id": `${site}/shop#${book.id}`, url: `${site}/shop#${book.id}`,
         name: book.title, description: `${book.description} ${book.details}`,
         image: `${site}${book.image}`, sameAs: book.href,
@@ -49,15 +44,7 @@ export default function CatalogSchema({ page }: { page: CatalogPage }) {
     name: seo.title, description: seo.description, inLanguage: "en",
     isPartOf: { "@id": `${site}/#website` },
     publisher: { "@id": `${site}/#organization` },
-    mainEntity: page === "books" ? {
-      "@type": "Book", "@id": `${site}/books#trust-is-the-operating-system`,
-      url: `${site}/books#trust-is-the-operating-system`, name: "Trust Is the Operating System",
-      description: "This book examines leadership in an AI-saturated world where efficiency has quietly replaced coherence—and trust has become invisible infrastructure.",
-      author: { "@type": "Person", name: "Jeffrey Cortez" },
-      image: `${site}/images/books/trust-is-the-operating-system.jpg`,
-      sameAs: "https://amzn.to/4sVBcuF", inLanguage: "en",
-      bookFormat: ["https://schema.org/Paperback", "https://schema.org/EBook"],
-    } : {
+    mainEntity: {
       "@type": "ItemList", "@id": `${site}${seo.path}#catalog`, numberOfItems: items.length,
       itemListElement: items.map((item, index) => ({ "@type": "ListItem", position: index + 1, item })),
     },

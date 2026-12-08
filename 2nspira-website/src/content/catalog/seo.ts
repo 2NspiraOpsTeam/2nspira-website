@@ -22,7 +22,7 @@ export const catalogPages = {
   books: {
     path: "/books", name: "Leadership Books",
     title: "Trust Is the Operating System — Leadership Book",
-    description: "Explore Trust Is the Operating System by Jeffrey Cortez, a leadership book about trust, judgment, and AI. Read selected excerpts and listen to a reflection.",
+    description: "Explore essays on trust and leadership, a leadership book about trust, judgment, and AI. Read selected excerpts and listen to a reflection.",
   },
 } as const;
 

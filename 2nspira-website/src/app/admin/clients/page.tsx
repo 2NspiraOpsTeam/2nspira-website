@@ -4,7 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import AdminShell from "@/components/admin/AdminShell";
 
-const ADMIN = { name: "Jeffrey C", email: "jcortez@waterbearmecca.com" };
+const ADMIN = { name: "Administrator", email: "" };
 
 type ClientSummary = {
   id: string;

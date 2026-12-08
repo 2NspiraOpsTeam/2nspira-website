@@ -10,7 +10,7 @@ import { lead, linkInline, pageMain } from "@/components/ui";
 
 export const metadata: Metadata = publicPageMetadata({
   "title": "Trust Is the Operating System",
-  "description": "Read Trust Is the Operating System essays by Jeffrey Cortez on organizational trust, leadership judgment, resilience, AI, and the human side of change.",
+  "description": "Read Trust Is the Operating System essays on organizational trust, leadership judgment, resilience, AI, and the human side of change.",
   "path": "/blog/categories/trust-is-the-operating-system"
 });
 
@@ -18,7 +18,7 @@ export default function Page() {
   return (
     <main className={pageMain} id="main-content"><CatalogEffects headings>
       <PageIdentity type="CollectionPage" name="Trust Is the Operating System" path="/blog/categories/trust-is-the-operating-system" items={posts.filter((post) => post.categories.includes("trust-is-the-operating-system")).map((post) => ({ name: post.title, path: `/post/${post.slug}` }))} />
-<header className="border-b border-line bg-surface"><EditorialHero image="/images/books/trust-is-the-operating-system.jpg" alt="Trust Is the Operating System book cover by Jeffrey Cortez." contain>
+<header className="border-b border-line bg-surface"><EditorialHero image="/images/pages/insights-editorial.webp" alt="Editorial illustration for essays on trust and leadership." contain>
         <Link href="/insights" className={linkInline}>
           ← All insights
         </Link>

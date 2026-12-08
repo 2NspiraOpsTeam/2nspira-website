@@ -5,7 +5,7 @@ import { useParams, useRouter } from "next/navigation";
 import AdminShell from "@/components/admin/AdminShell";
 import { StatusBadge } from "@/components/StatusBadge";
 
-const ADMIN = { name: "Jeffrey C", email: "jcortez@waterbearmecca.com" };
+const ADMIN = { name: "Administrator", email: "" };
 const BILLING_CYCLES = ["monthly", "quarterly", "annual", "one-time"];
 const SERVICE_STATUSES = ["active", "paused", "terminated"];
 const validDueDate = (value: string) => {
