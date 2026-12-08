@@ -1,3 +1,4 @@
+import ExploreDimensions from "@/components/ExploreDimensions";
 import EditorialHero from "@/components/EditorialHero";
 import CatalogEffects from "@/components/catalog/CatalogEffects";
 import { Compass, Lightbulb, Target, Route } from "lucide-react";
@@ -38,6 +39,7 @@ export default function AssessmentPage({ title, intro, audience, highlights, hre
         <p className={lead}>{intro}</p>
 
 </EditorialHero>
+        <ExploreDimensions experience={title.includes("Strength") ? "strength" : "readiness"} />
         <section className="mt-12" aria-labelledby="explore-heading">
           <Reveal><h2 id="explore-heading" className={h2}>What you can explore</h2></Reveal>
           <ul className="mt-6 grid gap-4 sm:grid-cols-2">
