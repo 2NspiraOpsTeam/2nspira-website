@@ -33,3 +33,7 @@
   .scope main h1::after { animation: none; transform: none; }
   .scope main [data-depth-active] img { rotate: none; transform: none; filter: none; }
 }
+
+/* Keep the homepage closing chapter continuous while retaining the depth control. */
+.scope:has(main[data-visual-theme="editorial"]) .preference{max-width:none;background:#101f29;padding-inline:max(6vw,24px)}
+.scope:has(main[data-visual-theme="editorial"]) .preference button{background:transparent;color:#c9d5cf;border-color:#607775}
