@@ -10,11 +10,11 @@ const clientReady = () => true;
 const serverReady = () => false;
 
 type Entry = { role: "user" | "assistant"; text: string; sources?: { title: string; href: string }[] };
-const starters = ["How can you help my business with AI?", "Can you build a website with a client portal?", "What does a fractional CIO do?"];
+const starters = ["How can you help my business with AI?", "Can you build a website with a client portal?", "Can you help maintain our website?"];
 const demoAnswers = [
   "We help you turn AI experimentation into practical, responsible adoption: assessing readiness, prioritizing opportunities, training teams, and setting governance and privacy guardrails. Tell our team about the workflow you want to improve to explore a suitable starting point.",
   "Our Websites & Digital Platforms work connects customer-facing experiences with business operations. That can include client portals, payments, integrations and AI-ready architecture. Scope, pricing and timing depend on your project; our team can discuss those details with you.",
-  "A fractional CIO provides senior technology leadership without a full-time executive hire. 2Nspira helps with technology strategy, modernization priorities, investment decisions, governance and vendor guidance. Contact our team to explore what would fit your organization.",
+  "We offer scoped website maintenance and support, with coverage, responsibilities and fees agreed before work begins. Contact our team to discuss the site or system that needs support.",
 ];
 
 export function ChatPanel({ demo = false, onClose }: { demo?: boolean; onClose?: () => void }) {
@@ -63,7 +63,7 @@ export function ChatPanel({ demo = false, onClose }: { demo?: boolean; onClose?:
       }
       if (typeof data.answer !== "string") throw new Error("Missing answer");
       // Only static same-site sources may become clickable links; AI prose is text.
-      const sources = Array.isArray(data.sources) ? data.sources.filter((s: { href?: unknown; title?: unknown }) => typeof s.title === "string" && typeof s.href === "string" && ["/ai-enablement", "/automation-systems-optimization", "/websites", "/fractional-cio", "/managed-services-support", "/contact"].includes(s.href)) : [];
+      const sources = Array.isArray(data.sources) ? data.sources.filter((s: { href?: unknown; title?: unknown }) => typeof s.title === "string" && typeof s.href === "string" && ["/ai-enablement", "/automation-systems-optimization", "/websites", "/managed-services-support", "/contact"].includes(s.href)) : [];
       setEntries(previous => [...previous.slice(-14), { role: "user", text }, { role: "assistant", text: data.answer, sources }]);
       setQuestion("");
     } catch {

@@ -5,7 +5,6 @@ export const serviceLinks = [
 ];
 
 export const moreServiceLinks = [
-  { name: "Technology Leadership & Advisory", href: "/technology-advisory" },
   { name: "Managed Maintenance & Support", href: "/managed-services-support" },
 ];
 

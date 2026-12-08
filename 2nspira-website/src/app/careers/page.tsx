@@ -47,7 +47,6 @@ const expertise = [
   "UX and UI design",
   "Project and delivery leadership",
   "Business systems consulting",
-  "Independent technology advisory",
   "Industry leadership and venture development",
 ];
 

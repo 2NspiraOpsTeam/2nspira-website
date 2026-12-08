@@ -11,7 +11,7 @@ export const dedicatedAudiences: Industry[] = [
     exampleLabel: "See CalmLoop — a 2Nspira internal project", exampleHref: "https://calmloop.2nspira.com",
     page: {
       seoTitle: "Technology Support for Startups & Entrepreneurs",
-      seoDescription: "Make confident technology decisions with 2Nspira. Explore technology planning, websites, applications and practical automation, with advisory and delivery scoped separately.",
+      seoDescription: "Make confident technology decisions with 2Nspira. Explore technology planning, websites, applications and practical automation, with planning and delivery scoped together.",
       headline: "Build the right next thing for your business.",
       intro: "For founders launching an idea or growing an established venture. Start with the customer problem, decide what matters now and choose technology that fits your stage—not somebody else’s roadmap.",
       challenges: [
@@ -20,15 +20,15 @@ export const dedicatedAudiences: Industry[] = [
         { title: "The founder becomes the workflow", text: "Inquiries, appointments and updates depend on you remembering the next step. Growth adds administration before it adds capacity." },
       ],
       services: [
-        { title: "Make grounded technology decisions", text: "Technology planning can help compare build-versus-buy options, identify essential tools and agree a manageable sequence of investment.", href: "/technology-advisory" },
+        { title: "Make grounded technology decisions", text: "Technology planning can help compare build-versus-buy options, identify essential tools and agree a manageable sequence of investment.", href: "/services" },
         { title: "Launch a focused digital experience", text: "Website and application implementation can turn an agreed scope into a useful first release, with a clear path for later improvements.", href: "/websites" },
         { title: "Remove repeatable busywork", text: "Practical automation can connect intake, notifications and routine updates so the same information does not need to be entered in several places.", href: "/automation-systems-optimization" },
 
       ],
-      advisoryTitle: "Technology advisory", advisoryText: "We help you clarify the problem, compare choices, challenge assumptions and plan your next steps. You retain ownership of business decisions. Advisory does not include building or operating your product.",
+      advisoryTitle: "Project planning", advisoryText: "We help you clarify the problem, compare choices, challenge assumptions and plan your next steps. You retain ownership of business decisions. Planning does not include building or operating your product.",
       implementationTitle: "Hands-on implementation", implementationText: "When you need a website, application or connected workflow built, we agree the deliverables, responsibilities, budget and acceptance criteria separately. Advisory support is not a promise of an included build.",
       examples: [{ title: "CalmLoop", kind: "2Nspira internal project", text: "A low-pressure routine companion for children and families. Explore a focused digital product—not a startup client engagement or evidence of commercial results.", href: "https://calmloop.2nspira.com" }],
-      ctaTitle: "What is the next decision holding you back?", ctaText: "Bring your idea, current tools or launch plan. We can discuss whether technology advisory or a scoped implementation would be most useful.", ctaLabel: "Book a conversation about your venture",
+      ctaTitle: "What is the next decision holding you back?", ctaText: "Bring your idea, current tools or launch plan. We can discuss whether a scoped implementation would be most useful.", ctaLabel: "Book a conversation about your venture",
     },
   },
   {
@@ -49,15 +49,15 @@ export const dedicatedAudiences: Industry[] = [
         { title: "AI pressure is ahead of readiness", text: "Teams are asked to adopt new tools before use cases, data boundaries and review responsibilities have been agreed." },
       ],
       services: [
-        { title: "Turn priorities into a workable plan", text: "Technology leadership support can clarify dependencies, modernization options and sequencing so your team can make informed trade-offs.", href: "/technology-advisory" },
+        { title: "Turn priorities into a workable plan", text: "Project planning can clarify dependencies, modernization options and sequencing so your team can make informed trade-offs.", href: "/services" },
         { title: "Connect systems around the workflow", text: "Integration and automation can reduce rekeying, make exceptions visible and establish clearer handoffs between existing applications.", href: "/automation-systems-optimization" },
         { title: "Adopt AI with a defined purpose", text: "AI enablement can help select a bounded use case, establish human review and assess readiness before broader adoption.", href: "/ai-enablement" },
         { title: "Add focused delivery capacity", text: "Application and platform engineering can support a defined backlog, prototype or implementation, with agreed interfaces and handover expectations.", href: "/websites" },
       ],
       advisoryTitle: "Planning alongside your leadership", advisoryText: "Use independent input to review options, shape a roadmap or define a pilot. Your technology leaders remain accountable for architectural, security and investment decisions.",
-      implementationTitle: "Delivery alongside your team", implementationText: "Agree a bounded workstream, interfaces, review points and acceptance criteria. Implementation capacity is scoped separately from advisory work and is not an outsourced ownership claim over your entire IT function.",
+      implementationTitle: "Delivery alongside your team", implementationText: "Agree a bounded workstream, interfaces, review points and acceptance criteria. Implementation capacity is scoped alongside project planning and is not an outsourced ownership claim over your entire IT function.",
       examples: [{ title: "Connected manufacturing workflows", kind: "Interactive demo · fictional organization", text: "Follow materials, production and quality handoffs in the Northstar demo. It illustrates workflow design and visibility, not a completed client modernization or measured performance improvement.", href: "/demos/manufacturing" }],
-      ctaTitle: "Where would added perspective or capacity help?", ctaText: "Tell us about a modernization priority, integration gap or AI use case. We can identify an appropriate advisory or delivery starting point.", ctaLabel: "Book a conversation about your roadmap",
+      ctaTitle: "Where would added perspective or capacity help?", ctaText: "Tell us about a modernization priority, integration gap or AI use case. We can identify an appropriate delivery starting point.", ctaLabel: "Book a conversation about your roadmap",
     },
   },
   {
@@ -110,7 +110,7 @@ export const dedicatedAudiences: Industry[] = [
         { title: "Connect intake and scheduling", text: "Workflow improvements can gather the information you need once and help clients understand appointment options and next steps.", href: "/automation-systems-optimization" },
         { title: "Keep proposals, documents and billing moving", text: "Supported tool integrations and practical reminders can make approvals, invoice status and follow-up easier to track without repeating the same updates.", href: "/automation-systems-optimization" },
       ],
-      advisoryTitle: "Simplify before adding software", advisoryText: "Map the client journey and identify the slowest handoff. Advisory support can help decide what to improve, what to keep and where a small change may be enough.",
+      advisoryTitle: "Simplify before adding software", advisoryText: "Map the client journey and identify the slowest handoff. Project planning can help decide what to improve, what to keep and where a small change may be enough.",
       implementationTitle: "Put an agreed improvement into practice", implementationText: "A website, intake flow or connected document workflow is scoped as implementation, with clear deliverables and responsibilities. Tool access, client-data handling and any billing-provider integration are agreed before work begins.",
       examples: [{ title: "GeVitals website", kind: "Published website example", text: "The published work portfolio includes a bilingual clinic website with migrated content, video, publishing and local discovery. Its scope is a website—not evidence of a deployed clinic intake, invoicing or document-automation system.", href: "https://gevitals.com" }],
       ctaTitle: "Which administrative task keeps coming back?", ctaText: "Bring one recurring task or walk us through your client journey. We can discuss a focused improvement that gives you more room to serve clients.", ctaLabel: "Book a conversation about your client workflow",
@@ -136,7 +136,7 @@ export const dedicatedAudiences: Industry[] = [
       services: [
         { title: "Make your mission easier to find and understand", text: "An accessible, focused website can explain programs, answer common questions and guide supporters or participants toward the right next step.", href: "/websites" },
         { title: "Connect program and volunteer workflows", text: "Scoped improvements can simplify registrations, scheduling, approvals and internal handoffs using tools that fit your team.", href: "/automation-systems-optimization" },
-        { title: "Plan technology around your resources", text: "Review priorities, existing tools and information-handling needs before committing to new software or a larger project.", href: "/technology-advisory" },
+        { title: "Plan technology around your resources", text: "Review priorities, existing tools and information-handling needs before committing to new software or a larger project.", href: "/services" },
       ],
       advisoryTitle: "Choose a practical next step", advisoryText: "Clarify the everyday problem, compare options and plan around your budget, team capacity and mission. You retain ownership of spending and organizational decisions.",
       implementationTitle: "Build a clearly scoped improvement", implementationText: "Websites, registration flows and supported integrations are agreed as separate implementation work. Access, consent, information handling and any payment-provider dependencies are reviewed before work begins.",

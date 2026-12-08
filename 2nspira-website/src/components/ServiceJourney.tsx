@@ -24,12 +24,6 @@ const journeys = {
     items: ["Readiness review: priorities, gaps and a recommended next step", "Adoption support: training needs, usage guidance and governance responsibilities", "Workflow pilot: a bounded task, human review and an evaluation checklist"],
     audience: "/who-we-serve", audienceLabel: "AI needs across organizations", proof: "/work#internal-engineering", proofLabel: "Explore our internal engineering",
   },
-  advisory: {
-    title: "Agree how leadership will work",
-    intro: "Fractional CIO guidance starts with a defined decision—not an open-ended promise. Confirm these boundaries in your proposal.",
-    items: ["Business priorities and a named human lead", "Decision authority retained by you or explicitly delegated", "Review cadence, reporting and escalation responsibilities", "Working documents, delivery boundaries and next review"],
-    audience: "/who-we-serve/technology-leaders-teams", audienceLabel: "For technology leaders and teams", proof: "/about", proofLabel: "Our approach",
-  },
   support: {
     title: "Clear responsibilities before support begins",
     intro: "Coverage follows an agreed scope. Existing systems require an access and suitability review before any support commitment.",
@@ -49,8 +43,8 @@ export default async function ServiceJourney({ service }: { service: keyof typeo
       { Icon: ArrowUpRight, title: "Meet your people", text: "Know who leads and delivers the work.", href: teamPublished ? "/team-delivery" : "/about", label: "Your human delivery team" },
     ].map(({Icon,title,text,href,label},i) => <Reveal key={title} delay={i*70} className="h-full"><Link href={href} className={`${styles.pathway} ${cardFlat}`}><span className={styles.icon}><Icon aria-hidden="true" size={23} /></span><h3 className={h3}>{title}</h3><p className="mt-2 text-sm leading-6 text-body">{text}</p><span className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-accent">{label}<span aria-hidden="true">↗</span></span></Link></Reveal>)}</div>
     <details className={`mt-5 p-5 ${cardFlat}`}><summary className="min-h-11 cursor-pointer rounded py-2 font-medium text-ink focus-visible:outline-2 focus-visible:outline-accent">What we agree before work begins</summary><ul className="mt-4 grid gap-3 md:grid-cols-2">{content.items.map(item => <li key={item} className="flex gap-3 text-sm leading-7 text-body"><span aria-hidden="true" className="text-accent">✓</span>{item}</li>)}</ul></details>
-    {service === "advisory" && <details className={`mt-7 p-6 ${cardFlat}`}><summary className="min-h-11 cursor-pointer rounded py-2 font-medium text-ink focus-visible:outline-2 focus-visible:outline-accent">Explore an illustrative executive decision brief</summary><p className="mt-3 text-sm text-muted">Illustrative template—not a client deliverable or evidence of a client outcome.</p><dl className="mt-5 grid gap-5 md:grid-cols-2">{[["Decision", "Which technology priority needs approval, and by when?"], ["Options & tradeoffs", "Current approach, alternatives, cost assumptions, dependencies and risks."], ["Recommendation", "Proposed next step, rationale, accountable owner and approval needed."], ["Review", "Acceptance evidence, review date and conditions that would change the decision."]].map(([title,text]) => <div key={title}><dt className={h3}>{title}</dt><dd className="mt-2 leading-7 text-body">{text}</dd></div>)}</dl></details>}
-    {["websites", "automation", "ai"].includes(service) && <p className="mt-6 max-w-3xl text-sm leading-7 text-body">Need direction before building, or support after delivery? More Services: <Link href="/technology-advisory" className="rounded underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-accent">Technology Leadership &amp; Advisory</Link> and <Link href="/managed-services-support" className="rounded underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-accent">Managed Maintenance &amp; Support</Link>, scoped to your needs.</p>}
-    {service !== "websites" && <Link className={`mt-7 ${buttonSecondary}`} href={`/contact?service=${service}#contact-message`}>Discuss {service === "automation" ? "a workflow or integration" : service === "ai" ? "your AI priorities" : service === "advisory" ? "your technology priorities" : "managed support"}</Link>}
+
+    {["websites", "automation", "ai"].includes(service) && <p className="mt-6 max-w-3xl text-sm leading-7 text-body">Need support after delivery? Explore <Link href="/managed-services-support" className="rounded underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-accent">Managed Maintenance &amp; Support</Link>, scoped to your needs.</p>}
+    {service !== "websites" && <Link className={`mt-7 ${buttonSecondary}`} href={`/contact?service=${service}#contact-message`}>Discuss {service === "automation" ? "a workflow or integration" : service === "ai" ? "your AI priorities" : "managed support"}</Link>}
   </div></section>;
 }
