@@ -2,8 +2,265 @@
   "source": "https://2nspira-market-intelligence.jcortez-36a.workers.dev",
   "opportunities": [
     {
-      "run_id": "mi-19b6cbb3ba389666c20b7cf26104f842",
-      "observed_at": "2026-12-07T06:02:34.315Z",
+      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
+      "observed_at": "2026-12-08T06:04:09.690Z",
+      "record": {
+        "candidate_id": "MI-005",
+        "title": "Shopify promotion-feed discrepancy audit",
+        "category": "E-commerce / website QA",
+        "allocation_tag": "Adjacent",
+        "shortlist_rank": 1,
+        "ranking": 1,
+        "score": 73,
+        "scores": {
+          "D": 3,
+          "C": 3,
+          "B": 5,
+          "F": 3,
+          "M": 3,
+          "T": 4,
+          "A": 5,
+          "L": 4
+        },
+        "stage": "EXPLORATORY / EXPERIMENT_PROPOSED_NOT_RUN",
+        "confidence": "Problem mechanism observed; untested offer",
+        "checked_at": "2026-12-08T01:04:09.690922-05:00",
+        "date_checked": "2026-12-08",
+        "record_version": "2026-12-08-nightly-v36",
+        "source_ids": [
+          "feed-google",
+          "shopify",
+          "feed-simpro",
+          "feed-data"
+        ],
+        "demand_evidence_links": [
+          "https://support.google.com/merchants/answer/9773429?hl=en",
+          "https://apps.shopify.com/google",
+          "https://apps.shopify.com/google-shopping-feed",
+          "https://www.datafeedwatch.com/pricing"
+        ],
+        "buyer_problem_channel_key": "US Shopify merchants running timed promotions, and the agencies managing their product feeds | Find out why sale prices or variants disagree before more listings are affected. | Maya prepares a private concept card for Shopify maintenance partners",
+        "owner_proposal": "Brian defines research and test. Maya prepares a private concept card for Shopify maintenance partners. Adam builds and delivers the comparison workbook; Brian independently checks variant, currency and sale-date fixtures; Adam supports one correction round. Merchant supplies read-only exports and approves all fixes; no passwords, ad access or automated account actions.",
+        "experiment": "Within 5 weekdays after approval, ask four eligible partners to compare a sample exception row with their native workflow; pass if two request a $349 quote and can supply a redacted export; fail on zero requests or three saying their tools already solve it. Cash cap $0; human cap 4h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here.",
+        "outcome": "No experiment, launch, qualified buyer intent or verified revenue.",
+        "research_details": {
+          "customer_segment": "US Shopify merchants running timed promotions, and the agencies managing their product feeds",
+          "customer_needs": [
+            "Find out why sale prices or variants disagree before more listings are affected."
+          ],
+          "industry_trends": [
+            {
+              "observation": "Current public workflows and alternatives; not a measured growth trend",
+              "sources": [
+                "https://support.google.com/merchants/answer/9773429?hl=en",
+                "https://apps.shopify.com/google",
+                "https://apps.shopify.com/google-shopping-feed",
+                "https://www.datafeedwatch.com/pricing"
+              ]
+            }
+          ],
+          "competitor_analysis": [
+            {
+              "source_id": "shopify",
+              "name": "shopify",
+              "url": "https://apps.shopify.com/google",
+              "final_url": "https://apps.shopify.com/google",
+              "checked_at": "2026-12-08T06:02:27.574Z",
+              "observation": "Google & YouTube Shopify integration is free to install; charges may apply.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "feed-simpro",
+              "name": "feed-simpro",
+              "url": "https://apps.shopify.com/google-shopping-feed",
+              "final_url": "https://apps.shopify.com/google-shopping-feed",
+              "checked_at": "2026-12-08T01:01:08.465811-05:00",
+              "observation": "Simprosys starts at $4.99/mo for up to 500 products.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "feed-data",
+              "name": "feed-data",
+              "url": "https://www.datafeedwatch.com/pricing",
+              "final_url": "https://www.datafeedwatch.com/pricing",
+              "checked_at": "2026-12-08T01:01:08.466256-05:00",
+              "observation": "DataFeedWatch starts at $53/mo billed yearly. The last three are software substitutes, not audit quotes.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "pricing_intelligence": {
+            "proposed_usd": 349,
+            "public_observations": [
+              {
+                "source_id": "feed-google",
+                "name": "feed-google",
+                "url": "https://support.google.com/merchants/answer/9773429?hl=en",
+                "final_url": "https://support.google.com/merchants/answer/9773429?hl=en",
+                "checked_at": "2026-12-08T01:01:08.464628-05:00",
+                "observation": "Google documents feed/landing-page price inconsistencies and how merchants can resolve them; this confirms the failure mode, not demand for an audit.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "shopify",
+                "name": "shopify",
+                "url": "https://apps.shopify.com/google",
+                "final_url": "https://apps.shopify.com/google",
+                "checked_at": "2026-12-08T06:02:27.574Z",
+                "observation": "Google & YouTube Shopify integration is free to install; charges may apply.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "feed-simpro",
+                "name": "feed-simpro",
+                "url": "https://apps.shopify.com/google-shopping-feed",
+                "final_url": "https://apps.shopify.com/google-shopping-feed",
+                "checked_at": "2026-12-08T01:01:08.465811-05:00",
+                "observation": "Simprosys starts at $4.99/mo for up to 500 products.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "feed-data",
+                "name": "feed-data",
+                "url": "https://www.datafeedwatch.com/pricing",
+                "final_url": "https://www.datafeedwatch.com/pricing",
+                "checked_at": "2026-12-08T01:01:08.466256-05:00",
+                "observation": "DataFeedWatch starts at $53/mo billed yearly. The last three are software substitutes, not audit quotes.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "transactions_verified": false
+          },
+          "demand_indicators": {
+            "sources": [
+              {
+                "source_id": "feed-google",
+                "name": "feed-google",
+                "url": "https://support.google.com/merchants/answer/9773429?hl=en",
+                "final_url": "https://support.google.com/merchants/answer/9773429?hl=en",
+                "checked_at": "2026-12-08T01:01:08.464628-05:00",
+                "observation": "Google documents feed/landing-page price inconsistencies and how merchants can resolve them; this confirms the failure mode, not demand for an audit.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "shopify",
+                "name": "shopify",
+                "url": "https://apps.shopify.com/google",
+                "final_url": "https://apps.shopify.com/google",
+                "checked_at": "2026-12-08T06:02:27.574Z",
+                "observation": "Google & YouTube Shopify integration is free to install; charges may apply.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "feed-simpro",
+                "name": "feed-simpro",
+                "url": "https://apps.shopify.com/google-shopping-feed",
+                "final_url": "https://apps.shopify.com/google-shopping-feed",
+                "checked_at": "2026-12-08T01:01:08.465811-05:00",
+                "observation": "Simprosys starts at $4.99/mo for up to 500 products.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "feed-data",
+                "name": "feed-data",
+                "url": "https://www.datafeedwatch.com/pricing",
+                "final_url": "https://www.datafeedwatch.com/pricing",
+                "checked_at": "2026-12-08T01:01:08.466256-05:00",
+                "observation": "DataFeedWatch starts at $53/mo billed yearly. The last three are software substitutes, not audit quotes.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "qualified_intent_verified": false,
+            "revenue_proven": false
+          },
+          "recommended_products_services": [
+            "A 25-SKU exception workbook comparing storefront, variant and Merchant Center export prices, with reproduction notes and a merchant-owned fix checklist. No account changes."
+          ],
+          "customer_acquisition_strategy": "Maya prepares a private concept card for Shopify maintenance partners",
+          "recommended_next_steps": [
+            "Within 5 weekdays after approval, ask four eligible partners to compare a sample exception row with their native workflow; pass if two request a $349 quote and can supply a redacted export; fail on zero requests or three saying their tools already solve it. Cash cap $0; human cap 4h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here."
+          ],
+          "agent_fit": "Brian defines research and test. Maya prepares a private concept card for Shopify maintenance partners. Adam builds and delivers the comparison workbook; Brian independently checks variant, currency and sale-date fixtures; Adam supports one correction round. Merchant supplies read-only exports and approves all fixes; no passwords, ad access or automated account actions.",
+          "approval_reference": "https://github.com/2NspiraOpsTeam/2nspira-website/issues/188",
+          "source_freshness": [
+            {
+              "source_id": "feed-google",
+              "name": "feed-google",
+              "url": "https://support.google.com/merchants/answer/9773429?hl=en",
+              "final_url": "https://support.google.com/merchants/answer/9773429?hl=en",
+              "checked_at": "2026-12-08T01:01:08.464628-05:00",
+              "observation": "Google documents feed/landing-page price inconsistencies and how merchants can resolve them; this confirms the failure mode, not demand for an audit.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "shopify",
+              "name": "shopify",
+              "url": "https://apps.shopify.com/google",
+              "final_url": "https://apps.shopify.com/google",
+              "checked_at": "2026-12-08T06:02:27.574Z",
+              "observation": "Google & YouTube Shopify integration is free to install; charges may apply.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "feed-simpro",
+              "name": "feed-simpro",
+              "url": "https://apps.shopify.com/google-shopping-feed",
+              "final_url": "https://apps.shopify.com/google-shopping-feed",
+              "checked_at": "2026-12-08T01:01:08.465811-05:00",
+              "observation": "Simprosys starts at $4.99/mo for up to 500 products.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "feed-data",
+              "name": "feed-data",
+              "url": "https://www.datafeedwatch.com/pricing",
+              "final_url": "https://www.datafeedwatch.com/pricing",
+              "checked_at": "2026-12-08T01:01:08.466256-05:00",
+              "observation": "DataFeedWatch starts at $53/mo billed yearly. The last three are software substitutes, not audit quotes.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "business_case": {
+            "scenarios": [
+              {
+                "scenario": "conservative",
+                "price_usd": 249,
+                "human_hours": 5,
+                "acquisition_usd": 65,
+                "contribution_usd": -78.45,
+                "margin_pct": -31.5
+              },
+              {
+                "scenario": "base",
+                "price_usd": 349,
+                "human_hours": 3,
+                "acquisition_usd": 40,
+                "contribution_usd": 141.55,
+                "margin_pct": 40.6
+              },
+              {
+                "scenario": "optimistic",
+                "price_usd": 449,
+                "human_hours": 2,
+                "acquisition_usd": 20,
+                "contribution_usd": 306.55,
+                "margin_pct": 68.3
+              }
+            ],
+            "labor_rate_usd": 50,
+            "payment_refund_reserve_pct": 5,
+            "incremental_software_usd": 0,
+            "compute_cost_usd": null,
+            "assumptions_only": true
+          },
+          "evidence_gaps": [
+            "Recruitment access, comparable sold price, repeat purchase and buyer intent not verified."
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
+      "observed_at": "2026-12-08T06:04:09.690Z",
       "record": {
         "candidate_id": "MI-001",
         "category": "Workflow automation / productized B2B service",
@@ -816,8 +1073,235 @@
       }
     },
     {
-      "run_id": "mi-19b6cbb3ba389666c20b7cf26104f842",
-      "observed_at": "2026-12-07T06:02:34.315Z",
+      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
+      "observed_at": "2026-12-08T06:04:09.690Z",
+      "record": {
+        "candidate_id": "MI-006",
+        "title": "Vendor insurance renewal inbox setup",
+        "category": "AI enablement / document workflow",
+        "allocation_tag": "Adjacent",
+        "shortlist_rank": 2,
+        "ranking": 2,
+        "score": 65,
+        "scores": {
+          "D": 2,
+          "C": 3,
+          "B": 4,
+          "F": 3,
+          "M": 3,
+          "T": 4,
+          "A": 5,
+          "L": 3
+        },
+        "stage": "EXPLORATORY / EXPERIMENT_PROPOSED_NOT_RUN",
+        "confidence": "Indirect activity or supply evidence only; untested offer",
+        "checked_at": "2026-12-08T01:04:09.690922-05:00",
+        "date_checked": "2026-12-08",
+        "record_version": "2026-12-08-nightly-v36",
+        "source_ids": [
+          "coi",
+          "mycoi",
+          "jones"
+        ],
+        "demand_evidence_links": [
+          "https://www.trustlayer.io/",
+          "https://www.mycoitracking.com/",
+          "https://getjones.com/"
+        ],
+        "buyer_problem_channel_key": "Small US property managers still logging contractor certificates in spreadsheets | Find missing or expiring certificates without rereading every attachment. | Maya prepares a concept card for small property managers via trade-group introductions",
+        "owner_proposal": "Brian defines research and test. Maya prepares a concept card for small property managers via trade-group introductions. Adam prepares and delivers the local workflow; Brian independently tests missing, conflicting and expired dates against synthetic documents. Adam supports one setup revision. Buyer controls document access/retention; buyer’s broker decides adequacy. No insurance advice, coverage decisions or automated notices.",
+        "experiment": "Within 7 days after approval, show four managers a dummy renewal queue; pass if two request a $449 quote and name the approver; fail on zero requests or three saying a spreadsheet reminder is enough. Cash cap $0; human cap 5h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here.",
+        "outcome": "No experiment, launch, qualified buyer intent or verified revenue.",
+        "research_details": {
+          "customer_segment": "Small US property managers still logging contractor certificates in spreadsheets",
+          "customer_needs": [
+            "Find missing or expiring certificates without rereading every attachment."
+          ],
+          "industry_trends": [
+            {
+              "observation": "Current public workflows and alternatives; not a measured growth trend",
+              "sources": [
+                "https://www.trustlayer.io/",
+                "https://www.mycoitracking.com/",
+                "https://getjones.com/"
+              ]
+            }
+          ],
+          "competitor_analysis": [
+            {
+              "source_id": "coi",
+              "name": "coi",
+              "url": "https://www.trustlayer.io/",
+              "final_url": "https://www.trustlayer.io/",
+              "checked_at": "2026-12-08T06:02:26.868Z",
+              "observation": "TrustLayer sells onboarding and COI tracking with AI.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "mycoi",
+              "name": "mycoi",
+              "url": "https://www.mycoitracking.com/",
+              "final_url": "https://www.illumend.ai/",
+              "checked_at": "2026-12-08T06:02:27.347Z",
+              "observation": "myCOI/illumend promotes automated certificate review.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "jones",
+              "name": "jones",
+              "url": "https://getjones.com/",
+              "final_url": "https://getjones.com/",
+              "checked_at": "2026-12-08T06:02:27.556Z",
+              "observation": "Jones combines insurance specialists and AI for policy-level review. These are fuller alternatives; no comparable package price or small-buyer intent verified.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "pricing_intelligence": {
+            "proposed_usd": 449,
+            "public_observations": [
+              {
+                "source_id": "coi",
+                "name": "coi",
+                "url": "https://www.trustlayer.io/",
+                "final_url": "https://www.trustlayer.io/",
+                "checked_at": "2026-12-08T06:02:26.868Z",
+                "observation": "TrustLayer sells onboarding and COI tracking with AI.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "mycoi",
+                "name": "mycoi",
+                "url": "https://www.mycoitracking.com/",
+                "final_url": "https://www.illumend.ai/",
+                "checked_at": "2026-12-08T06:02:27.347Z",
+                "observation": "myCOI/illumend promotes automated certificate review.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "jones",
+                "name": "jones",
+                "url": "https://getjones.com/",
+                "final_url": "https://getjones.com/",
+                "checked_at": "2026-12-08T06:02:27.556Z",
+                "observation": "Jones combines insurance specialists and AI for policy-level review. These are fuller alternatives; no comparable package price or small-buyer intent verified.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "transactions_verified": false
+          },
+          "demand_indicators": {
+            "sources": [
+              {
+                "source_id": "coi",
+                "name": "coi",
+                "url": "https://www.trustlayer.io/",
+                "final_url": "https://www.trustlayer.io/",
+                "checked_at": "2026-12-08T06:02:26.868Z",
+                "observation": "TrustLayer sells onboarding and COI tracking with AI.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "mycoi",
+                "name": "mycoi",
+                "url": "https://www.mycoitracking.com/",
+                "final_url": "https://www.illumend.ai/",
+                "checked_at": "2026-12-08T06:02:27.347Z",
+                "observation": "myCOI/illumend promotes automated certificate review.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "jones",
+                "name": "jones",
+                "url": "https://getjones.com/",
+                "final_url": "https://getjones.com/",
+                "checked_at": "2026-12-08T06:02:27.556Z",
+                "observation": "Jones combines insurance specialists and AI for policy-level review. These are fuller alternatives; no comparable package price or small-buyer intent verified.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "qualified_intent_verified": false,
+            "revenue_proven": false
+          },
+          "recommended_products_services": [
+            "A local renewal worksheet and source-linked draft exception queue, set up from a buyer-approved checklist. Tracks dates and missing documents only."
+          ],
+          "customer_acquisition_strategy": "Maya prepares a concept card for small property managers via trade-group introductions",
+          "recommended_next_steps": [
+            "Within 7 days after approval, show four managers a dummy renewal queue; pass if two request a $449 quote and name the approver; fail on zero requests or three saying a spreadsheet reminder is enough. Cash cap $0; human cap 5h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here."
+          ],
+          "agent_fit": "Brian defines research and test. Maya prepares a concept card for small property managers via trade-group introductions. Adam prepares and delivers the local workflow; Brian independently tests missing, conflicting and expired dates against synthetic documents. Adam supports one setup revision. Buyer controls document access/retention; buyer’s broker decides adequacy. No insurance advice, coverage decisions or automated notices.",
+          "approval_reference": "https://github.com/2NspiraOpsTeam/2nspira-website/issues/188",
+          "source_freshness": [
+            {
+              "source_id": "coi",
+              "name": "coi",
+              "url": "https://www.trustlayer.io/",
+              "final_url": "https://www.trustlayer.io/",
+              "checked_at": "2026-12-08T06:02:26.868Z",
+              "observation": "TrustLayer sells onboarding and COI tracking with AI.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "mycoi",
+              "name": "mycoi",
+              "url": "https://www.mycoitracking.com/",
+              "final_url": "https://www.illumend.ai/",
+              "checked_at": "2026-12-08T06:02:27.347Z",
+              "observation": "myCOI/illumend promotes automated certificate review.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "jones",
+              "name": "jones",
+              "url": "https://getjones.com/",
+              "final_url": "https://getjones.com/",
+              "checked_at": "2026-12-08T06:02:27.556Z",
+              "observation": "Jones combines insurance specialists and AI for policy-level review. These are fuller alternatives; no comparable package price or small-buyer intent verified.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "business_case": {
+            "scenarios": [
+              {
+                "scenario": "conservative",
+                "price_usd": 299,
+                "human_hours": 7,
+                "acquisition_usd": 90,
+                "contribution_usd": -155.95,
+                "margin_pct": -52.2
+              },
+              {
+                "scenario": "base",
+                "price_usd": 449,
+                "human_hours": 4,
+                "acquisition_usd": 55,
+                "contribution_usd": 171.55,
+                "margin_pct": 38.2
+              },
+              {
+                "scenario": "optimistic",
+                "price_usd": 649,
+                "human_hours": 3,
+                "acquisition_usd": 30,
+                "contribution_usd": 436.55,
+                "margin_pct": 67.3
+              }
+            ],
+            "labor_rate_usd": 50,
+            "payment_refund_reserve_pct": 5,
+            "incremental_software_usd": 0,
+            "compute_cost_usd": null,
+            "assumptions_only": true
+          },
+          "evidence_gaps": [
+            "Recruitment access, comparable sold price, repeat purchase and buyer intent not verified."
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
+      "observed_at": "2026-12-08T06:04:09.690Z",
       "record": {
         "candidate_id": "MI-002",
         "category": "Accessibility QA / niche productized service",
@@ -2171,8 +2655,8 @@
       }
     },
     {
-      "run_id": "mi-19b6cbb3ba389666c20b7cf26104f842",
-      "observed_at": "2026-12-07T06:02:34.315Z",
+      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
+      "observed_at": "2026-12-08T06:04:09.690Z",
       "record": {
         "candidate_id": "MI-004",
         "category": "Video / creative services",
@@ -2983,8 +3467,462 @@
       }
     },
     {
-      "run_id": "mi-19b6cbb3ba389666c20b7cf26104f842",
-      "observed_at": "2026-12-07T06:02:34.315Z",
+      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
+      "observed_at": "2026-12-08T06:04:09.690Z",
+      "record": {
+        "candidate_id": "MI-008",
+        "title": "Spoken-word audio rescue for small churches",
+        "category": "Audio / creative service",
+        "allocation_tag": "New Stream",
+        "shortlist_rank": 3,
+        "ranking": 3,
+        "score": 60,
+        "scores": {
+          "D": 2,
+          "C": 3,
+          "B": 5,
+          "F": 2,
+          "M": 2,
+          "T": 4,
+          "A": 4,
+          "L": 3
+        },
+        "stage": "EXPLORATORY / EXPERIMENT_PROPOSED_NOT_RUN",
+        "confidence": "Indirect activity or supply evidence only; untested offer",
+        "checked_at": "2026-12-08T01:04:09.690922-05:00",
+        "date_checked": "2026-12-08",
+        "record_version": "2026-12-08-nightly-v36",
+        "source_ids": [
+          "audio-audacity",
+          "auphonic",
+          "audio-descript"
+        ],
+        "demand_evidence_links": [
+          "https://www.audacityteam.org/",
+          "https://auphonic.com/pricing",
+          "https://www.descript.com/pricing"
+        ],
+        "buyer_problem_channel_key": "US volunteer-led churches archiving weekly talks without a dedicated audio editor | Make a talk easier to understand without adding another weekly task for volunteers. | Maya prepares a private offer for volunteer AV coordinators",
+        "owner_proposal": "Brian defines research and test. Maya prepares a private offer for volunteer AV coordinators. Dax edits locally and delivers masters; Brian independently listens blind for intelligibility, clipping and artifacts; Dax supports one revision. Church confirms voice/recording rights and manually approves/publishes. No music licensing or recovery guarantee for badly clipped speech.",
+        "experiment": "Within 7 days after approval, test an owned speech demo with four coordinators; pass if two ask for a $139 pilot and identify a rights-cleared recording; fail on zero requests or three preferring their existing workflow. Cash cap $0; human cap 4h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here.",
+        "outcome": "No experiment, launch, qualified buyer intent or verified revenue.",
+        "research_details": {
+          "customer_segment": "US volunteer-led churches archiving weekly talks without a dedicated audio editor",
+          "customer_needs": [
+            "Make a talk easier to understand without adding another weekly task for volunteers."
+          ],
+          "industry_trends": [
+            {
+              "observation": "Current public workflows and alternatives; not a measured growth trend",
+              "sources": [
+                "https://www.audacityteam.org/",
+                "https://auphonic.com/pricing",
+                "https://www.descript.com/pricing"
+              ]
+            }
+          ],
+          "competitor_analysis": [
+            {
+              "source_id": "audio-audacity",
+              "name": "audio-audacity",
+              "url": "https://www.audacityteam.org/",
+              "final_url": "https://www.audacityteam.org/",
+              "checked_at": "2026-12-08T01:01:09.201110-05:00",
+              "observation": "Audacity is a free local editor.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "auphonic",
+              "name": "auphonic",
+              "url": "https://auphonic.com/pricing",
+              "final_url": "https://auphonic.com/pricing",
+              "checked_at": "2026-12-08T06:02:27.382Z",
+              "observation": "Auphonic prices processing by audio duration and offers automated processing.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "audio-descript",
+              "name": "audio-descript",
+              "url": "https://www.descript.com/pricing",
+              "final_url": "https://www.descript.com/pricing",
+              "checked_at": "2026-12-08T01:01:09.180503-05:00",
+              "observation": "Descript offers free and paid editing plans with speech enhancement; Hobbyist shown at $16/$24 per person/month depending on billing. These are substitutes, not evidence churches will pay.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "pricing_intelligence": {
+            "proposed_usd": 139,
+            "public_observations": [
+              {
+                "source_id": "audio-audacity",
+                "name": "audio-audacity",
+                "url": "https://www.audacityteam.org/",
+                "final_url": "https://www.audacityteam.org/",
+                "checked_at": "2026-12-08T01:01:09.201110-05:00",
+                "observation": "Audacity is a free local editor.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "auphonic",
+                "name": "auphonic",
+                "url": "https://auphonic.com/pricing",
+                "final_url": "https://auphonic.com/pricing",
+                "checked_at": "2026-12-08T06:02:27.382Z",
+                "observation": "Auphonic prices processing by audio duration and offers automated processing.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "audio-descript",
+                "name": "audio-descript",
+                "url": "https://www.descript.com/pricing",
+                "final_url": "https://www.descript.com/pricing",
+                "checked_at": "2026-12-08T01:01:09.180503-05:00",
+                "observation": "Descript offers free and paid editing plans with speech enhancement; Hobbyist shown at $16/$24 per person/month depending on billing. These are substitutes, not evidence churches will pay.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "transactions_verified": false
+          },
+          "demand_indicators": {
+            "sources": [
+              {
+                "source_id": "audio-audacity",
+                "name": "audio-audacity",
+                "url": "https://www.audacityteam.org/",
+                "final_url": "https://www.audacityteam.org/",
+                "checked_at": "2026-12-08T01:01:09.201110-05:00",
+                "observation": "Audacity is a free local editor.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "auphonic",
+                "name": "auphonic",
+                "url": "https://auphonic.com/pricing",
+                "final_url": "https://auphonic.com/pricing",
+                "checked_at": "2026-12-08T06:02:27.382Z",
+                "observation": "Auphonic prices processing by audio duration and offers automated processing.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "audio-descript",
+                "name": "audio-descript",
+                "url": "https://www.descript.com/pricing",
+                "final_url": "https://www.descript.com/pricing",
+                "checked_at": "2026-12-08T01:01:09.180503-05:00",
+                "observation": "Descript offers free and paid editing plans with speech enhancement; Hobbyist shown at $16/$24 per person/month depending on billing. These are substitutes, not evidence churches will pay.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "qualified_intent_verified": false,
+            "revenue_proven": false
+          },
+          "recommended_products_services": [
+            "A speech-only WAV/MP3, short before/after preview and timestamped defects note from one authorized recording; no captions, video, music or posting."
+          ],
+          "customer_acquisition_strategy": "Maya prepares a private offer for volunteer AV coordinators",
+          "recommended_next_steps": [
+            "Within 7 days after approval, test an owned speech demo with four coordinators; pass if two ask for a $139 pilot and identify a rights-cleared recording; fail on zero requests or three preferring their existing workflow. Cash cap $0; human cap 4h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here."
+          ],
+          "agent_fit": "Brian defines research and test. Maya prepares a private offer for volunteer AV coordinators. Dax edits locally and delivers masters; Brian independently listens blind for intelligibility, clipping and artifacts; Dax supports one revision. Church confirms voice/recording rights and manually approves/publishes. No music licensing or recovery guarantee for badly clipped speech.",
+          "approval_reference": "https://github.com/2NspiraOpsTeam/2nspira-website/issues/188",
+          "source_freshness": [
+            {
+              "source_id": "audio-audacity",
+              "name": "audio-audacity",
+              "url": "https://www.audacityteam.org/",
+              "final_url": "https://www.audacityteam.org/",
+              "checked_at": "2026-12-08T01:01:09.201110-05:00",
+              "observation": "Audacity is a free local editor.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "auphonic",
+              "name": "auphonic",
+              "url": "https://auphonic.com/pricing",
+              "final_url": "https://auphonic.com/pricing",
+              "checked_at": "2026-12-08T06:02:27.382Z",
+              "observation": "Auphonic prices processing by audio duration and offers automated processing.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "audio-descript",
+              "name": "audio-descript",
+              "url": "https://www.descript.com/pricing",
+              "final_url": "https://www.descript.com/pricing",
+              "checked_at": "2026-12-08T01:01:09.180503-05:00",
+              "observation": "Descript offers free and paid editing plans with speech enhancement; Hobbyist shown at $16/$24 per person/month depending on billing. These are substitutes, not evidence churches will pay.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "business_case": {
+            "scenarios": [
+              {
+                "scenario": "conservative",
+                "price_usd": 89,
+                "human_hours": 3,
+                "acquisition_usd": 35,
+                "contribution_usd": -100.45,
+                "margin_pct": -112.9
+              },
+              {
+                "scenario": "base",
+                "price_usd": 139,
+                "human_hours": 1.5,
+                "acquisition_usd": 20,
+                "contribution_usd": 37.05,
+                "margin_pct": 26.7
+              },
+              {
+                "scenario": "optimistic",
+                "price_usd": 199,
+                "human_hours": 1,
+                "acquisition_usd": 10,
+                "contribution_usd": 129.05,
+                "margin_pct": 64.8
+              }
+            ],
+            "labor_rate_usd": 50,
+            "payment_refund_reserve_pct": 5,
+            "incremental_software_usd": 0,
+            "compute_cost_usd": null,
+            "assumptions_only": true
+          },
+          "evidence_gaps": [
+            "Recruitment access, comparable sold price, repeat purchase and buyer intent not verified."
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
+      "observed_at": "2026-12-08T06:04:09.690Z",
+      "record": {
+        "candidate_id": "MI-009",
+        "title": "Spring seed-swap event kit for libraries",
+        "category": "Seasonal / original digital kit",
+        "allocation_tag": "New Stream",
+        "shortlist_rank": 4,
+        "ranking": 4,
+        "score": 60,
+        "scores": {
+          "D": 2,
+          "C": 2,
+          "B": 5,
+          "F": 2,
+          "M": 3,
+          "T": 4,
+          "A": 4,
+          "L": 4
+        },
+        "stage": "EXPLORATORY / EXPERIMENT_PROPOSED_NOT_RUN",
+        "confidence": "Indirect activity or supply evidence only; untested offer",
+        "checked_at": "2026-12-08T01:04:09.690922-05:00",
+        "date_checked": "2026-12-08",
+        "record_version": "2026-12-08-nightly-v36",
+        "source_ids": [
+          "seedrich",
+          "seed2027",
+          "avery"
+        ],
+        "demand_evidence_links": [
+          "https://www.richmondgrowsseeds.org/",
+          "https://exchange.seedsavers.org/",
+          "https://www.avery.com/templates/5160"
+        ],
+        "buyer_problem_channel_key": "US public-library and garden-club coordinators planning a spring 2027 swap | Avoid recreating the paperwork and signage for each event. | Maya prepares a private contents mockup for spring-program coordinators",
+        "owner_proposal": "Brian defines research and test. Maya prepares a private contents mockup for spring-program coordinators. Dax creates and delivers original editable files; Cleo independently proof-checks print fit and readable type; Dax supplies a print FAQ. Host must approve policies and handle printing; no listing, fulfillment or paid platform fees in the test.",
+        "experiment": "Within 7 days after approval, show four coordinators the contents page; pass if two request a $49 organization-license quote and name a spring date and approval path; fail on zero requests or three preferring free templates. Cash cap $0; human cap 3h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here.",
+        "outcome": "No experiment, launch, qualified buyer intent or verified revenue.",
+        "research_details": {
+          "customer_segment": "US public-library and garden-club coordinators planning a spring 2027 swap",
+          "customer_needs": [
+            "Avoid recreating the paperwork and signage for each event."
+          ],
+          "industry_trends": [
+            {
+              "observation": "Current public workflows and alternatives; not a measured growth trend",
+              "sources": [
+                "https://www.richmondgrowsseeds.org/",
+                "https://exchange.seedsavers.org/",
+                "https://www.avery.com/templates/5160"
+              ]
+            }
+          ],
+          "competitor_analysis": [
+            {
+              "source_id": "seedrich",
+              "name": "seedrich",
+              "url": "https://www.richmondgrowsseeds.org/",
+              "final_url": "https://www.richmondgrowsseeds.org/",
+              "checked_at": "2026-12-08T06:02:26.888Z",
+              "observation": "Richmond Grows operates a free seed-lending program.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "seed2027",
+              "name": "seed2027",
+              "url": "https://exchange.seedsavers.org/",
+              "final_url": "http://exchange.seedsavers.org/home",
+              "checked_at": "2026-12-08T06:02:27.476Z",
+              "observation": "Seed Savers Exchange describes its gardener-to-gardener exchange and 2027 Yearbook, a calendar signal, not kit demand.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "avery",
+              "name": "avery",
+              "url": "https://www.avery.com/templates/5160",
+              "final_url": "https://www.avery.com/templates/5160",
+              "checked_at": "2026-12-08T06:02:26.587Z",
+              "observation": "Avery offers free printable label templates. These are partial substitutes or examples of activity; no direct kit seller or buyer budget verified.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "pricing_intelligence": {
+            "proposed_usd": 49,
+            "public_observations": [
+              {
+                "source_id": "seedrich",
+                "name": "seedrich",
+                "url": "https://www.richmondgrowsseeds.org/",
+                "final_url": "https://www.richmondgrowsseeds.org/",
+                "checked_at": "2026-12-08T06:02:26.888Z",
+                "observation": "Richmond Grows operates a free seed-lending program.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "seed2027",
+                "name": "seed2027",
+                "url": "https://exchange.seedsavers.org/",
+                "final_url": "http://exchange.seedsavers.org/home",
+                "checked_at": "2026-12-08T06:02:27.476Z",
+                "observation": "Seed Savers Exchange describes its gardener-to-gardener exchange and 2027 Yearbook, a calendar signal, not kit demand.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "avery",
+                "name": "avery",
+                "url": "https://www.avery.com/templates/5160",
+                "final_url": "https://www.avery.com/templates/5160",
+                "checked_at": "2026-12-08T06:02:26.587Z",
+                "observation": "Avery offers free printable label templates. These are partial substitutes or examples of activity; no direct kit seller or buyer budget verified.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "transactions_verified": false
+          },
+          "demand_indicators": {
+            "sources": [
+              {
+                "source_id": "seedrich",
+                "name": "seedrich",
+                "url": "https://www.richmondgrowsseeds.org/",
+                "final_url": "https://www.richmondgrowsseeds.org/",
+                "checked_at": "2026-12-08T06:02:26.888Z",
+                "observation": "Richmond Grows operates a free seed-lending program.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "seed2027",
+                "name": "seed2027",
+                "url": "https://exchange.seedsavers.org/",
+                "final_url": "http://exchange.seedsavers.org/home",
+                "checked_at": "2026-12-08T06:02:27.476Z",
+                "observation": "Seed Savers Exchange describes its gardener-to-gardener exchange and 2027 Yearbook, a calendar signal, not kit demand.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "avery",
+                "name": "avery",
+                "url": "https://www.avery.com/templates/5160",
+                "final_url": "https://www.avery.com/templates/5160",
+                "checked_at": "2026-12-08T06:02:26.587Z",
+                "observation": "Avery offers free printable label templates. These are partial substitutes or examples of activity; no direct kit seller or buyer budget verified.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "qualified_intent_verified": false,
+            "revenue_proven": false
+          },
+          "recommended_products_services": [
+            "An editable US Letter print pack with check-in sheets, table signs, labels and a volunteer run-of-show. No seed sales, growing advice, or third-party artwork."
+          ],
+          "customer_acquisition_strategy": "Maya prepares a private contents mockup for spring-program coordinators",
+          "recommended_next_steps": [
+            "Within 7 days after approval, show four coordinators the contents page; pass if two request a $49 organization-license quote and name a spring date and approval path; fail on zero requests or three preferring free templates. Cash cap $0; human cap 3h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here."
+          ],
+          "agent_fit": "Brian defines research and test. Maya prepares a private contents mockup for spring-program coordinators. Dax creates and delivers original editable files; Cleo independently proof-checks print fit and readable type; Dax supplies a print FAQ. Host must approve policies and handle printing; no listing, fulfillment or paid platform fees in the test.",
+          "approval_reference": "https://github.com/2NspiraOpsTeam/2nspira-website/issues/188",
+          "source_freshness": [
+            {
+              "source_id": "seedrich",
+              "name": "seedrich",
+              "url": "https://www.richmondgrowsseeds.org/",
+              "final_url": "https://www.richmondgrowsseeds.org/",
+              "checked_at": "2026-12-08T06:02:26.888Z",
+              "observation": "Richmond Grows operates a free seed-lending program.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "seed2027",
+              "name": "seed2027",
+              "url": "https://exchange.seedsavers.org/",
+              "final_url": "http://exchange.seedsavers.org/home",
+              "checked_at": "2026-12-08T06:02:27.476Z",
+              "observation": "Seed Savers Exchange describes its gardener-to-gardener exchange and 2027 Yearbook, a calendar signal, not kit demand.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "avery",
+              "name": "avery",
+              "url": "https://www.avery.com/templates/5160",
+              "final_url": "https://www.avery.com/templates/5160",
+              "checked_at": "2026-12-08T06:02:26.587Z",
+              "observation": "Avery offers free printable label templates. These are partial substitutes or examples of activity; no direct kit seller or buyer budget verified.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "business_case": {
+            "scenarios": [
+              {
+                "scenario": "conservative",
+                "price_usd": 19,
+                "human_hours": 0.75,
+                "acquisition_usd": 15,
+                "contribution_usd": -34.45,
+                "margin_pct": -181.3
+              },
+              {
+                "scenario": "base",
+                "price_usd": 49,
+                "human_hours": 0.35,
+                "acquisition_usd": 8,
+                "contribution_usd": 21.05,
+                "margin_pct": 43
+              },
+              {
+                "scenario": "optimistic",
+                "price_usd": 79,
+                "human_hours": 0.2,
+                "acquisition_usd": 4,
+                "contribution_usd": 61.05,
+                "margin_pct": 77.3
+              }
+            ],
+            "labor_rate_usd": 50,
+            "payment_refund_reserve_pct": 5,
+            "incremental_software_usd": 0,
+            "compute_cost_usd": null,
+            "assumptions_only": true
+          },
+          "evidence_gaps": [
+            "Recruitment access, comparable sold price, repeat purchase and buyer intent not verified."
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
+      "observed_at": "2026-12-08T06:04:09.690Z",
       "record": {
         "candidate_id": "MI-003",
         "category": "Digital training kit / AI workflow governance",
@@ -3746,6 +4684,233 @@
         "estimated_research_hours_30d": 2,
         "decision_state": "HOLD_RULE_REVIEW",
         "change_note": "No fresh candidate-specific source research November17; inherited supplier/legal/source dates, deep dive, outcomes and economics preserved."
+      }
+    },
+    {
+      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
+      "observed_at": "2026-12-08T06:04:09.690Z",
+      "record": {
+        "candidate_id": "MI-007",
+        "title": "Projector-ready sewing-pattern conversion for publishers",
+        "category": "Digital production service",
+        "allocation_tag": "New Stream",
+        "shortlist_rank": 5,
+        "ranking": 5,
+        "score": 59,
+        "scores": {
+          "D": 2,
+          "C": 3,
+          "B": 5,
+          "F": 2,
+          "M": 3,
+          "T": 4,
+          "A": 3,
+          "L": 3
+        },
+        "stage": "EXPLORATORY / EXPERIMENT_PROPOSED_NOT_RUN",
+        "confidence": "Indirect activity or supply evidence only; untested offer",
+        "checked_at": "2026-12-08T01:04:09.690922-05:00",
+        "date_checked": "2026-12-08",
+        "record_version": "2026-12-08-nightly-v36",
+        "source_ids": [
+          "sewapp",
+          "sew-pdf",
+          "sewguide"
+        ],
+        "demand_evidence_links": [
+          "https://patternprojector.com/en/",
+          "https://www.pdfstitcher.org/",
+          "https://www.projectorsewing.com/"
+        ],
+        "buyer_problem_channel_key": "Independent US sewing-pattern publishers with legacy tiled PDFs and rights to the original artwork | Offer a projector edition without rebuilding every pattern by hand. | Maya prepares a private one-page offer for independent pattern publishers",
+        "owner_proposal": "Brian defines research and test. Maya prepares a private one-page offer for independent pattern publishers. Dax converts, delivers and supports one correction; an independent sewist checks physical scale, layer completeness and grainlines on their own projector. Publisher provides written file rights and approves the release; no resale or upload of third-party patterns.",
+        "experiment": "Within 7 days after approval, show four publishers a demo using our own geometry; pass if two request a $239 quote and identify a rights-cleared legacy file; fail on zero requests or three reporting free tools already suffice. Cash cap $0; human cap 4h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here.",
+        "outcome": "No experiment, launch, qualified buyer intent or verified revenue.",
+        "research_details": {
+          "customer_segment": "Independent US sewing-pattern publishers with legacy tiled PDFs and rights to the original artwork",
+          "customer_needs": [
+            "Offer a projector edition without rebuilding every pattern by hand."
+          ],
+          "industry_trends": [
+            {
+              "observation": "Current public workflows and alternatives; not a measured growth trend",
+              "sources": [
+                "https://patternprojector.com/en/",
+                "https://www.pdfstitcher.org/",
+                "https://www.projectorsewing.com/"
+              ]
+            }
+          ],
+          "competitor_analysis": [
+            {
+              "source_id": "sewapp",
+              "name": "sewapp",
+              "url": "https://patternprojector.com/en/",
+              "final_url": "https://www.patternprojector.com/en",
+              "checked_at": "2026-12-08T06:02:27.086Z",
+              "observation": "Pattern Projector offers free calibration and stitching.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "sew-pdf",
+              "name": "sew-pdf",
+              "url": "https://www.pdfstitcher.org/",
+              "final_url": "https://www.pdfstitcher.org/",
+              "checked_at": "2026-12-08T01:01:08.469218-05:00",
+              "observation": "PDFStitcher is a free open-source stitching substitute.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "sewguide",
+              "name": "sewguide",
+              "url": "https://www.projectorsewing.com/",
+              "final_url": "https://projectorsewing.com/",
+              "checked_at": "2026-12-08T06:02:27.723Z",
+              "observation": "Projector Sewing describes layered publisher files and offers courses and tutorials, a partial training substitute. No buyer backlog or conversion quote verified.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "pricing_intelligence": {
+            "proposed_usd": 239,
+            "public_observations": [
+              {
+                "source_id": "sewapp",
+                "name": "sewapp",
+                "url": "https://patternprojector.com/en/",
+                "final_url": "https://www.patternprojector.com/en",
+                "checked_at": "2026-12-08T06:02:27.086Z",
+                "observation": "Pattern Projector offers free calibration and stitching.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "sew-pdf",
+                "name": "sew-pdf",
+                "url": "https://www.pdfstitcher.org/",
+                "final_url": "https://www.pdfstitcher.org/",
+                "checked_at": "2026-12-08T01:01:08.469218-05:00",
+                "observation": "PDFStitcher is a free open-source stitching substitute.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "sewguide",
+                "name": "sewguide",
+                "url": "https://www.projectorsewing.com/",
+                "final_url": "https://projectorsewing.com/",
+                "checked_at": "2026-12-08T06:02:27.723Z",
+                "observation": "Projector Sewing describes layered publisher files and offers courses and tutorials, a partial training substitute. No buyer backlog or conversion quote verified.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "transactions_verified": false
+          },
+          "demand_indicators": {
+            "sources": [
+              {
+                "source_id": "sewapp",
+                "name": "sewapp",
+                "url": "https://patternprojector.com/en/",
+                "final_url": "https://www.patternprojector.com/en",
+                "checked_at": "2026-12-08T06:02:27.086Z",
+                "observation": "Pattern Projector offers free calibration and stitching.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "sew-pdf",
+                "name": "sew-pdf",
+                "url": "https://www.pdfstitcher.org/",
+                "final_url": "https://www.pdfstitcher.org/",
+                "checked_at": "2026-12-08T01:01:08.469218-05:00",
+                "observation": "PDFStitcher is a free open-source stitching substitute.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "sewguide",
+                "name": "sewguide",
+                "url": "https://www.projectorsewing.com/",
+                "final_url": "https://projectorsewing.com/",
+                "checked_at": "2026-12-08T06:02:27.723Z",
+                "observation": "Projector Sewing describes layered publisher files and offers courses and tutorials, a partial training substitute. No buyer backlog or conversion quote verified.",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "qualified_intent_verified": false,
+            "revenue_proven": false
+          },
+          "recommended_products_services": [
+            "One original pattern converted to a layered projector PDF, with a calibration box and a scale/size-layer check sheet."
+          ],
+          "customer_acquisition_strategy": "Maya prepares a private one-page offer for independent pattern publishers",
+          "recommended_next_steps": [
+            "Within 7 days after approval, show four publishers a demo using our own geometry; pass if two request a $239 quote and identify a rights-cleared legacy file; fail on zero requests or three reporting free tools already suffice. Cash cap $0; human cap 4h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here."
+          ],
+          "agent_fit": "Brian defines research and test. Maya prepares a private one-page offer for independent pattern publishers. Dax converts, delivers and supports one correction; an independent sewist checks physical scale, layer completeness and grainlines on their own projector. Publisher provides written file rights and approves the release; no resale or upload of third-party patterns.",
+          "approval_reference": "https://github.com/2NspiraOpsTeam/2nspira-website/issues/188",
+          "source_freshness": [
+            {
+              "source_id": "sewapp",
+              "name": "sewapp",
+              "url": "https://patternprojector.com/en/",
+              "final_url": "https://www.patternprojector.com/en",
+              "checked_at": "2026-12-08T06:02:27.086Z",
+              "observation": "Pattern Projector offers free calibration and stitching.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "sew-pdf",
+              "name": "sew-pdf",
+              "url": "https://www.pdfstitcher.org/",
+              "final_url": "https://www.pdfstitcher.org/",
+              "checked_at": "2026-12-08T01:01:08.469218-05:00",
+              "observation": "PDFStitcher is a free open-source stitching substitute.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "sewguide",
+              "name": "sewguide",
+              "url": "https://www.projectorsewing.com/",
+              "final_url": "https://projectorsewing.com/",
+              "checked_at": "2026-12-08T06:02:27.723Z",
+              "observation": "Projector Sewing describes layered publisher files and offers courses and tutorials, a partial training substitute. No buyer backlog or conversion quote verified.",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "business_case": {
+            "scenarios": [
+              {
+                "scenario": "conservative",
+                "price_usd": 149,
+                "human_hours": 4.5,
+                "acquisition_usd": 50,
+                "contribution_usd": -133.45,
+                "margin_pct": -89.6
+              },
+              {
+                "scenario": "base",
+                "price_usd": 239,
+                "human_hours": 2.5,
+                "acquisition_usd": 30,
+                "contribution_usd": 72.05,
+                "margin_pct": 30.1
+              },
+              {
+                "scenario": "optimistic",
+                "price_usd": 329,
+                "human_hours": 1.5,
+                "acquisition_usd": 15,
+                "contribution_usd": 222.55,
+                "margin_pct": 67.6
+              }
+            ],
+            "labor_rate_usd": 50,
+            "payment_refund_reserve_pct": 5,
+            "incremental_software_usd": 0,
+            "compute_cost_usd": null,
+            "assumptions_only": true
+          },
+          "evidence_gaps": [
+            "Recruitment access, comparable sold price, repeat purchase and buyer intent not verified."
+          ]
+        }
       }
     }
   ]
