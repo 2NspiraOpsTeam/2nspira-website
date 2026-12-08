@@ -26,6 +26,18 @@ if operation == 'export':
     box = Outbox(path)
     box.enqueue(packet, 'brian', now)
     box.prepare_export(packet['message_id'], now)
+elif operation in ('publication', 'snapshot', 'uncommitted_publication'):
+    box = Outbox(path)
+    url = packet['issue'] + '#issuecomment-123'
+    if operation == 'publication':
+        box.record_publication(packet['message_id'], url)
+    elif operation == 'snapshot':
+        encoded = json.dumps(packet, sort_keys=True, separators=(',', ':'), ensure_ascii=True)
+        body = '<!-- peer-proposal-v1:' + packet['message_id'] + ' -->' + chr(10) + encoded
+        box.reconcile_snapshot(packet['message_id'], [{'url': url, 'body': body}])
+    else:
+        box.db.execute('BEGIN IMMEDIATE')
+        box.db.execute("UPDATE peer_outbox_v1 SET state='published',publication_url=?", (url,))
 elif operation == 'receive':
     box = Custody(path)
     box.receive(packet, 'adam', now)
@@ -59,6 +71,39 @@ os._exit(73)
                     box.prepare_export(proposal()["message_id"], NOW)
             finally:
                 box.close()
+
+    def test_publication_process_loss_preserves_committed_or_uncertain_custody(self):
+        for operation in ('publication', 'snapshot', 'uncommitted_publication'):
+            with self.subTest(operation=operation), tempfile.TemporaryDirectory() as directory:
+                path = Path(directory) / 'custody.sqlite3'
+                packet = proposal()
+                url = packet['issue'] + '#issuecomment-123'
+                box = Outbox(path)
+                box.enqueue(packet, 'brian', NOW)
+                box.prepare_export(packet['message_id'], NOW)
+                box.close()
+                self.crash_worker(path, operation)
+                box = Outbox(path)
+                try:
+                    committed = operation != 'uncommitted_publication'
+                    self.assertEqual(box.db.execute(
+                        'SELECT state,publication_url FROM peer_outbox_v1').fetchone(),
+                        ('published', url) if committed else ('uncertain', None))
+                    # Neither a committed publication nor a rolled-back evidence
+                    # update gives permission to expose another export.
+                    with self.assertRaises(ValueError):
+                        box.prepare_export(packet['message_id'], NOW)
+                    if committed:
+                        with self.assertRaises(ValueError):
+                            box.record_publication(packet['message_id'], url + '4')
+                    # Reconciliation after restart is idempotent; no resend.
+                    box.record_publication(packet['message_id'], url)
+                    box.record_publication(packet['message_id'], url)
+                    self.assertEqual(box.db.execute(
+                        'SELECT state,publication_url FROM peer_outbox_v1').fetchone(),
+                        ('published', url))
+                finally:
+                    box.close()
 
     def test_committed_receipt_survives_process_loss_without_second_receipt(self):
         with tempfile.TemporaryDirectory() as directory:
