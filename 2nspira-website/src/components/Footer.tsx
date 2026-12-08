@@ -1,5 +1,4 @@
-import { serviceLinks, moreServiceLinks } from "@/lib/navigation";
-import { StudioFooterLinks } from "@/components/studio/StudioNavigation";
+import { serviceLinks, moreServiceLinks, workLinks, ideaLinks } from "@/lib/navigation";
 import Link from "next/link";
 import {hasPublishedTeam} from "@/lib/team/server";
 import FooterInvitation from "./FooterInvitation";
@@ -10,18 +9,13 @@ import styles from "./Footer.module.css";
 
 const services = serviceLinks;
 const company = [
-  { name: "Home", href: "/" },
-  { name: "Services", href: "/services" },
-  { name: "Our work", href: "/work" },
-  { name: "Interactive demos", href: "/demos" },
-  { name: "Who We Serve", href: "/who-we-serve" },
-  { name: "Client login", href: "/portal/login" },
-  { name: "About 2Nspira", href: "/about" },
-  { name: "Team & Delivery", href: "/team-delivery" },
-  { name: "Meet our AI team", href: "/ai-team" },
+  { name: "Our story", href: "/about" },
+  { name: "Who we serve", href: "/who-we-serve" },
+  { name: "Team & delivery", href: "/team-delivery" },
+  { name: "AI team", href: "/ai-team" },
   { name: "Careers", href: "/careers" },
-  { name: "Contact", href: "/contact" },
 ];
+const explore = [...workLinks, ...ideaLinks];
 
 const legal = [
   { name: "Privacy policy", href: "/privacy-policy" },
@@ -53,7 +47,7 @@ export default async function Footer() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/images/logo/2nspira-logo.png" alt="2Nspira" width={320} height={132} className="h-auto w-40" />
           </Link>
-          <p className={styles.description}>Practical technology. Human-centered leadership. Support for the business you’re building.</p>
+          <p className={styles.description}>Better websites. Smarter ways to work. Built around people.</p>
           <h2 id="footer-contact-heading" className={`${styles.heading} ${styles.contactHeading}`}>Connect with us</h2>
           <ul className={styles.contactDetails} aria-labelledby="footer-contact-heading">
             <li><a href="mailto:hello@2nspira.com" className={styles.link}><Mail aria-hidden="true" size={17} />hello@2nspira.com</a></li>
@@ -72,21 +66,21 @@ export default async function Footer() {
         <nav className={styles.services} aria-labelledby="footer-services-heading">
           <h2 id="footer-services-heading" className={styles.heading}>Services</h2>
           <ul className={styles.list}>{services.map(link => <li key={link.href}><Link href={link.href} className={styles.link}>{link.name}</Link></li>)}</ul>
-          <h3 className={`mt-6 ${styles.heading}`}>More Services</h3><ul className={styles.list}>{moreServiceLinks.map(link => <li key={link.href}><Link href={link.href} className={styles.link}>{link.name}</Link></li>)}</ul>
+          <ul className={styles.supportList}>{moreServiceLinks.map(link => <li key={link.href}><Link href={link.href} className={styles.link}>{link.name}</Link></li>)}</ul>
         </nav>
         <nav className={styles.company} aria-labelledby="footer-company-heading">
           <h2 id="footer-company-heading" className={styles.heading}>Company</h2>
           <ul className={styles.list}>{company.filter(link => link.href !== "/team-delivery" || teamPublished).map(link => <li key={link.href}><Link href={link.href} className={styles.link}>{link.name}</Link></li>)}</ul>
         </nav>
         <nav className={styles.ideas} aria-labelledby="footer-ideas-heading">
-          <h2 id="footer-ideas-heading" className={styles.heading}>Creative Studio</h2>
-          <StudioFooterLinks listClass={styles.list} linkClass={styles.link}/>
+          <h2 id="footer-ideas-heading" className={styles.heading}>Explore</h2>
+          <ul className={styles.list}>{explore.map(link => <li key={link.href}><Link href={link.href} className={styles.link}>{link.name}</Link></li>)}</ul>
         </nav>
       </div>
 
       <div className={styles.bottom}>
         <p>&copy; {new Date().getFullYear()} 2Nspira. All rights reserved.</p>
-        <nav aria-label="Legal" className={styles.legal}>{legal.map(link => <Link key={link.href} href={link.href} className={styles.link}>{link.name}</Link>)}</nav>
+        <nav aria-label="Footer utility links" className={styles.legal}><Link href="/contact" className={styles.link}>Contact</Link><Link href="/portal/login" className={styles.link}>Client Hub</Link>{legal.map(link => <Link key={link.href} href={link.href} className={styles.link}>{link.name}</Link>)}</nav>
       </div>
     </div>
   </footer>;

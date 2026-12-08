@@ -1,25 +1,17 @@
 "use client";
-import StudioSubnav from "@/components/studio/StudioSubnav";
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { KeyboardEvent as ReactKeyboardEvent } from "react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import MobileMenu from "./MobileMenu";
-import { useStudioNavigation } from "@/components/studio/StudioNavigation";
-import { demoNavigationLinks } from "@/lib/demos";
 
-import { serviceLinks, moreServiceLinks, aboutLinks } from "@/lib/navigation";
+import { serviceLinks, moreServiceLinks, aboutLinks, workLinks, ideaLinks } from "@/lib/navigation";
 
 type MenuName = "services" | "ideas" | "about" | "demos";
 
-const primaryLinks = [
-  { name: "Our Work", href: "/work" },
-  { name: "Contact Us", href: "/contact" },
-];
-
 export default function Header() {
-  const ideaLinks = useStudioNavigation();
+
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [openMenu, setOpenMenu] = useState<MenuName | null>(null);
   const navigationRef = useRef<HTMLElement>(null);
@@ -43,7 +35,7 @@ export default function Header() {
       : menu === "ideas"
         ? ideaLinks
         : menu === "demos"
-          ? demoNavigationLinks
+          ? workLinks
           : aboutLinks
     ).some((link) => isCurrent(link.href));
 
@@ -158,9 +150,7 @@ export default function Header() {
               </Link>
             ))}
             {menu === "services" && <div className="mt-2 border-t border-line pt-2" role="group" aria-label="More Services"><p className="px-4 py-2 text-xs font-semibold uppercase tracking-wider text-muted">More Services</p>{moreServiceLinks.map(link => <Link key={link.href} href={link.href} onClick={() => closeMenu()} aria-current={isCurrent(link.href) ? "page" : undefined} className="flex min-h-11 items-center rounded-xl px-4 py-3 text-sm text-body hover:bg-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">{link.name}</Link>)}</div>}
-            {menu === "about" && (
-              <StudioSubnav links={ideaLinks} onNavigate={() => closeMenu()} />
-            )}
+
           </div>
         </div>
       </div>
@@ -195,46 +185,14 @@ export default function Header() {
           onKeyDown={handleNavigationKeyDown}
         >
           {renderMenu("services", "Services", serviceLinks)}
-          <Link
-            href={primaryLinks[0].href}
-            aria-current={
-              pathname === primaryLinks[0].href ? "page" : undefined
-            }
-            className="rounded-full px-3 py-2 text-sm font-medium text-body transition-colors duration-300 ease-gentle hover:bg-accent-soft hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-canvas [aria-current=page]:bg-accent-soft [aria-current=page]:text-ink"
-          >
-            Our Work
-          </Link>
-          <Link
-            href="/who-we-serve"
-            aria-current={isCurrent("/who-we-serve") ? "page" : undefined}
-            onClick={() => closeMenu()}
-            className="rounded-full px-3 py-2 text-sm font-medium text-body transition-colors duration-300 ease-gentle hover:bg-accent-soft hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-canvas [aria-current=page]:bg-accent-soft [aria-current=page]:text-ink"
-          >
-            Who We Serve
-          </Link>
-          {renderMenu("demos", "Demos", demoNavigationLinks)}
-          {renderMenu("about", "About Us", aboutLinks)}
-          {primaryLinks.slice(1).map((link) => (
-            <Link
-              key={link.name}
-              href={link.href}
-              aria-current={
-                !link.href.includes("#") &&
-                (link.href === "/demos"
-                  ? pathname === link.href
-                  : isCurrent(link.href))
-                  ? "page"
-                  : undefined
-              }
-              className="rounded-full px-3 py-2 text-sm font-medium text-body transition-colors duration-300 ease-gentle hover:bg-accent-soft hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-canvas [aria-current=page]:bg-accent-soft [aria-current=page]:text-ink"
-            >
-              {link.name}
-            </Link>
-          ))}
+          {renderMenu("demos", "Work", workLinks)}
+          {renderMenu("ideas", "Ideas", ideaLinks)}
+          {renderMenu("about", "About", aboutLinks)}
+          <Link href="/portal/login" className="rounded-full px-3 py-2 text-sm font-medium text-body hover:text-ink focus-visible:ring-2 focus-visible:ring-accent">Client Hub</Link>
           <span className="mx-1 h-5 w-px bg-line" aria-hidden="true" />
           <Link
             href="/contact"
-            className="rounded-full bg-accent px-4 py-2 text-sm font-medium text-white transition-colors duration-300 ease-gentle hover:bg-accent-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-canvas"
+            className="rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-white transition-colors duration-300 ease-gentle hover:bg-accent-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-canvas"
           >
             Discuss Your Project
           </Link>
@@ -265,7 +223,6 @@ export default function Header() {
       </div>
 
       <MobileMenu
-        studioLinks={ideaLinks}
         isOpen={isMobileMenuOpen}
         onClose={closeMobileMenu}
       />

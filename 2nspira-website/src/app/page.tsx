@@ -69,17 +69,17 @@ const featuredProjects = [
 ];
 
 export default function Home() {
-  return <main id="main-content" className={styles.home}>
+  return <main id="main-content" className={`${styles.home} ${styles.premiumHome}`}>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homepageJsonLd).replace(/</g, "\\u003c") }} />
     <section className={styles.launchHero} aria-labelledby="hero-heading">
       <div className={styles.launchCopy}>
-        <HomepageEffects />
         <p className={styles.eyebrow}>Websites · Custom software · Practical AI</p>
         <h1 id="hero-heading">Better websites.<br /><span>Smarter ways to work.</span></h1>
         <p>Websites, software and practical AI—designed around your business, built for the people who use them.</p>
         <div className={styles.actions}><Link href="/contact" className={styles.primaryButton}>Discuss Your Project <span aria-hidden="true">↗</span></Link><Link href="#find-the-right-service" className={styles.textLink}>Explore Our Services <span aria-hidden="true">→</span></Link></div>
       </div>
       <FeaturedWebsite projects={featuredProjects.map(project => ({name:project.name,url:project.url,status:project.status,alt:project.alt,image:project.image === "bookstore" ? "/images/work/briarcrypt-storefront-20261113.jpg" : `/images/work/${project.image}-homepage-20261113.webp`}))} />
+      <div className={styles.heroSignature}><span>Independent thinking. Connected experiences.</span><a href="#featured-websites">Discover the work <span aria-hidden="true">↓</span></a><HomepageEffects /></div>
     </section>
     <HomeTransformation />
     <section id="find-the-right-service" className={`${styles.section} ${styles.coreServices}`} aria-labelledby="services-heading">
