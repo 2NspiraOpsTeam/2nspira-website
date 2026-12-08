@@ -71,3 +71,6 @@
 .legal .link{font-size:.72rem}
 @media(min-width:1024px){.columns{grid-template-columns:1.25fr 1.2fr .8fr .8fr;gap:3rem;padding-block:1.5rem 3rem}.footer{padding-top:3rem}}
 @media(max-width:639px){.brandColumn{grid-column:1/-1}.services{grid-column:1/-1}.services .list,.supportList{display:grid;grid-template-columns:1fr 1fr;column-gap:20px}.company,.ideas{grid-column:auto}.columns{row-gap:2rem}.description{max-width:35ch}.legal{gap:0 1rem}.invitation{margin-bottom:2rem}}
+
+/* Keep the fixed chat launcher clear of utility links at the bottom of the page. */
+@media(min-width:481px){.footer{padding-bottom:6rem}}

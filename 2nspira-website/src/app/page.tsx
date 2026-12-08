@@ -69,7 +69,7 @@ const featuredProjects = [
 ];
 
 export default function Home() {
-  return <main id="main-content" className={`${styles.home} ${styles.premiumHome}`}>
+  return <main data-visual-theme="editorial" id="main-content" className={`${styles.home} ${styles.premiumHome}`}>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homepageJsonLd).replace(/</g, "\\u003c") }} />
     <section className={styles.launchHero} aria-labelledby="hero-heading">
       <div className={styles.launchCopy}>
