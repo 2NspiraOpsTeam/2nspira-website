@@ -1,3 +1,4 @@
+import ExploreDimensions from "@/components/ExploreDimensions";
 import EditorialHero from "@/components/EditorialHero";
 import CatalogEffects from "@/components/catalog/CatalogEffects";
 import PageIdentity from "@/components/PageIdentity";
@@ -48,6 +49,8 @@ export default function ResourcesPage() {
             <p className={styles.heroNote}>Two free assessments. A more informed starting point.</p>
           </EditorialHero>
       </section>
+
+      <ExploreDimensions experience="resources" />
 
       <div className={styles.container}>
         <div className={styles.sectionLabel}><span>THE ASSESSMENTS</span><span>Individual insight. Organizational perspective.</span></div>

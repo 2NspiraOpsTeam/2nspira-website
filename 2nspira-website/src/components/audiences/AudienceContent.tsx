@@ -1,3 +1,4 @@
+import ExploreDimensions from "@/components/ExploreDimensions";
 import { audienceImagery } from "@/lib/audiences/imagery";
 import { audienceRoutes } from "@/lib/audiences/routes";
 import CatalogEffects from "@/components/catalog/CatalogEffects";
@@ -60,6 +61,8 @@ export default function AudienceContent({ content: c }: { content: Content }) {
           </a>
         </div>
       </section>
+      <ExploreDimensions experience="audiences" />
+
       <section
         id="industries"
         className="mx-auto max-w-6xl scroll-mt-24 px-4 py-16 sm:px-6"

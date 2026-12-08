@@ -1,3 +1,4 @@
+import ExploreDimensions from "@/components/ExploreDimensions";
 import Openings from "@/components/careers/Openings";
 import { publicJobs } from "@/lib/careers/server";
 export const dynamic = "force-dynamic";
@@ -94,6 +95,8 @@ export default async function CareersPage() {
           </div>
         </div>
       </header>
+
+      <ExploreDimensions experience="careers" />
 
       <section className={sectionBand} aria-labelledby="opportunities-heading">
         <div data-catalog-reveal className="mx-auto max-w-4xl px-4 text-center sm:px-6">

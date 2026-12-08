@@ -1,3 +1,4 @@
+import ExploreDimensions from "@/components/ExploreDimensions";
 import styles from "./about.module.css";
 import { ArrowUpRight, Compass, HeartHandshake, Wrench } from "lucide-react";
 import CatalogEffects from "@/components/catalog/CatalogEffects";
@@ -57,6 +58,8 @@ export default function AboutPage() {
           <figcaption className={styles.photoCaption}><span>THE BELIEF BEHIND OUR WORK</span><strong>Technology should open doors.<br />Not get in your way.</strong></figcaption>
         </figure>
       </header>
+
+      <ExploreDimensions experience="about" />
 
       <div className={styles.proofBand} aria-label="Our journey at a glance">
         <div><strong>2019</strong><span>Our story began in New York</span></div>

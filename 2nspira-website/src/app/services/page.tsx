@@ -1,3 +1,4 @@
+import ExploreDimensions from "@/components/ExploreDimensions";
 import TransformationSupport from "@/components/TransformationSupport";
 import ManufacturingDemo from "@/components/ManufacturingDemo";
 import EditorialHero from "@/components/EditorialHero";
@@ -115,6 +116,8 @@ export default function ServicesPage() {
           <a href="#find-the-right-service" className={`mt-4 min-h-11 ${linkInline}`}>Find the right service <span aria-hidden="true"> ↓</span></a>
         </EditorialHero>
       </section>
+
+      <ExploreDimensions experience="services" />
 
       {/* Services Grid */}
       <section id="find-the-right-service" className={`${section} scroll-mt-24`} aria-labelledby="services-heading">
