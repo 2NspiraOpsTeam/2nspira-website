@@ -19,6 +19,7 @@
     "predev:vinext": "npm run prepare:articles",
     "predev": "npm run prepare:articles",
     "prebuild": "npm run prepare:articles",
+    "test:insights-attribution": "node scripts/insights-attribution-test.mjs",
     "test:careers": "node scripts/careers-test.mjs",
     "deploy:careers:preview": "node scripts/deploy-careers-preview.mjs",
     "test:team-delivery": "node scripts/team-delivery-test.mjs",
