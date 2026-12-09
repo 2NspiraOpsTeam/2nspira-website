@@ -2,8 +2,310 @@
   "source": "https://2nspira-market-intelligence.jcortez-36a.workers.dev",
   "opportunities": [
     {
-      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
-      "observed_at": "2026-12-08T06:04:09.690Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6",
+      "observed_at": "2026-12-09T06:03:11.476Z",
+      "record": {
+        "candidate_id": "MI-010",
+        "title": "Website migration redirect acceptance audit",
+        "category": "websites",
+        "allocation_tag": "Adjacent",
+        "shortlist_rank": 1,
+        "ranking": 1,
+        "score": 76,
+        "scores": {
+          "D": 3,
+          "C": 4,
+          "B": 5,
+          "F": 3,
+          "M": 3,
+          "T": 4,
+          "A": 5,
+          "L": 4
+        },
+        "stage": "EXPLORATORY / EXPERIMENT_PROPOSED_NOT_RUN",
+        "confidence": "Problem mechanism observed; untested offer",
+        "checked_at": "2026-12-09T01:03:11.476287-05:00",
+        "date_checked": "2026-12-09",
+        "record_version": "2026-12-09-nightly-v37",
+        "source_ids": [
+          "move",
+          "redirect",
+          "simple",
+          "sitebulb"
+        ],
+        "demand_evidence_links": [
+          "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+          "https://wordpress.org/plugins/redirection/",
+          "https://wordpress.org/plugins/simple-301-redirects/",
+          "https://sitebulb.com/pricing/"
+        ],
+        "buyer_problem_channel_key": "Small US web agencies with a domain or CMS move booked | Old URLs can break or collapse onto an irrelevant destination during a migration. | Maya prepares an opt-in agency-partner channel",
+        "owner_proposal": "Brian defines research and test. Maya prepares an opt-in agency-partner channel. Adam produces a read-only reconciliation from owner-approved exports; Brian independently verifies mapping and samples responses. The agency grants staging access, approves any redirects and implements them; post-cutover recheck is a separate scope.",
+        "experiment": "Within 7 days of approval, present a one-page scope to 5 opted-in agency leads with planned migrations. Pass if 2 request a $399 audit quote and identify the decision owner; fail if none or 3 say native tooling suffices. Cash cap $0; human cap 4h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here.",
+        "outcome": "No experiment, launch, qualified buyer intent or verified revenue.",
+        "research_details": {
+          "customer_segment": "Small US web agencies with a domain or CMS move booked",
+          "customer_needs": [
+            "Old URLs can break or collapse onto an irrelevant destination during a migration."
+          ],
+          "industry_trends": [
+            {
+              "observation": "Current public workflows and alternatives; not a measured growth trend",
+              "sources": [
+                "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+                "https://wordpress.org/plugins/redirection/",
+                "https://wordpress.org/plugins/simple-301-redirects/",
+                "https://sitebulb.com/pricing/"
+              ]
+            }
+          ],
+          "competitor_analysis": [
+            {
+              "source_id": "redirect",
+              "name": "redirect",
+              "url": "https://wordpress.org/plugins/redirection/",
+              "final_url": "https://wordpress.org/plugins/redirection/",
+              "checked_at": "2026-12-09T01:00:57.525824-05:00",
+              "observation": "WordPress Redirection is a plugin substitute for managing redirects, not a cross-CMS independent acceptance audit.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "Redirection – WordPress plugin | WordPress.org Skip to content WordPress.org Showcase Plugins Themes ",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "simple",
+              "name": "simple",
+              "url": "https://wordpress.org/plugins/simple-301-redirects/",
+              "final_url": "https://wordpress.org/plugins/simple-301-redirects/",
+              "checked_at": "2026-12-09T01:01:35.876616-05:00",
+              "observation": "BetterLinks offers a separate WordPress redirect manager; another partial substitute.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "Simple 301 Redirects by BetterLinks – Easy Redirect Manager – WordPress plugin | WordPress.org Skip to content WordPress.org Showcase Plugins Themes ",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "sitebulb",
+              "name": "sitebulb",
+              "url": "https://sitebulb.com/pricing/",
+              "final_url": "https://sitebulb.com/subscriptions/pricing/index/",
+              "checked_at": "2026-12-09T01:00:57.739626-05:00",
+              "observation": "Sitebulb displays a Lite desktop crawler with 10,000 URLs per audit; its rendered price was not confirmed.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "ly plans Monthly Yearly Lite 1 User ... /month Users 1 10,000 URLs per audit Get small & simple SEO audits MCP Access New Connect your audits to Claude & other AI too",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "pricing_intelligence": {
+            "proposed_usd": 399,
+            "public_observations": [
+              {
+                "source_id": "move",
+                "name": "move",
+                "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+                "final_url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+                "checked_at": "2026-12-09T01:00:57.767788-05:00",
+                "observation": "Google recommends mapping URLs and using permanent server-side redirects for site moves; risk guidance, not a buyer request.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "t step is to plan your redirect strategy. We recommend server side permanent redirects from the old URLs to the new URLs as you indicated in your mapping. Check with your serve",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "redirect",
+                "name": "redirect",
+                "url": "https://wordpress.org/plugins/redirection/",
+                "final_url": "https://wordpress.org/plugins/redirection/",
+                "checked_at": "2026-12-09T01:00:57.525824-05:00",
+                "observation": "WordPress Redirection is a plugin substitute for managing redirects, not a cross-CMS independent acceptance audit.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "Redirection – WordPress plugin | WordPress.org Skip to content WordPress.org Showcase Plugins Themes ",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "simple",
+                "name": "simple",
+                "url": "https://wordpress.org/plugins/simple-301-redirects/",
+                "final_url": "https://wordpress.org/plugins/simple-301-redirects/",
+                "checked_at": "2026-12-09T01:01:35.876616-05:00",
+                "observation": "BetterLinks offers a separate WordPress redirect manager; another partial substitute.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "Simple 301 Redirects by BetterLinks – Easy Redirect Manager – WordPress plugin | WordPress.org Skip to content WordPress.org Showcase Plugins Themes ",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "sitebulb",
+                "name": "sitebulb",
+                "url": "https://sitebulb.com/pricing/",
+                "final_url": "https://sitebulb.com/subscriptions/pricing/index/",
+                "checked_at": "2026-12-09T01:00:57.739626-05:00",
+                "observation": "Sitebulb displays a Lite desktop crawler with 10,000 URLs per audit; its rendered price was not confirmed.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "ly plans Monthly Yearly Lite 1 User ... /month Users 1 10,000 URLs per audit Get small & simple SEO audits MCP Access New Connect your audits to Claude & other AI too",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "transactions_verified": false
+          },
+          "demand_indicators": {
+            "sources": [
+              {
+                "source_id": "move",
+                "name": "move",
+                "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+                "final_url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+                "checked_at": "2026-12-09T01:00:57.767788-05:00",
+                "observation": "Google recommends mapping URLs and using permanent server-side redirects for site moves; risk guidance, not a buyer request.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "t step is to plan your redirect strategy. We recommend server side permanent redirects from the old URLs to the new URLs as you indicated in your mapping. Check with your serve",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "redirect",
+                "name": "redirect",
+                "url": "https://wordpress.org/plugins/redirection/",
+                "final_url": "https://wordpress.org/plugins/redirection/",
+                "checked_at": "2026-12-09T01:00:57.525824-05:00",
+                "observation": "WordPress Redirection is a plugin substitute for managing redirects, not a cross-CMS independent acceptance audit.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "Redirection – WordPress plugin | WordPress.org Skip to content WordPress.org Showcase Plugins Themes ",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "simple",
+                "name": "simple",
+                "url": "https://wordpress.org/plugins/simple-301-redirects/",
+                "final_url": "https://wordpress.org/plugins/simple-301-redirects/",
+                "checked_at": "2026-12-09T01:01:35.876616-05:00",
+                "observation": "BetterLinks offers a separate WordPress redirect manager; another partial substitute.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "Simple 301 Redirects by BetterLinks – Easy Redirect Manager – WordPress plugin | WordPress.org Skip to content WordPress.org Showcase Plugins Themes ",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "sitebulb",
+                "name": "sitebulb",
+                "url": "https://sitebulb.com/pricing/",
+                "final_url": "https://sitebulb.com/subscriptions/pricing/index/",
+                "checked_at": "2026-12-09T01:00:57.739626-05:00",
+                "observation": "Sitebulb displays a Lite desktop crawler with 10,000 URLs per audit; its rendered price was not confirmed.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "ly plans Monthly Yearly Lite 1 User ... /month Users 1 10,000 URLs per audit Get small & simple SEO audits MCP Access New Connect your audits to Claude & other AI too",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "qualified_intent_verified": false,
+            "revenue_proven": false
+          },
+          "recommended_products_services": [
+            "A 50-URL old-to-new mapping and acceptance workbook with status, destination relevance and exceptions."
+          ],
+          "customer_acquisition_strategy": "Maya prepares an opt-in agency-partner channel",
+          "recommended_next_steps": [
+            "Within 7 days of approval, present a one-page scope to 5 opted-in agency leads with planned migrations. Pass if 2 request a $399 audit quote and identify the decision owner; fail if none or 3 say native tooling suffices. Cash cap $0; human cap 4h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here."
+          ],
+          "agent_fit": "Brian defines research and test. Maya prepares an opt-in agency-partner channel. Adam produces a read-only reconciliation from owner-approved exports; Brian independently verifies mapping and samples responses. The agency grants staging access, approves any redirects and implements them; post-cutover recheck is a separate scope.",
+          "approval_reference": "https://github.com/2NspiraOpsTeam/2nspira-website/issues/188",
+          "source_freshness": [
+            {
+              "source_id": "move",
+              "name": "move",
+              "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+              "final_url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+              "checked_at": "2026-12-09T01:00:57.767788-05:00",
+              "observation": "Google recommends mapping URLs and using permanent server-side redirects for site moves; risk guidance, not a buyer request.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "t step is to plan your redirect strategy. We recommend server side permanent redirects from the old URLs to the new URLs as you indicated in your mapping. Check with your serve",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "redirect",
+              "name": "redirect",
+              "url": "https://wordpress.org/plugins/redirection/",
+              "final_url": "https://wordpress.org/plugins/redirection/",
+              "checked_at": "2026-12-09T01:00:57.525824-05:00",
+              "observation": "WordPress Redirection is a plugin substitute for managing redirects, not a cross-CMS independent acceptance audit.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "Redirection – WordPress plugin | WordPress.org Skip to content WordPress.org Showcase Plugins Themes ",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "simple",
+              "name": "simple",
+              "url": "https://wordpress.org/plugins/simple-301-redirects/",
+              "final_url": "https://wordpress.org/plugins/simple-301-redirects/",
+              "checked_at": "2026-12-09T01:01:35.876616-05:00",
+              "observation": "BetterLinks offers a separate WordPress redirect manager; another partial substitute.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "Simple 301 Redirects by BetterLinks – Easy Redirect Manager – WordPress plugin | WordPress.org Skip to content WordPress.org Showcase Plugins Themes ",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "sitebulb",
+              "name": "sitebulb",
+              "url": "https://sitebulb.com/pricing/",
+              "final_url": "https://sitebulb.com/subscriptions/pricing/index/",
+              "checked_at": "2026-12-09T01:00:57.739626-05:00",
+              "observation": "Sitebulb displays a Lite desktop crawler with 10,000 URLs per audit; its rendered price was not confirmed.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "ly plans Monthly Yearly Lite 1 User ... /month Users 1 10,000 URLs per audit Get small & simple SEO audits MCP Access New Connect your audits to Claude & other AI too",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "business_case": {
+            "scenarios": [
+              {
+                "scenario": "conservative",
+                "price_usd": 299,
+                "human_hours": 5,
+                "acquisition_usd": 75,
+                "contribution_usd": -40.95,
+                "margin_pct": -13.7
+              },
+              {
+                "scenario": "base",
+                "price_usd": 399,
+                "human_hours": 4,
+                "acquisition_usd": 40,
+                "contribution_usd": 139.05,
+                "margin_pct": 34.8
+              },
+              {
+                "scenario": "optimistic",
+                "price_usd": 499,
+                "human_hours": 3,
+                "acquisition_usd": 20,
+                "contribution_usd": 304.05,
+                "margin_pct": 60.9
+              }
+            ],
+            "labor_rate_usd": 50,
+            "payment_refund_reserve_pct": 5,
+            "incremental_software_usd": 0,
+            "compute_cost_usd": null,
+            "assumptions_only": true
+          },
+          "evidence_gaps": [
+            "Recruitment access, comparable sold price, repeat purchase and buyer intent not verified."
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6",
+      "observed_at": "2026-12-09T06:03:11.476Z",
       "record": {
         "candidate_id": "MI-005",
         "title": "Shopify promotion-feed discrepancy audit",
@@ -259,8 +561,310 @@
       }
     },
     {
-      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
-      "observed_at": "2026-12-08T06:04:09.690Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6",
+      "observed_at": "2026-12-09T06:03:11.476Z",
+      "record": {
+        "candidate_id": "MI-011",
+        "title": "Nonprofit sender inventory and authentication review",
+        "category": "automation",
+        "allocation_tag": "Adjacent",
+        "shortlist_rank": 2,
+        "ranking": 2,
+        "score": 70,
+        "scores": {
+          "D": 3,
+          "C": 3,
+          "B": 5,
+          "F": 3,
+          "M": 3,
+          "T": 4,
+          "A": 4,
+          "L": 4
+        },
+        "stage": "EXPLORATORY / EXPERIMENT_PROPOSED_NOT_RUN",
+        "confidence": "Problem mechanism observed; untested offer",
+        "checked_at": "2026-12-09T01:03:11.476287-05:00",
+        "date_checked": "2026-12-09",
+        "record_version": "2026-12-09-nightly-v37",
+        "source_ids": [
+          "gmail",
+          "dmarcian",
+          "postmark",
+          "uri"
+        ],
+        "demand_evidence_links": [
+          "https://support.google.com/a/answer/81126?hl=en",
+          "https://dmarcian.com/pricing/",
+          "https://dmarc.postmarkapp.com/",
+          "https://www.uriports.com/pricing"
+        ],
+        "buyer_problem_channel_key": "US community nonprofits that send through their website, newsletter and donor tools | Staff need to know which vendors send mail for their domain before authorizing changes. | Maya prepares a scope card for approved nonprofit technology partners",
+        "owner_proposal": "Brian defines research and test. Maya prepares a scope card for approved nonprofit technology partners. Adam produces a limited inventory from authorized domain and sender exports; Brian independently compares evidence. Domain owner approves fixes and keeps DNS access; no message bodies, deliverability guarantee or ongoing monitoring included.",
+        "experiment": "Within 7 days of approval, show the scope to 5 opted-in qualified admins; pass if 2 request a $299 quote with authority path and can supply a redacted vendor list; fail if none or 3 prefer existing tools. Cash cap $0; human cap 4h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here.",
+        "outcome": "No experiment, launch, qualified buyer intent or verified revenue.",
+        "research_details": {
+          "customer_segment": "US community nonprofits that send through their website, newsletter and donor tools",
+          "customer_needs": [
+            "Staff need to know which vendors send mail for their domain before authorizing changes."
+          ],
+          "industry_trends": [
+            {
+              "observation": "Current public workflows and alternatives; not a measured growth trend",
+              "sources": [
+                "https://support.google.com/a/answer/81126?hl=en",
+                "https://dmarcian.com/pricing/",
+                "https://dmarc.postmarkapp.com/",
+                "https://www.uriports.com/pricing"
+              ]
+            }
+          ],
+          "competitor_analysis": [
+            {
+              "source_id": "dmarcian",
+              "name": "dmarcian",
+              "url": "https://dmarcian.com/pricing/",
+              "final_url": "https://dmarcian.com/pricing/",
+              "checked_at": "2026-12-09T01:00:57.392704-05:00",
+              "observation": "dmarcian Basic displayed $19.99/month billed yearly; monitoring substitute.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "il authentication hands-on. Compare all features Basic $19.99 per month, billed yearly $239.88 / year You save $48.12 Start Trial Tailored for small bu",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "postmark",
+              "name": "postmark",
+              "url": "https://dmarc.postmarkapp.com/",
+              "final_url": "https://dmarc.postmarkapp.com/",
+              "checked_at": "2026-12-09T01:00:57.251273-05:00",
+              "observation": "Postmark lists free DMARC monitoring and a $14/month/domain offer; software alternative.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "60 Days Yes Web Dashboard & Email Yes Weekly & Monthly $14 a month per domain Start a free 14-day trial Cancel anytime. No fuss. No hassle. ActiveCampaign Service Limi",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "uri",
+              "name": "uri",
+              "url": "https://www.uriports.com/pricing",
+              "final_url": "https://www.uriports.com/pricing",
+              "checked_at": "2026-12-09T01:00:57.857946-05:00",
+              "observation": "URIports displays entry monitoring at USD 72 annually; software alternative.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "al billing Pebble Essential Monitoring USD 6 USD 7 /mo USD 72 annually reports/mo 100 000 email volume unlimited retention 30 days domains 5 Push Notifications ",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "pricing_intelligence": {
+            "proposed_usd": 299,
+            "public_observations": [
+              {
+                "source_id": "gmail",
+                "name": "gmail",
+                "url": "https://support.google.com/a/answer/81126?hl=en",
+                "final_url": "https://support.google.com/mail/answer/81126?hl=en&visit_id=639323928573437223-3443806618&rd=1",
+                "checked_at": "2026-12-09T01:00:57.668808-05:00",
+                "observation": "Gmail documents SPF or DKIM for all senders and SPF, DKIM and DMARC for bulk senders; not every nonprofit is a bulk sender.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "tion methods for your domain: All senders: SPF or DKIM Bulk senders: SPF, DKIM, and DMARC Authenticated messages: Help protect recipients from malicious messages, such as spoofing",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "dmarcian",
+                "name": "dmarcian",
+                "url": "https://dmarcian.com/pricing/",
+                "final_url": "https://dmarcian.com/pricing/",
+                "checked_at": "2026-12-09T01:00:57.392704-05:00",
+                "observation": "dmarcian Basic displayed $19.99/month billed yearly; monitoring substitute.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "il authentication hands-on. Compare all features Basic $19.99 per month, billed yearly $239.88 / year You save $48.12 Start Trial Tailored for small bu",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "postmark",
+                "name": "postmark",
+                "url": "https://dmarc.postmarkapp.com/",
+                "final_url": "https://dmarc.postmarkapp.com/",
+                "checked_at": "2026-12-09T01:00:57.251273-05:00",
+                "observation": "Postmark lists free DMARC monitoring and a $14/month/domain offer; software alternative.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "60 Days Yes Web Dashboard & Email Yes Weekly & Monthly $14 a month per domain Start a free 14-day trial Cancel anytime. No fuss. No hassle. ActiveCampaign Service Limi",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "uri",
+                "name": "uri",
+                "url": "https://www.uriports.com/pricing",
+                "final_url": "https://www.uriports.com/pricing",
+                "checked_at": "2026-12-09T01:00:57.857946-05:00",
+                "observation": "URIports displays entry monitoring at USD 72 annually; software alternative.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "al billing Pebble Essential Monitoring USD 6 USD 7 /mo USD 72 annually reports/mo 100 000 email volume unlimited retention 30 days domains 5 Push Notifications ",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "transactions_verified": false
+          },
+          "demand_indicators": {
+            "sources": [
+              {
+                "source_id": "gmail",
+                "name": "gmail",
+                "url": "https://support.google.com/a/answer/81126?hl=en",
+                "final_url": "https://support.google.com/mail/answer/81126?hl=en&visit_id=639323928573437223-3443806618&rd=1",
+                "checked_at": "2026-12-09T01:00:57.668808-05:00",
+                "observation": "Gmail documents SPF or DKIM for all senders and SPF, DKIM and DMARC for bulk senders; not every nonprofit is a bulk sender.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "tion methods for your domain: All senders: SPF or DKIM Bulk senders: SPF, DKIM, and DMARC Authenticated messages: Help protect recipients from malicious messages, such as spoofing",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "dmarcian",
+                "name": "dmarcian",
+                "url": "https://dmarcian.com/pricing/",
+                "final_url": "https://dmarcian.com/pricing/",
+                "checked_at": "2026-12-09T01:00:57.392704-05:00",
+                "observation": "dmarcian Basic displayed $19.99/month billed yearly; monitoring substitute.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "il authentication hands-on. Compare all features Basic $19.99 per month, billed yearly $239.88 / year You save $48.12 Start Trial Tailored for small bu",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "postmark",
+                "name": "postmark",
+                "url": "https://dmarc.postmarkapp.com/",
+                "final_url": "https://dmarc.postmarkapp.com/",
+                "checked_at": "2026-12-09T01:00:57.251273-05:00",
+                "observation": "Postmark lists free DMARC monitoring and a $14/month/domain offer; software alternative.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "60 Days Yes Web Dashboard & Email Yes Weekly & Monthly $14 a month per domain Start a free 14-day trial Cancel anytime. No fuss. No hassle. ActiveCampaign Service Limi",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "uri",
+                "name": "uri",
+                "url": "https://www.uriports.com/pricing",
+                "final_url": "https://www.uriports.com/pricing",
+                "checked_at": "2026-12-09T01:00:57.857946-05:00",
+                "observation": "URIports displays entry monitoring at USD 72 annually; software alternative.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "al billing Pebble Essential Monitoring USD 6 USD 7 /mo USD 72 annually reports/mo 100 000 email volume unlimited retention 30 days domains 5 Push Notifications ",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "qualified_intent_verified": false,
+            "revenue_proven": false
+          },
+          "recommended_products_services": [
+            "A single-domain vendor inventory, read-only authentication findings and a rollback-aware handoff; no DNS changes."
+          ],
+          "customer_acquisition_strategy": "Maya prepares a scope card for approved nonprofit technology partners",
+          "recommended_next_steps": [
+            "Within 7 days of approval, show the scope to 5 opted-in qualified admins; pass if 2 request a $299 quote with authority path and can supply a redacted vendor list; fail if none or 3 prefer existing tools. Cash cap $0; human cap 4h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here."
+          ],
+          "agent_fit": "Brian defines research and test. Maya prepares a scope card for approved nonprofit technology partners. Adam produces a limited inventory from authorized domain and sender exports; Brian independently compares evidence. Domain owner approves fixes and keeps DNS access; no message bodies, deliverability guarantee or ongoing monitoring included.",
+          "approval_reference": "https://github.com/2NspiraOpsTeam/2nspira-website/issues/188",
+          "source_freshness": [
+            {
+              "source_id": "gmail",
+              "name": "gmail",
+              "url": "https://support.google.com/a/answer/81126?hl=en",
+              "final_url": "https://support.google.com/mail/answer/81126?hl=en&visit_id=639323928573437223-3443806618&rd=1",
+              "checked_at": "2026-12-09T01:00:57.668808-05:00",
+              "observation": "Gmail documents SPF or DKIM for all senders and SPF, DKIM and DMARC for bulk senders; not every nonprofit is a bulk sender.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "tion methods for your domain: All senders: SPF or DKIM Bulk senders: SPF, DKIM, and DMARC Authenticated messages: Help protect recipients from malicious messages, such as spoofing",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "dmarcian",
+              "name": "dmarcian",
+              "url": "https://dmarcian.com/pricing/",
+              "final_url": "https://dmarcian.com/pricing/",
+              "checked_at": "2026-12-09T01:00:57.392704-05:00",
+              "observation": "dmarcian Basic displayed $19.99/month billed yearly; monitoring substitute.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "il authentication hands-on. Compare all features Basic $19.99 per month, billed yearly $239.88 / year You save $48.12 Start Trial Tailored for small bu",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "postmark",
+              "name": "postmark",
+              "url": "https://dmarc.postmarkapp.com/",
+              "final_url": "https://dmarc.postmarkapp.com/",
+              "checked_at": "2026-12-09T01:00:57.251273-05:00",
+              "observation": "Postmark lists free DMARC monitoring and a $14/month/domain offer; software alternative.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "60 Days Yes Web Dashboard & Email Yes Weekly & Monthly $14 a month per domain Start a free 14-day trial Cancel anytime. No fuss. No hassle. ActiveCampaign Service Limi",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "uri",
+              "name": "uri",
+              "url": "https://www.uriports.com/pricing",
+              "final_url": "https://www.uriports.com/pricing",
+              "checked_at": "2026-12-09T01:00:57.857946-05:00",
+              "observation": "URIports displays entry monitoring at USD 72 annually; software alternative.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "al billing Pebble Essential Monitoring USD 6 USD 7 /mo USD 72 annually reports/mo 100 000 email volume unlimited retention 30 days domains 5 Push Notifications ",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "business_case": {
+            "scenarios": [
+              {
+                "scenario": "conservative",
+                "price_usd": 229,
+                "human_hours": 5,
+                "acquisition_usd": 65,
+                "contribution_usd": -97.45,
+                "margin_pct": -42.6
+              },
+              {
+                "scenario": "base",
+                "price_usd": 299,
+                "human_hours": 3,
+                "acquisition_usd": 35,
+                "contribution_usd": 99.05,
+                "margin_pct": 33.1
+              },
+              {
+                "scenario": "optimistic",
+                "price_usd": 449,
+                "human_hours": 2.5,
+                "acquisition_usd": 20,
+                "contribution_usd": 281.55,
+                "margin_pct": 62.7
+              }
+            ],
+            "labor_rate_usd": 50,
+            "payment_refund_reserve_pct": 5,
+            "incremental_software_usd": 0,
+            "compute_cost_usd": null,
+            "assumptions_only": true
+          },
+          "evidence_gaps": [
+            "Recruitment access, comparable sold price, repeat purchase and buyer intent not verified."
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6",
+      "observed_at": "2026-12-09T06:03:11.476Z",
       "record": {
         "candidate_id": "MI-001",
         "category": "Workflow automation / productized B2B service",
@@ -1073,8 +1677,8 @@
       }
     },
     {
-      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
-      "observed_at": "2026-12-08T06:04:09.690Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6",
+      "observed_at": "2026-12-09T06:03:11.476Z",
       "record": {
         "candidate_id": "MI-006",
         "title": "Vendor insurance renewal inbox setup",
@@ -1300,8 +1904,259 @@
       }
     },
     {
-      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
-      "observed_at": "2026-12-08T06:04:09.690Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6",
+      "observed_at": "2026-12-09T06:03:11.476Z",
+      "record": {
+        "candidate_id": "MI-012",
+        "title": "Snow contractor service-proof packet setup",
+        "category": "workflow automation",
+        "allocation_tag": "Adjacent",
+        "shortlist_rank": 3,
+        "ranking": 3,
+        "score": 65,
+        "scores": {
+          "D": 3,
+          "C": 3,
+          "B": 4,
+          "F": 3,
+          "M": 2,
+          "T": 4,
+          "A": 4,
+          "L": 3
+        },
+        "stage": "EXPLORATORY / EXPERIMENT_PROPOSED_NOT_RUN",
+        "confidence": "Problem mechanism observed; untested offer",
+        "checked_at": "2026-12-09T01:03:11.476287-05:00",
+        "date_checked": "2026-12-09",
+        "record_version": "2026-12-09-nightly-v37",
+        "source_ids": [
+          "plow",
+          "cam",
+          "snow3"
+        ],
+        "demand_evidence_links": [
+          "https://www.plowzandmowz.com/",
+          "https://companycam.com/pricing",
+          "https://www.serviceautopilot.com/snow-removal-software/"
+        ],
+        "buyer_problem_channel_key": "Small northern-US commercial snow contractors that lack a field-service suite | Property managers may need clear evidence of what was completed after a storm. | Maya prepares an off-site scope card for approved trade contacts",
+        "owner_proposal": "Brian defines research and test. Maya prepares an off-site scope card for approved trade contacts. Adam prepares an export-based template without adding accounts; Brian independently tests missing or mismatched evidence. Contractor owns photo consent, retention, evidence truth and site procedures; per-storm dispatch and claims handling excluded.",
+        "experiment": "Within 7 days of approval, show a static scope card to 5 opted-in contractors; pass if 2 request a $449 quote and name a property-management decision path; fail if none or 3 already have satisfactory evidence exports. Cash cap $0; human cap 5h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here.",
+        "outcome": "No experiment, launch, qualified buyer intent or verified revenue.",
+        "research_details": {
+          "customer_segment": "Small northern-US commercial snow contractors that lack a field-service suite",
+          "customer_needs": [
+            "Property managers may need clear evidence of what was completed after a storm."
+          ],
+          "industry_trends": [
+            {
+              "observation": "Current public workflows and alternatives; not a measured growth trend",
+              "sources": [
+                "https://www.plowzandmowz.com/",
+                "https://companycam.com/pricing",
+                "https://www.serviceautopilot.com/snow-removal-software/"
+              ]
+            }
+          ],
+          "competitor_analysis": [
+            {
+              "source_id": "cam",
+              "name": "cam",
+              "url": "https://companycam.com/pricing",
+              "final_url": "https://companycam.com/pricing",
+              "checked_at": "2026-12-09T01:01:36.177306-05:00",
+              "observation": "CompanyCam supplies timestamped field photo tools; recurring price presentation depends on plan/billing, not an audit quote.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "hing gets lost, disputed, or forgotten. Core Features: Timestamped photos & videos Auto-organized project history Turn job photos into reports Collect payment on-s",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "snow3",
+              "name": "snow3",
+              "url": "https://www.serviceautopilot.com/snow-removal-software/",
+              "final_url": "https://serviceautopilot.com/snow-removal-software/",
+              "checked_at": "2026-12-09T01:01:51.534163-05:00",
+              "observation": "Service Autopilot presents field-service, client-portal and automation tools; broader partial substitute; specific snow features not confirmed.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "topilot. A high-performance digital command center for field service businesses, designed. Pages Home Software Page — Software Page on Service Autopilot. A high-performa",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "pricing_intelligence": {
+            "proposed_usd": 449,
+            "public_observations": [
+              {
+                "source_id": "plow",
+                "name": "plow",
+                "url": "https://www.plowzandmowz.com/",
+                "final_url": "https://www.plowzandmowz.com/",
+                "checked_at": "2026-12-09T01:00:57.325778-05:00",
+                "observation": "Plowz & Mowz advertises photo, GPS and timestamp evidence for commercial work; bundled competitor, not verified sales or buyer budget.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "logist + Auto-Dispatch. Plows roll before tenants call Photo proof, GPS, and time-stamps on every job. Audit trail your board can read One consolidated invoice. Dedicated rep. Ch",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "cam",
+                "name": "cam",
+                "url": "https://companycam.com/pricing",
+                "final_url": "https://companycam.com/pricing",
+                "checked_at": "2026-12-09T01:01:36.177306-05:00",
+                "observation": "CompanyCam supplies timestamped field photo tools; recurring price presentation depends on plan/billing, not an audit quote.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "hing gets lost, disputed, or forgotten. Core Features: Timestamped photos & videos Auto-organized project history Turn job photos into reports Collect payment on-s",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "snow3",
+                "name": "snow3",
+                "url": "https://www.serviceautopilot.com/snow-removal-software/",
+                "final_url": "https://serviceautopilot.com/snow-removal-software/",
+                "checked_at": "2026-12-09T01:01:51.534163-05:00",
+                "observation": "Service Autopilot presents field-service, client-portal and automation tools; broader partial substitute; specific snow features not confirmed.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "topilot. A high-performance digital command center for field service businesses, designed. Pages Home Software Page — Software Page on Service Autopilot. A high-performa",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "transactions_verified": false
+          },
+          "demand_indicators": {
+            "sources": [
+              {
+                "source_id": "plow",
+                "name": "plow",
+                "url": "https://www.plowzandmowz.com/",
+                "final_url": "https://www.plowzandmowz.com/",
+                "checked_at": "2026-12-09T01:00:57.325778-05:00",
+                "observation": "Plowz & Mowz advertises photo, GPS and timestamp evidence for commercial work; bundled competitor, not verified sales or buyer budget.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "logist + Auto-Dispatch. Plows roll before tenants call Photo proof, GPS, and time-stamps on every job. Audit trail your board can read One consolidated invoice. Dedicated rep. Ch",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "cam",
+                "name": "cam",
+                "url": "https://companycam.com/pricing",
+                "final_url": "https://companycam.com/pricing",
+                "checked_at": "2026-12-09T01:01:36.177306-05:00",
+                "observation": "CompanyCam supplies timestamped field photo tools; recurring price presentation depends on plan/billing, not an audit quote.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "hing gets lost, disputed, or forgotten. Core Features: Timestamped photos & videos Auto-organized project history Turn job photos into reports Collect payment on-s",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "snow3",
+                "name": "snow3",
+                "url": "https://www.serviceautopilot.com/snow-removal-software/",
+                "final_url": "https://serviceautopilot.com/snow-removal-software/",
+                "checked_at": "2026-12-09T01:01:51.534163-05:00",
+                "observation": "Service Autopilot presents field-service, client-portal and automation tools; broader partial substitute; specific snow features not confirmed.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "topilot. A high-performance digital command center for field service businesses, designed. Pages Home Software Page — Software Page on Service Autopilot. A high-performa",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "qualified_intent_verified": false,
+            "revenue_proven": false
+          },
+          "recommended_products_services": [
+            "A customer-owned site-ID, timestamp and photo checklist with a weekly proof-packet template; not compliance certification."
+          ],
+          "customer_acquisition_strategy": "Maya prepares an off-site scope card for approved trade contacts",
+          "recommended_next_steps": [
+            "Within 7 days of approval, show a static scope card to 5 opted-in contractors; pass if 2 request a $449 quote and name a property-management decision path; fail if none or 3 already have satisfactory evidence exports. Cash cap $0; human cap 5h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here."
+          ],
+          "agent_fit": "Brian defines research and test. Maya prepares an off-site scope card for approved trade contacts. Adam prepares an export-based template without adding accounts; Brian independently tests missing or mismatched evidence. Contractor owns photo consent, retention, evidence truth and site procedures; per-storm dispatch and claims handling excluded.",
+          "approval_reference": "https://github.com/2NspiraOpsTeam/2nspira-website/issues/188",
+          "source_freshness": [
+            {
+              "source_id": "plow",
+              "name": "plow",
+              "url": "https://www.plowzandmowz.com/",
+              "final_url": "https://www.plowzandmowz.com/",
+              "checked_at": "2026-12-09T01:00:57.325778-05:00",
+              "observation": "Plowz & Mowz advertises photo, GPS and timestamp evidence for commercial work; bundled competitor, not verified sales or buyer budget.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "logist + Auto-Dispatch. Plows roll before tenants call Photo proof, GPS, and time-stamps on every job. Audit trail your board can read One consolidated invoice. Dedicated rep. Ch",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "cam",
+              "name": "cam",
+              "url": "https://companycam.com/pricing",
+              "final_url": "https://companycam.com/pricing",
+              "checked_at": "2026-12-09T01:01:36.177306-05:00",
+              "observation": "CompanyCam supplies timestamped field photo tools; recurring price presentation depends on plan/billing, not an audit quote.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "hing gets lost, disputed, or forgotten. Core Features: Timestamped photos & videos Auto-organized project history Turn job photos into reports Collect payment on-s",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "snow3",
+              "name": "snow3",
+              "url": "https://www.serviceautopilot.com/snow-removal-software/",
+              "final_url": "https://serviceautopilot.com/snow-removal-software/",
+              "checked_at": "2026-12-09T01:01:51.534163-05:00",
+              "observation": "Service Autopilot presents field-service, client-portal and automation tools; broader partial substitute; specific snow features not confirmed.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "topilot. A high-performance digital command center for field service businesses, designed. Pages Home Software Page — Software Page on Service Autopilot. A high-performa",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "business_case": {
+            "scenarios": [
+              {
+                "scenario": "conservative",
+                "price_usd": 299,
+                "human_hours": 7,
+                "acquisition_usd": 90,
+                "contribution_usd": -155.95,
+                "margin_pct": -52.2
+              },
+              {
+                "scenario": "base",
+                "price_usd": 449,
+                "human_hours": 5,
+                "acquisition_usd": 60,
+                "contribution_usd": 116.55,
+                "margin_pct": 26
+              },
+              {
+                "scenario": "optimistic",
+                "price_usd": 599,
+                "human_hours": 4,
+                "acquisition_usd": 30,
+                "contribution_usd": 339.05,
+                "margin_pct": 56.6
+              }
+            ],
+            "labor_rate_usd": 50,
+            "payment_refund_reserve_pct": 5,
+            "incremental_software_usd": 0,
+            "compute_cost_usd": null,
+            "assumptions_only": true
+          },
+          "evidence_gaps": [
+            "Recruitment access, comparable sold price, repeat purchase and buyer intent not verified."
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6",
+      "observed_at": "2026-12-09T06:03:11.476Z",
       "record": {
         "candidate_id": "MI-002",
         "category": "Accessibility QA / niche productized service",
@@ -2655,8 +3510,8 @@
       }
     },
     {
-      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
-      "observed_at": "2026-12-08T06:04:09.690Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6",
+      "observed_at": "2026-12-09T06:03:11.476Z",
       "record": {
         "candidate_id": "MI-004",
         "category": "Video / creative services",
@@ -3467,8 +4322,8 @@
       }
     },
     {
-      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
-      "observed_at": "2026-12-08T06:04:09.690Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6",
+      "observed_at": "2026-12-09T06:03:11.476Z",
       "record": {
         "candidate_id": "MI-008",
         "title": "Spoken-word audio rescue for small churches",
@@ -3694,8 +4549,8 @@
       }
     },
     {
-      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
-      "observed_at": "2026-12-08T06:04:09.690Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6",
+      "observed_at": "2026-12-09T06:03:11.476Z",
       "record": {
         "candidate_id": "MI-009",
         "title": "Spring seed-swap event kit for libraries",
@@ -3921,8 +4776,208 @@
       }
     },
     {
-      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
-      "observed_at": "2026-12-08T06:04:09.690Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6",
+      "observed_at": "2026-12-09T06:03:11.476Z",
+      "record": {
+        "candidate_id": "MI-013",
+        "title": "Five-stop museum audio tour in a portable web pack",
+        "category": "creative audio/web",
+        "allocation_tag": "New Stream",
+        "shortlist_rank": 4,
+        "ranking": 4,
+        "score": 60,
+        "scores": {
+          "D": 2,
+          "C": 3,
+          "B": 4,
+          "F": 3,
+          "M": 2,
+          "T": 4,
+          "A": 4,
+          "L": 3
+        },
+        "stage": "EXPLORATORY / EXPERIMENT_PROPOSED_NOT_RUN",
+        "confidence": "Indirect activity or supply evidence only; untested offer",
+        "checked_at": "2026-12-09T01:03:11.476287-05:00",
+        "date_checked": "2026-12-09",
+        "record_version": "2026-12-09-nightly-v37",
+        "source_ids": [
+          "museum",
+          "sthome"
+        ],
+        "demand_evidence_links": [
+          "https://www.nps.gov/subjects/digital/nps-apps.htm",
+          "https://www.stqry.com/"
+        ],
+        "buyer_problem_channel_key": "Small US heritage museums without a dedicated visitor app | Venues need a short phone-friendly interpretation option without committing to an app platform. | Maya prepares a pilot scope for approved local museum-network contacts",
+        "owner_proposal": "Brian defines research and test. Maya prepares a pilot scope for approved local museum-network contacts. Dax prepares scripts/audio after rights clearance; Cleo assembles the web pack; Brian independently checks transcripts, scanning and playback. Curator signs off names, facts, voice consent and visitor safety; museum hosts files and approves quarterly updates separately.",
+        "experiment": "Within 7 days of approval, present only a scope and existing public examples to 5 opted-in venue managers; pass if 2 request a $599 scoped quote and name a curator/hosting owner; fail if none or 3 prefer free platform alternatives. Cash cap $0; human cap 5h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here.",
+        "outcome": "No experiment, launch, qualified buyer intent or verified revenue.",
+        "research_details": {
+          "customer_segment": "Small US heritage museums without a dedicated visitor app",
+          "customer_needs": [
+            "Venues need a short phone-friendly interpretation option without committing to an app platform."
+          ],
+          "industry_trends": [
+            {
+              "observation": "Current public workflows and alternatives; not a measured growth trend",
+              "sources": [
+                "https://www.nps.gov/subjects/digital/nps-apps.htm",
+                "https://www.stqry.com/"
+              ]
+            }
+          ],
+          "competitor_analysis": [
+            {
+              "source_id": "sthome",
+              "name": "sthome",
+              "url": "https://www.stqry.com/",
+              "final_url": "https://www.stqry.com/",
+              "checked_at": "2026-12-09T01:01:35.449836-05:00",
+              "observation": "STQRY offers a self-guided tour platform and displays attributed museum testimonials; no verified public comparable price.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "STQRY | Build Self-Guided Tours and Interactive Experiences Products Customers Resources Contact Login Get Started Build ",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "pricing_intelligence": {
+            "proposed_usd": 599,
+            "public_observations": [
+              {
+                "source_id": "museum",
+                "name": "museum",
+                "url": "https://www.nps.gov/subjects/digital/nps-apps.htm",
+                "final_url": "https://www.nps.gov/subjects/digital/nps-apps.htm",
+                "checked_at": "2026-12-09T01:00:57.217738-05:00",
+                "observation": "NPS offers self-guided tours and reports 9.1M self-guided-tour views on its app page; period and unique persons not established, and national-park usage does not establish museum budgets.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "s on App Store 4.86 out of 5 stars on Google Play 9.1M Self-Guided Tour views More About the NPS App Narrow By Location Narrow By Office Show 10 40 Loading results... ",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "sthome",
+                "name": "sthome",
+                "url": "https://www.stqry.com/",
+                "final_url": "https://www.stqry.com/",
+                "checked_at": "2026-12-09T01:01:35.449836-05:00",
+                "observation": "STQRY offers a self-guided tour platform and displays attributed museum testimonials; no verified public comparable price.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "STQRY | Build Self-Guided Tours and Interactive Experiences Products Customers Resources Contact Login Get Started Build ",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "transactions_verified": false
+          },
+          "demand_indicators": {
+            "sources": [
+              {
+                "source_id": "museum",
+                "name": "museum",
+                "url": "https://www.nps.gov/subjects/digital/nps-apps.htm",
+                "final_url": "https://www.nps.gov/subjects/digital/nps-apps.htm",
+                "checked_at": "2026-12-09T01:00:57.217738-05:00",
+                "observation": "NPS offers self-guided tours and reports 9.1M self-guided-tour views on its app page; period and unique persons not established, and national-park usage does not establish museum budgets.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "s on App Store 4.86 out of 5 stars on Google Play 9.1M Self-Guided Tour views More About the NPS App Narrow By Location Narrow By Office Show 10 40 Loading results... ",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "sthome",
+                "name": "sthome",
+                "url": "https://www.stqry.com/",
+                "final_url": "https://www.stqry.com/",
+                "checked_at": "2026-12-09T01:01:35.449836-05:00",
+                "observation": "STQRY offers a self-guided tour platform and displays attributed museum testimonials; no verified public comparable price.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "STQRY | Build Self-Guided Tours and Interactive Experiences Products Customers Resources Contact Login Get Started Build ",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "qualified_intent_verified": false,
+            "revenue_proven": false
+          },
+          "recommended_products_services": [
+            "Five rights-cleared audio stops with transcript, QR print files and portable web assets."
+          ],
+          "customer_acquisition_strategy": "Maya prepares a pilot scope for approved local museum-network contacts",
+          "recommended_next_steps": [
+            "Within 7 days of approval, present only a scope and existing public examples to 5 opted-in venue managers; pass if 2 request a $599 scoped quote and name a curator/hosting owner; fail if none or 3 prefer free platform alternatives. Cash cap $0; human cap 5h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here."
+          ],
+          "agent_fit": "Brian defines research and test. Maya prepares a pilot scope for approved local museum-network contacts. Dax prepares scripts/audio after rights clearance; Cleo assembles the web pack; Brian independently checks transcripts, scanning and playback. Curator signs off names, facts, voice consent and visitor safety; museum hosts files and approves quarterly updates separately.",
+          "approval_reference": "https://github.com/2NspiraOpsTeam/2nspira-website/issues/188",
+          "source_freshness": [
+            {
+              "source_id": "museum",
+              "name": "museum",
+              "url": "https://www.nps.gov/subjects/digital/nps-apps.htm",
+              "final_url": "https://www.nps.gov/subjects/digital/nps-apps.htm",
+              "checked_at": "2026-12-09T01:00:57.217738-05:00",
+              "observation": "NPS offers self-guided tours and reports 9.1M self-guided-tour views on its app page; period and unique persons not established, and national-park usage does not establish museum budgets.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "s on App Store 4.86 out of 5 stars on Google Play 9.1M Self-Guided Tour views More About the NPS App Narrow By Location Narrow By Office Show 10 40 Loading results... ",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "sthome",
+              "name": "sthome",
+              "url": "https://www.stqry.com/",
+              "final_url": "https://www.stqry.com/",
+              "checked_at": "2026-12-09T01:01:35.449836-05:00",
+              "observation": "STQRY offers a self-guided tour platform and displays attributed museum testimonials; no verified public comparable price.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "STQRY | Build Self-Guided Tours and Interactive Experiences Products Customers Resources Contact Login Get Started Build ",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "business_case": {
+            "scenarios": [
+              {
+                "scenario": "conservative",
+                "price_usd": 399,
+                "human_hours": 11,
+                "acquisition_usd": 100,
+                "contribution_usd": -270.95,
+                "margin_pct": -67.9
+              },
+              {
+                "scenario": "base",
+                "price_usd": 599,
+                "human_hours": 8,
+                "acquisition_usd": 60,
+                "contribution_usd": 109.05,
+                "margin_pct": 18.2
+              },
+              {
+                "scenario": "optimistic",
+                "price_usd": 799,
+                "human_hours": 6,
+                "acquisition_usd": 35,
+                "contribution_usd": 424.05,
+                "margin_pct": 53.1
+              }
+            ],
+            "labor_rate_usd": 50,
+            "payment_refund_reserve_pct": 5,
+            "incremental_software_usd": 0,
+            "compute_cost_usd": null,
+            "assumptions_only": true
+          },
+          "evidence_gaps": [
+            "Recruitment access, comparable sold price, repeat purchase and buyer intent not verified."
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6",
+      "observed_at": "2026-12-09T06:03:11.476Z",
       "record": {
         "candidate_id": "MI-003",
         "category": "Digital training kit / AI workflow governance",
@@ -4687,8 +5742,8 @@
       }
     },
     {
-      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
-      "observed_at": "2026-12-08T06:04:09.690Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6",
+      "observed_at": "2026-12-09T06:03:11.476Z",
       "record": {
         "candidate_id": "MI-007",
         "title": "Projector-ready sewing-pattern conversion for publishers",
@@ -4899,6 +5954,257 @@
                 "acquisition_usd": 15,
                 "contribution_usd": 222.55,
                 "margin_pct": 67.6
+              }
+            ],
+            "labor_rate_usd": 50,
+            "payment_refund_reserve_pct": 5,
+            "incremental_software_usd": 0,
+            "compute_cost_usd": null,
+            "assumptions_only": true
+          },
+          "evidence_gaps": [
+            "Recruitment access, comparable sold price, repeat purchase and buyer intent not verified."
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6",
+      "observed_at": "2026-12-09T06:03:11.476Z",
+      "record": {
+        "candidate_id": "MI-014",
+        "title": "Winter repair event intake and triage kit",
+        "category": "digital product / seasonal",
+        "allocation_tag": "New Stream",
+        "shortlist_rank": 5,
+        "ranking": 5,
+        "score": 56,
+        "scores": {
+          "D": 2,
+          "C": 3,
+          "B": 5,
+          "F": 2,
+          "M": 1,
+          "T": 4,
+          "A": 3,
+          "L": 4
+        },
+        "stage": "EXPLORATORY / EXPERIMENT_PROPOSED_NOT_RUN",
+        "confidence": "Indirect activity or supply evidence only; untested offer",
+        "checked_at": "2026-12-09T01:03:11.476287-05:00",
+        "date_checked": "2026-12-09",
+        "record_version": "2026-12-09-nightly-v37",
+        "source_ids": [
+          "repair2",
+          "restarters",
+          "ifix"
+        ],
+        "demand_evidence_links": [
+          "https://www.repaircafe.org/en/",
+          "https://therestartproject.org/",
+          "https://www.ifixit.com/Guide"
+        ],
+        "buyer_problem_channel_key": "US library and community-centre coordinators running volunteer fix-it events | Teams need to route items and volunteers without making safety or liability judgments for attendees. | Maya prepares a scope card for opt-in library programming networks",
+        "owner_proposal": "Brian defines research and test. Maya prepares a scope card for opt-in library programming networks. Dax prepares printable and editable files; Brian independently checks role clarity, large-print use and edge cases; organizer owns local policy, accessibility, waivers and professional review. No copied branding, repair instruction or personal information retention.",
+        "experiment": "Within 7 days of approval, compare a one-page scope against free starter resources with 5 opted-in coordinators; pass if 2 request a $129 quote for a scheduled event and name a budget owner; fail if none or 3 prefer existing kits. Cash cap $0; human cap 4h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here.",
+        "outcome": "No experiment, launch, qualified buyer intent or verified revenue.",
+        "research_details": {
+          "customer_segment": "US library and community-centre coordinators running volunteer fix-it events",
+          "customer_needs": [
+            "Teams need to route items and volunteers without making safety or liability judgments for attendees."
+          ],
+          "industry_trends": [
+            {
+              "observation": "Current public workflows and alternatives; not a measured growth trend",
+              "sources": [
+                "https://www.repaircafe.org/en/",
+                "https://therestartproject.org/",
+                "https://www.ifixit.com/Guide"
+              ]
+            }
+          ],
+          "competitor_analysis": [
+            {
+              "source_id": "restarters",
+              "name": "restarters",
+              "url": "https://therestartproject.org/",
+              "final_url": "https://therestartproject.org/",
+              "checked_at": "2026-12-09T01:00:58.771945-05:00",
+              "observation": "The Restart Project offers repair-event resources and the Fixometer; adjacent volunteer-workflow alternative.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "ools Media Photo albums Data and insights Our research The Fixometer Repair data Impact Report 2025 Creators of Members of Supported by Funded by The Restart ",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "ifix",
+              "name": "ifix",
+              "url": "https://www.ifixit.com/Guide",
+              "final_url": "https://www.ifixit.com/Guide",
+              "checked_at": "2026-12-09T01:00:57.257862-05:00",
+              "observation": "iFixit supplies step-by-step repair guides; partial substitute for participant resources, not queue operations.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "r Guides Learn how to fix just about anything with our step-by-step guides. App Your pocket repair helper. FixBot The friendly AI repair assistant. Repairabi",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "pricing_intelligence": {
+            "proposed_usd": 129,
+            "public_observations": [
+              {
+                "source_id": "repair2",
+                "name": "repair2",
+                "url": "https://www.repaircafe.org/en/",
+                "final_url": "https://www.repaircafe.org/en/",
+                "checked_at": "2026-12-09T01:01:51.154432-05:00",
+                "observation": "Repair Café offers its own digital starter kit for a voluntary one-off fee, a strong low-price substitute and format signal.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "around the world to start their own Repair Café. For a voluntary one-off fee, we offer a digital starter kit. Start a Repair Café Follow us via Instagram, Facebook, Y",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "restarters",
+                "name": "restarters",
+                "url": "https://therestartproject.org/",
+                "final_url": "https://therestartproject.org/",
+                "checked_at": "2026-12-09T01:00:58.771945-05:00",
+                "observation": "The Restart Project offers repair-event resources and the Fixometer; adjacent volunteer-workflow alternative.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "ools Media Photo albums Data and insights Our research The Fixometer Repair data Impact Report 2025 Creators of Members of Supported by Funded by The Restart ",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "ifix",
+                "name": "ifix",
+                "url": "https://www.ifixit.com/Guide",
+                "final_url": "https://www.ifixit.com/Guide",
+                "checked_at": "2026-12-09T01:00:57.257862-05:00",
+                "observation": "iFixit supplies step-by-step repair guides; partial substitute for participant resources, not queue operations.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "r Guides Learn how to fix just about anything with our step-by-step guides. App Your pocket repair helper. FixBot The friendly AI repair assistant. Repairabi",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "transactions_verified": false
+          },
+          "demand_indicators": {
+            "sources": [
+              {
+                "source_id": "repair2",
+                "name": "repair2",
+                "url": "https://www.repaircafe.org/en/",
+                "final_url": "https://www.repaircafe.org/en/",
+                "checked_at": "2026-12-09T01:01:51.154432-05:00",
+                "observation": "Repair Café offers its own digital starter kit for a voluntary one-off fee, a strong low-price substitute and format signal.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "around the world to start their own Repair Café. For a voluntary one-off fee, we offer a digital starter kit. Start a Repair Café Follow us via Instagram, Facebook, Y",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "restarters",
+                "name": "restarters",
+                "url": "https://therestartproject.org/",
+                "final_url": "https://therestartproject.org/",
+                "checked_at": "2026-12-09T01:00:58.771945-05:00",
+                "observation": "The Restart Project offers repair-event resources and the Fixometer; adjacent volunteer-workflow alternative.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "ools Media Photo albums Data and insights Our research The Fixometer Repair data Impact Report 2025 Creators of Members of Supported by Funded by The Restart ",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              },
+              {
+                "source_id": "ifix",
+                "name": "ifix",
+                "url": "https://www.ifixit.com/Guide",
+                "final_url": "https://www.ifixit.com/Guide",
+                "checked_at": "2026-12-09T01:00:57.257862-05:00",
+                "observation": "iFixit supplies step-by-step repair guides; partial substitute for participant resources, not queue operations.",
+                "market": "US buyer hypothesis; supplier coverage varies",
+                "period": "Public page at check time; underlying reporting period unknown unless noted",
+                "excerpt": "r Guides Learn how to fix just about anything with our step-by-step guides. App Your pocket repair helper. FixBot The friendly AI repair assistant. Repairabi",
+                "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+              }
+            ],
+            "qualified_intent_verified": false,
+            "revenue_proven": false
+          },
+          "recommended_products_services": [
+            "Editable original sign-in, issue categories, queue cards and follow-up tally for a one-day event."
+          ],
+          "customer_acquisition_strategy": "Maya prepares a scope card for opt-in library programming networks",
+          "recommended_next_steps": [
+            "Within 7 days of approval, compare a one-page scope against free starter resources with 5 opted-in coordinators; pass if 2 request a $129 quote for a scheduled event and name a budget owner; fail if none or 3 prefer existing kits. Cash cap $0; human cap 4h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here."
+          ],
+          "agent_fit": "Brian defines research and test. Maya prepares a scope card for opt-in library programming networks. Dax prepares printable and editable files; Brian independently checks role clarity, large-print use and edge cases; organizer owns local policy, accessibility, waivers and professional review. No copied branding, repair instruction or personal information retention.",
+          "approval_reference": "https://github.com/2NspiraOpsTeam/2nspira-website/issues/188",
+          "source_freshness": [
+            {
+              "source_id": "repair2",
+              "name": "repair2",
+              "url": "https://www.repaircafe.org/en/",
+              "final_url": "https://www.repaircafe.org/en/",
+              "checked_at": "2026-12-09T01:01:51.154432-05:00",
+              "observation": "Repair Café offers its own digital starter kit for a voluntary one-off fee, a strong low-price substitute and format signal.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "around the world to start their own Repair Café. For a voluntary one-off fee, we offer a digital starter kit. Start a Repair Café Follow us via Instagram, Facebook, Y",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "restarters",
+              "name": "restarters",
+              "url": "https://therestartproject.org/",
+              "final_url": "https://therestartproject.org/",
+              "checked_at": "2026-12-09T01:00:58.771945-05:00",
+              "observation": "The Restart Project offers repair-event resources and the Fixometer; adjacent volunteer-workflow alternative.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "ools Media Photo albums Data and insights Our research The Fixometer Repair data Impact Report 2025 Creators of Members of Supported by Funded by The Restart ",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            },
+            {
+              "source_id": "ifix",
+              "name": "ifix",
+              "url": "https://www.ifixit.com/Guide",
+              "final_url": "https://www.ifixit.com/Guide",
+              "checked_at": "2026-12-09T01:00:57.257862-05:00",
+              "observation": "iFixit supplies step-by-step repair guides; partial substitute for participant resources, not queue operations.",
+              "market": "US buyer hypothesis; supplier coverage varies",
+              "period": "Public page at check time; underlying reporting period unknown unless noted",
+              "excerpt": "r Guides Learn how to fix just about anything with our step-by-step guides. App Your pocket repair helper. FixBot The friendly AI repair assistant. Repairabi",
+              "limitations": "Public primary page; no independently verified paid demand for proposed offer. Region of vendor offers may vary."
+            }
+          ],
+          "business_case": {
+            "scenarios": [
+              {
+                "scenario": "conservative",
+                "price_usd": 79,
+                "human_hours": 4,
+                "acquisition_usd": 40,
+                "contribution_usd": -164.95,
+                "margin_pct": -208.8
+              },
+              {
+                "scenario": "base",
+                "price_usd": 129,
+                "human_hours": 2.5,
+                "acquisition_usd": 20,
+                "contribution_usd": -22.45,
+                "margin_pct": -17.4
+              },
+              {
+                "scenario": "optimistic",
+                "price_usd": 189,
+                "human_hours": 1.5,
+                "acquisition_usd": 10,
+                "contribution_usd": 94.55,
+                "margin_pct": 50
               }
             ],
             "labor_rate_usd": 50,

@@ -1,84 +1,92 @@
 {
   "schema_version": "1.0",
   "source": "https://2nspira-market-intelligence.jcortez-36a.workers.dev",
-  "source_observed_at": "2026-12-08T06:04:09.690Z",
+  "source_observed_at": "2026-12-09T06:03:11.476Z",
   "integration_status": "snapshot_only_dashboard_not_connected",
   "counts": {
-    "current_opportunities": 9,
-    "research_revisions": 43
+    "current_opportunities": 14,
+    "research_revisions": 44
   },
   "top_opportunities": [
+    {
+      "candidate_id": "MI-010",
+      "title": "Website migration redirect acceptance audit",
+      "score": 76,
+      "confidence": "Problem mechanism observed; untested offer",
+      "observed_at": "2026-12-09T06:03:11.476Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6"
+    },
     {
       "candidate_id": "MI-005",
       "title": "Shopify promotion-feed discrepancy audit",
       "score": 73,
       "confidence": "Problem mechanism observed; untested offer",
-      "observed_at": "2026-12-08T06:04:09.690Z",
-      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e"
+      "observed_at": "2026-12-09T06:03:11.476Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6"
+    },
+    {
+      "candidate_id": "MI-011",
+      "title": "Nonprofit sender inventory and authentication review",
+      "score": 70,
+      "confidence": "Problem mechanism observed; untested offer",
+      "observed_at": "2026-12-09T06:03:11.476Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6"
     },
     {
       "candidate_id": "MI-001",
       "title": "Approval-first receivables exception desk for small B2B service firms",
       "score": 68,
       "confidence": "medium problem evidence; willingness to pay untested",
-      "observed_at": "2026-12-08T06:04:09.690Z",
-      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e"
+      "observed_at": "2026-12-09T06:03:11.476Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6"
     },
     {
       "candidate_id": "MI-006",
       "title": "Vendor insurance renewal inbox setup",
       "score": 65,
       "confidence": "Indirect activity or supply evidence only; untested offer",
-      "observed_at": "2026-12-08T06:04:09.690Z",
-      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e"
+      "observed_at": "2026-12-09T06:03:11.476Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6"
+    },
+    {
+      "candidate_id": "MI-012",
+      "title": "Snow contractor service-proof packet setup",
+      "score": 65,
+      "confidence": "Problem mechanism observed; untested offer",
+      "observed_at": "2026-12-09T06:03:11.476Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6"
     },
     {
       "candidate_id": "MI-002",
       "title": "Title II evidence-and-remediation handoff pack for public-sector web vendors",
       "score": 60,
       "confidence": "low commercial confidence; authoritative rule signal, no procurement intent verified",
-      "observed_at": "2026-12-08T06:04:09.690Z",
-      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e"
+      "observed_at": "2026-12-09T06:03:11.476Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6"
     },
     {
       "candidate_id": "MI-004",
       "title": "English B2B webinar caption-QA and evidence handoff",
       "score": 60,
       "confidence": "low; broad production/adoption evidence, no niche buying intent",
-      "observed_at": "2026-12-08T06:04:09.690Z",
-      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e"
+      "observed_at": "2026-12-09T06:03:11.476Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6"
     },
     {
       "candidate_id": "MI-008",
       "title": "Spoken-word audio rescue for small churches",
       "score": 60,
       "confidence": "Indirect activity or supply evidence only; untested offer",
-      "observed_at": "2026-12-08T06:04:09.690Z",
-      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e"
+      "observed_at": "2026-12-09T06:03:11.476Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6"
     },
     {
       "candidate_id": "MI-009",
       "title": "Spring seed-swap event kit for libraries",
       "score": 60,
       "confidence": "Indirect activity or supply evidence only; untested offer",
-      "observed_at": "2026-12-08T06:04:09.690Z",
-      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e"
-    },
-    {
-      "candidate_id": "MI-003",
-      "title": "Role-specific AI usage and literacy starter pack for small EU agencies",
-      "score": 59,
-      "confidence": "low commercial confidence; adoption and guidance, no verified paid demand",
-      "observed_at": "2026-12-08T06:04:09.690Z",
-      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e"
-    },
-    {
-      "candidate_id": "MI-007",
-      "title": "Projector-ready sewing-pattern conversion for publishers",
-      "score": 59,
-      "confidence": "Indirect activity or supply evidence only; untested offer",
-      "observed_at": "2026-12-08T06:04:09.690Z",
-      "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e"
+      "observed_at": "2026-12-09T06:03:11.476Z",
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6"
     }
   ],
   "emerging_trends": {
@@ -86,6 +94,12 @@
     "note": "Metadata revisions and score recalibration are not market trends."
   },
   "research_activity": [
+    {
+      "run_id": "mi-e53bc6b2760f1d7337001864bdaeb3b6",
+      "record_version": "2026-12-09-nightly-v37",
+      "observed_at": "2026-12-09T06:03:11.476Z",
+      "imported_at": "2026-12-09T06:03:14.288Z"
+    },
     {
       "run_id": "mi-91f5bc25205b3c67e02b242fa572f60e",
       "record_version": "2026-12-08-nightly-v36",
@@ -347,10 +361,22 @@
   ],
   "recommendations_requiring_approval": [
     {
+      "candidate_id": "MI-010",
+      "experiment": "Within 7 days of approval, present a one-page scope to 5 opted-in agency leads with planned migrations. Pass if 2 request a $399 audit quote and identify the decision owner; fail if none or 3 say native tooling suffices. Cash cap $0; human cap 4h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here.",
+      "approval": "https://github.com/2NspiraOpsTeam/2nspira-website/issues/188",
+      "owner_proposal": "Brian defines research and test. Maya prepares an opt-in agency-partner channel. Adam produces a read-only reconciliation from owner-approved exports; Brian independently verifies mapping and samples responses. The agency grants staging access, approves any redirects and implements them; post-cutover recheck is a separate scope."
+    },
+    {
       "candidate_id": "MI-005",
       "experiment": "Within 5 weekdays after approval, ask four eligible partners to compare a sample exception row with their native workflow; pass if two request a $349 quote and can supply a redacted export; fail on zero requests or three saying their tools already solve it. Cash cap $0; human cap 4h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here.",
       "approval": "https://github.com/2NspiraOpsTeam/2nspira-website/issues/188",
       "owner_proposal": "Brian defines research and test. Maya prepares a private concept card for Shopify maintenance partners. Adam builds and delivers the comparison workbook; Brian independently checks variant, currency and sale-date fixtures; Adam supports one correction round. Merchant supplies read-only exports and approves all fixes; no passwords, ad access or automated account actions."
+    },
+    {
+      "candidate_id": "MI-011",
+      "experiment": "Within 7 days of approval, show the scope to 5 opted-in qualified admins; pass if 2 request a $299 quote with authority path and can supply a redacted vendor list; fail if none or 3 prefer existing tools. Cash cap $0; human cap 4h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here.",
+      "approval": "https://github.com/2NspiraOpsTeam/2nspira-website/issues/188",
+      "owner_proposal": "Brian defines research and test. Maya prepares a scope card for approved nonprofit technology partners. Adam produces a limited inventory from authorized domain and sender exports; Brian independently compares evidence. Domain owner approves fixes and keeps DNS access; no message bodies, deliverability guarantee or ongoing monitoring included."
     },
     {
       "candidate_id": "MI-001",
@@ -368,6 +394,12 @@
       "experiment": "Within 7 days after approval, show four managers a dummy renewal queue; pass if two request a $449 quote and name the approver; fail on zero requests or three saying a spreadsheet reminder is enough. Cash cap $0; human cap 5h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here.",
       "approval": "https://github.com/2NspiraOpsTeam/2nspira-website/issues/188",
       "owner_proposal": "Brian defines research and test. Maya prepares a concept card for small property managers via trade-group introductions. Adam prepares and delivers the local workflow; Brian independently tests missing, conflicting and expired dates against synthetic documents. Adam supports one setup revision. Buyer controls document access/retention; buyer’s broker decides adequacy. No insurance advice, coverage decisions or automated notices."
+    },
+    {
+      "candidate_id": "MI-012",
+      "experiment": "Within 7 days of approval, show a static scope card to 5 opted-in contractors; pass if 2 request a $449 quote and name a property-management decision path; fail if none or 3 already have satisfactory evidence exports. Cash cap $0; human cap 5h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here.",
+      "approval": "https://github.com/2NspiraOpsTeam/2nspira-website/issues/188",
+      "owner_proposal": "Brian defines research and test. Maya prepares an off-site scope card for approved trade contacts. Adam prepares an export-based template without adding accounts; Brian independently tests missing or mismatched evidence. Contractor owns photo consent, retention, evidence truth and site procedures; per-storm dispatch and claims handling excluded."
     },
     {
       "candidate_id": "MI-002",
@@ -404,6 +436,12 @@
       "owner_proposal": "Brian defines research and test. Maya prepares a private contents mockup for spring-program coordinators. Dax creates and delivers original editable files; Cleo independently proof-checks print fit and readable type; Dax supplies a print FAQ. Host must approve policies and handle printing; no listing, fulfillment or paid platform fees in the test."
     },
     {
+      "candidate_id": "MI-013",
+      "experiment": "Within 7 days of approval, present only a scope and existing public examples to 5 opted-in venue managers; pass if 2 request a $599 scoped quote and name a curator/hosting owner; fail if none or 3 prefer free platform alternatives. Cash cap $0; human cap 5h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here.",
+      "approval": "https://github.com/2NspiraOpsTeam/2nspira-website/issues/188",
+      "owner_proposal": "Brian defines research and test. Maya prepares a pilot scope for approved local museum-network contacts. Dax prepares scripts/audio after rights clearance; Cleo assembles the web pack; Brian independently checks transcripts, scanning and playback. Curator signs off names, facts, voice consent and visitor safety; museum hosts files and approves quarterly updates separately."
+    },
+    {
       "candidate_id": "MI-003",
       "experiment": "Synthetic agency case and 5 consented managers; require 3 task completions and 2 specific price-qualified requests",
       "approval": {
@@ -419,6 +457,12 @@
       "experiment": "Within 7 days after approval, show four publishers a demo using our own geometry; pass if two request a $239 quote and identify a rights-cleared legacy file; fail on zero requests or three reporting free tools already suffice. Cash cap $0; human cap 4h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here.",
       "approval": "https://github.com/2NspiraOpsTeam/2nspira-website/issues/188",
       "owner_proposal": "Brian defines research and test. Maya prepares a private one-page offer for independent pattern publishers. Dax converts, delivers and supports one correction; an independent sewist checks physical scale, layer completeness and grainlines on their own projector. Publisher provides written file rights and approves the release; no resale or upload of third-party patterns."
+    },
+    {
+      "candidate_id": "MI-014",
+      "experiment": "Within 7 days of approval, compare a one-page scope against free starter resources with 5 opted-in coordinators; pass if 2 request a $129 quote for a scheduled event and name a budget owner; fail if none or 3 prefer existing kits. Cash cap $0; human cap 4h; too few eligible participants or one request is inconclusive. No sample build or contact authorized here.",
+      "approval": "https://github.com/2NspiraOpsTeam/2nspira-website/issues/188",
+      "owner_proposal": "Brian defines research and test. Maya prepares a scope card for opt-in library programming networks. Dax prepares printable and editable files; Brian independently checks role clarity, large-print use and edge cases; organizer owns local policy, accessibility, waivers and professional review. No copied branding, repair instruction or personal information retention."
     }
   ],
   "commercial_validation": "No verified buyer intent or revenue; scores are research prioritization."
