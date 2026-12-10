@@ -1,0 +1,58 @@
+{
+  "checked_at": "2026-12-10T01:02:40-05:00",
+  "market": "US federal subcontracting; NYC and Boston local procurement; limited additional authority screens",
+  "sources": [
+    {
+      "url": "https://www.sba.gov/federal-contracting/contracting-guide/prime-subcontracting/subcontracting-opportunities",
+      "observation": "200 via legacy.sba.gov; exposed current postings include Job Corps facilities trades, landscaping and civil/construction work. No in-scope public prime posting verified."
+    },
+    {
+      "url": "https://www.lockheedmartin.com/en-us/suppliers.html",
+      "observation": "200; public supplier information/news, not a verified live solicitation"
+    },
+    {
+      "url": "https://passport.cityofnewyork.us/page.aspx/en/rfp/request_browse_public",
+      "observation": "200; inspected first public results page, more than 150 results indicated; no relevant listing on sampled page; not exhaustive"
+    },
+    {
+      "url": "https://a856-cityrecord.nyc.gov/",
+      "observation": "200 alternate official source; City Record Open Data title screening surfaced only unrelated goods/licensing or non-open notices in sampled titles. Original Varonis notice checked separately."
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/dg92-zbpx.json",
+      "observation": "200; Procurement titles from Nov 15 onward filtered for website, software, automation, artificial intelligence and digital; four hits, none in scope; title-filtered discovery only."
+    },
+    {
+      "url": "https://www.boston.gov/bid-listings",
+      "observation": "200; official listing; verified Preservica and Azure Local individually and excluded"
+    },
+    {
+      "url": "https://www.panynj.gov/port-authority/en/business-opportunities/solicitations-advertisements.html",
+      "observation": "200 shell; public fetch did not provide verifiable solicitation rows; alternate path 404"
+    },
+    {
+      "url": "https://ocp.dc.gov/page/solicitations",
+      "observation": "403 after redirect to archived solicitations; not used to infer no openings"
+    },
+    {
+      "url": "https://www.nyc.gov/site/cityrecord/index.page",
+      "observation": "403; official alternate reached"
+    },
+    {
+      "url": "https://help.fiverr.com/hc/en-us/articles/9234443621137-Your-earnings-page",
+      "observation": "403 on public help page; no verified authorized seller access or actual received brief; no fee/net calculated"
+    },
+    {
+      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124043",
+      "observation": "Varonis software licensing; Existing product procurement, not custom engineering. Reseller authority unverified."
+    },
+    {
+      "url": "https://www.boston.gov/bid-listings/ev00018249",
+      "observation": "Preservica cloud digital preservation licensing; Requires qualified publisher or reseller. Not custom engineering. City supplier portal."
+    },
+    {
+      "url": "https://www.boston.gov/bid-listings/its-001-26",
+      "observation": "Azure Local servers, installation and configuration; Hardware and onsite infrastructure capacity unverified; outside target offer."
+    }
+  ]
+}
