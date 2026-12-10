@@ -1,0 +1,1 @@
+Current #186 body/comments and100-bounded open issue inventory read. #186 remains Cleo complete Hub ownership, Adam scoped infra/security; no wholeHub operational claim. No candidate duplicates added. MI001–004 stable buyer_problem_channel_key retained. Avoid #184/#311 KDP/acquisition, #277/#279 creative/ambience, #198/#202 music, #203 app and #266Hub demo. No agent messages.

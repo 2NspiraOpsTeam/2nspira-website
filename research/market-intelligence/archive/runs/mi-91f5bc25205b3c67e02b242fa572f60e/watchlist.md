@@ -1,0 +1,6 @@
+- Form inbox monitoring: rejected as a fresh-slot candidate; overlaps the Dec 6 website care report backlog. WordPress thread is historical; UptimeRobot uptime alone does not prove mailbox delivery.
+- Set aside MI-001–004 from the owner shortlist; prior outcomes and MI-002 deep dive preserved unchanged.
+- Seed swap competitive coverage remains weak: Etsy URL denied (403); Seed Savers guessed guide and USDA path 404, seedlibraries TLS failure. Used event/operator evidence and a free label substitute instead. No evidence of buying intent or a comparable kit price.
+- Audio: Resi article denied (403); did not bypass. Tool prices establish alternatives, not church budget. Protect recording rights and exclude music.
+- Sewing: initial Cashmerette path 404, projector root redirected and alternate projectorsewing fetch failed in urllib; successful public readable pages used instead. Verify publisher ownership and physical scale before making deliverability claims.
+- DuckDuckGo returned provider_error; used direct primary URLs through public HTTPS/readable fetch. No protected scraping.

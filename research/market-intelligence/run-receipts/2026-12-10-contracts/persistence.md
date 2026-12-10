@@ -1,0 +1,1 @@
+Cloudflare: sync_pending / needs_schema_review. Two actual client attempts returned HTTP 400: 1-50 opportunities required. No import receipt. Authenticated before/after candidate summary rows identical. IDs: MI-001 through MI-014; MI-001 remains 68. No legacy revisions written.
