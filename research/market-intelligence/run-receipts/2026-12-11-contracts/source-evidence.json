@@ -1,0 +1,85 @@
+{
+  "checked_at": "2026-12-11T01:02:12-05:00",
+  "market": "US federal subcontracts and US municipal procurement, public access; sampled 2026-12-11",
+  "sources": [
+    {
+      "url": "https://www.sba.gov/federal-contracting/contracting-guide/prime-subcontracting/subcontracting-opportunities",
+      "http_status": 200,
+      "observation": "Redirected to legacy.sba.gov; rendered listing sampled, facilities/civil trades including Job Corps maintenance/roof; no in-scope prime notice qualified."
+    },
+    {
+      "url": "https://www.lockheedmartin.com/en-us/suppliers.html",
+      "http_status": 200,
+      "observation": "Supplier information, not a verified live prime solicitation."
+    },
+    {
+      "url": "https://passport.cityofnewyork.us/page.aspx/en/rfp/request_browse_public",
+      "http_status": 200,
+      "observation": "First public page only; no target fit visible."
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/dg92-zbpx.json?$limit=25&$order=publication_date%20DESC",
+      "http_status": 400,
+      "observation": "No such column publication_date; corrected to due_date filter below."
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/dg92-zbpx.json?%24select=request_id%2Cagency_name%2Cshort_title%2Cdue_date%2Ctype_of_notice_description&%24where=section_name%3D%27Procurement%27+AND+due_date+%3E%3D+%272026-12-11T00%3A00%3A00%27+AND+%28upper%28short_title%29+like+%27%25WEBSITE%25%27+OR+upper%28short_title%29+like+%27%25SOFTWARE%25%27+OR+upper%28short_title%29+like+%27%25AUTOMATION%25%27+OR+upper%28short_title%29+like+%27%25ARTIFICIAL+INTELLIGENCE%25%27+OR+upper%28short_title%29+like+%27%25DIGITAL%25%27%29&%24limit=100",
+      "http_status": 200,
+      "observation": "Title-filtered due December 11 onward; only MetroPlus Varonis found; underlying notice rechecked."
+    },
+    {
+      "url": "https://www.boston.gov/bid-listings",
+      "http_status": 200,
+      "observation": "Rendered list checked; Preservica and Azure Local checked separately."
+    },
+    {
+      "url": "https://www.phila.gov/contracts/",
+      "http_status": 403,
+      "observation": "Public entry page refused the request."
+    },
+    {
+      "url": "https://secure.phila.gov/econtract/",
+      "http_status": null,
+      "observation": "Alternate timed out after 12 seconds; coverage unavailable."
+    },
+    {
+      "url": "https://www.seattle.gov/purchasing-and-contracting/doing-business-with-the-city/solicitations",
+      "http_status": 404,
+      "observation": "Alternate official navigation found."
+    },
+    {
+      "url": "https://www.seattle.gov/purchasing-and-contracting/doing-business-with-the-city",
+      "http_status": 200,
+      "observation": "City links to its official OpenGov opportunities portal."
+    },
+    {
+      "url": "https://procurement.opengov.com/portal/seattle",
+      "http_status": 403,
+      "observation": "Browser challenge; no listing coverage claimed."
+    },
+    {
+      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124043",
+      "http_status": 200,
+      "observation": "Varonis software licensing \u2014 Existing product procurement, not custom engineering. Reseller authority unverified."
+    },
+    {
+      "url": "https://www.boston.gov/bid-listings/ev00018249",
+      "http_status": 200,
+      "observation": "Preservica cloud digital preservation licensing \u2014 Requires qualified publisher or reseller. Not custom engineering. City supplier portal."
+    },
+    {
+      "url": "https://www.boston.gov/bid-listings/its-001-26",
+      "http_status": 200,
+      "observation": "Azure Local servers, installation and configuration \u2014 Hardware and onsite infrastructure capacity unverified; outside target offer."
+    }
+  ],
+  "nyc_open_data_results": [
+    {
+      "request_id": "20261124043",
+      "agency_name": "NYC Health + Hospitals",
+      "short_title": "Request for Bids for Varonis Software Licensing",
+      "due_date": "2026-12-11T15:00:00.000",
+      "type_of_notice_description": "Solicitation"
+    }
+  ]
+}
