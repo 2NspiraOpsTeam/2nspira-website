@@ -1,0 +1,116 @@
+{
+  "checked_at": "2026-12-12T01:02:42-05:00",
+  "market": "US prime-posted subcontracts and municipal direct procurement, public sample, December 12 Eastern",
+  "sources": [
+    {
+      "url": "https://www.sba.gov/federal-contracting/contracting-guide/prime-subcontracting/subcontracting-opportunities",
+      "http_status": 200,
+      "effective_url": "https://legacy.sba.gov/federal-contracting/contracting-guide/prime-subcontracting/subcontracting-opportunities",
+      "error": null,
+      "checked_at": "2026-12-12T01:01:11-05:00",
+      "text_file": "subnet.txt",
+      "observation": "Visible national listing includes Serrato Detroit JCC-2026-42 snow removal and Stantec environmental permitting; neither fits. No qualifying technology subcontract in the sample."
+    },
+    {
+      "url": "https://www.northropgrumman.com/suppliers",
+      "http_status": 200,
+      "effective_url": "https://www.northropgrumman.com/suppliers",
+      "error": null,
+      "checked_at": "2026-12-12T01:01:10-05:00",
+      "text_file": "prime.txt",
+      "observation": "Northrop Grumman public supplier information; no verified open prime-posted request on this page."
+    },
+    {
+      "url": "https://passport.cityofnewyork.us/page.aspx/en/rfp/request_browse_public",
+      "http_status": 200,
+      "effective_url": "https://passport.cityofnewyork.us/page.aspx/en/rfp/request_browse_public",
+      "error": null,
+      "checked_at": "2026-12-12T01:01:11-05:00",
+      "text_file": "passport.txt",
+      "observation": "First public results page only; visible results include cultural center construction inspection and employment services; no verified target fit."
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/dg92-zbpx.json?%24select=request_id%2Cagency_name%2Cshort_title%2Cdue_date%2Ctype_of_notice_description&%24where=section_name%3D%27Procurement%27+AND+due_date+%3E%3D+%272026-12-12T00%3A00%3A00%27+AND+%28upper%28short_title%29+like+%27%25WEBSITE%25%27+OR+upper%28short_title%29+like+%27%25SOFTWARE%25%27+OR+upper%28short_title%29+like+%27%25AUTOMATION%25%27+OR+upper%28short_title%29+like+%27%25ARTIFICIAL+INTELLIGENCE%25%27+OR+upper%28short_title%29+like+%27%25DIGITAL%25%27+OR+upper%28short_title%29+like+%27%25WEB+DESIGN%25%27+OR+upper%28short_title%29+like+%27%25APPLICATION+DEVELOPMENT%25%27%29&%24limit=100",
+      "http_status": 0,
+      "effective_url": "https://data.cityofnewyork.us/resource/dg92-zbpx.json?%24select=request_id%2Cagency_name%2Cshort_title%2Cdue_date%2Ctype_of_notice_description&%24where=section_name%3D%27Procurement%27+AND+due_date+%3E%3D+%272026-12-12T00%3A00%3A00%27+AND+%28upper%28short_title%29+like+%27%25WEBSITE%25%27+OR+upper%28short_title%29+like+%27%25SOFTWARE%25%27+OR+upper%28short_title%29+like+%27%25AUTOMATION%25%27+OR+upper%28short_title%29+like+%27%25ARTIFICIAL+INTELLIGENCE%25%27+OR+upper%28short_title%29+like+%27%25DIGITAL%25%27+OR+upper%28short_title%29+like+%27%25WEB+DESIGN%25%27+OR+upper%28short_title%29+like+%27%25APPLICATION+DEVELOPMENT%25%27%29&%24limit=100",
+      "error": "curl: (28) Operation timed out after 18011 milliseconds with 0 bytes received",
+      "checked_at": "2026-12-12T01:01:28-05:00",
+      "text_file": "cityrecord.txt",
+      "observation": "Initial query timeout; first retry HTTP 400 (malformed limit); corrected retry HTTP 503. No dataset-wide coverage claimed."
+    },
+    {
+      "url": "https://www.boston.gov/bid-listings",
+      "http_status": 200,
+      "effective_url": "https://www.boston.gov/bid-listings",
+      "error": null,
+      "checked_at": "2026-12-12T01:01:11-05:00",
+      "text_file": "boston.txt",
+      "observation": "Nine visible rows checked; two previously screened near-misses reverified against individual notices."
+    },
+    {
+      "url": "https://www.boston.gov/bid-listings/ev00018249",
+      "http_status": 200,
+      "effective_url": "https://www.boston.gov/bid-listings/ev00018249",
+      "error": null,
+      "checked_at": "2026-12-12T01:01:11-05:00",
+      "text_file": "preservica.txt",
+      "observation": "Qualified Preservica publisher/reseller required; not custom development."
+    },
+    {
+      "url": "https://www.boston.gov/bid-listings/its-001-26",
+      "http_status": 200,
+      "effective_url": "https://www.boston.gov/bid-listings/its-001-26",
+      "error": null,
+      "checked_at": "2026-12-12T01:01:11-05:00",
+      "text_file": "azure.txt",
+      "observation": "Azure Local servers plus installation and configuration; electronic RFP. Not the target software scope."
+    },
+    {
+      "url": "https://www.cambridgema.gov/Departments/purchasing/bidsandrfps",
+      "http_status": 404,
+      "effective_url": "https://www.cambridgema.gov/departments/purchasing/bidsandrfps",
+      "error": null,
+      "checked_at": "2026-12-12T01:01:10-05:00",
+      "text_file": "cambridge.txt",
+      "observation": "Guessed path 404; official Purchasing page linked current bids, which redirected to OpenGov HTTP 403."
+    },
+    {
+      "url": "https://www.portland.gov/brfs/procurement/bid-opportunities",
+      "http_status": 404,
+      "effective_url": "https://www.portland.gov/brfs/procurement/bid-opportunities",
+      "error": null,
+      "checked_at": "2026-12-12T01:01:11-05:00",
+      "text_file": "portland.txt",
+      "observation": "Guessed path 404; official procurement entry redirected to Business Opportunities; Bid List is newsletter signup and not an open tender list."
+    },
+    {
+      "url": "https://www.cambridgema.gov/Departments/Purchasing/currentbidlist",
+      "http_status": 403,
+      "effective_url": "https://procurement.opengov.com/portal/cambridgema",
+      "checked_at": "2026-12-12T01:02:02-0500",
+      "observation": "OpenGov returned 403."
+    },
+    {
+      "url": "https://www.portland.gov/business-opportunities/bid-list",
+      "http_status": 200,
+      "effective_url": "https://www.portland.gov/business-opportunities/bid-list",
+      "checked_at": "2026-12-12T01:02:03-0500",
+      "observation": "Newsletter page; no individual open tenders verified."
+    },
+    {
+      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124043",
+      "http_status": 200,
+      "effective_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124043",
+      "checked_at": "2026-12-12T01:02:02-0500",
+      "observation": "Named Varonis software licensing; deadline passed."
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/dg92-zbpx.json?$select=request_id%2cagency_name%2cshort_title%2cdue_date%2ctype_of_notice_description&$where=section_name%3d%27Procurement%27+AND+due_date+%3e%3d+%272026-12-12T00%3a00%3a00%27+AND+%28upper%28short_title%29+like+%27%25WEBSITE%25%27+OR+upper%28short_title%29+like+%27%25SOFTWARE%25%27+OR+upper%28short_title%29+like+%27%25AUTOMATION%25%27+OR+upper%28short_title%29+like+%27%25ARTIFICIAL+INTELLIGENCE%25%27+OR+upper%28short_title%29+like+%27%25DIGITAL%25%27%29&$limit=100",
+      "http_status": 503,
+      "observation": "HTTP 503 Service unavailable on corrected query.",
+      "checked_at": "2026-12-12T01:02:42-05:00"
+    }
+  ],
+  "fiverr": "No authorized seller access or actual received brief verified; not screened as public gig supply.",
+  "dedupe": "December 10/11 register IDs, live #188/#186/#178 comments and local backlog inspected. Toledo already in Maya #178; no referral."
+}

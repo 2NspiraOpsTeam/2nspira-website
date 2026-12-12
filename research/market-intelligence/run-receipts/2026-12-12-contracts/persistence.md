@@ -1,0 +1,1 @@
+D1 sync_pending / needs_schema_review: both exact client calls returned HTTP 400 {"error":"1-50 opportunities required"}. No import receipt; export not run. Authenticated inventory matched before and after by candidate ID: MI-001 through MI-014; MI-001 remains 68. No speculative or placeholder records imported. Historical scores, versions and #199 outcomes were not revised.
