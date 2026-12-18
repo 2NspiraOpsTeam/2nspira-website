@@ -1,0 +1,34 @@
+<!-- maya-morning-report:2026-11-30 -->
+# Maya — integrated #185 / #178 morning report · November 30, 2026
+
+Window: November 29 23:00–November 30 06:00 America/New_York; consolidated at 07:00. Eight completed checkpoints reconciled against saved artifacts and canonical tracker (206 rows/unique IDs). 45/45 recorded artifact hashes match. Five checkpoints were no-change checks, not new research/proposals; no scheduler smoke counted.
+
+## Acquisition, partners and exact drafts for owner review
+Two new company-only screens and two exact HELD v1 messages. Customer evidence concerns archive/visitor discovery and cultural-class versus brand-collaboration paths. Neither demonstrates a broken website, commercial intent, budget or buyer interest. Existing complementary print/creative-provider hypothesis remains PARK: outside-provider eligibility and genuine introduction unknown; no new partner arrangement. New candidates remain low-priority PARK pending actual interest/introduction/owner selection. Zero new selected/imported named or email contacts; cross-workflow daily completeness unknown.
+
+Exact private drafts BD-205-v1 and BD-206-v1 are ready for owner review, NOT send-ready: actual recipients, send windows, authenticated exact release, footer, full Sent/client/suppression clearance and capacity unresolved. Local-only index: `operations/nightly-activation-2026-11-07/morning-report/2026-11-30/PRIVATE-REVIEW-INDEX.md` (not GitHub-accessible). Existing four-week plan, conditional three-point review offer and three UNPRICED concepts unchanged. Week4 has no verified released experiment cohort; do not compute conversion.
+
+## Actual results / approvals
+**0 outreach sends, 0 submissions, 0 new completed proposals, 0 new qualified inquiries/candidates established, 0 spend this window.** No newly verified approved-pending-send item; drafts remain HELD. Replies, actual meetings, wins, visits/clicks/conversions and numeric analytics UNKNOWN, not zero. No fresh mail/calendar audit during this report. Last saved scoped November29 16ET review observed no task reply/booking, with historical/Sent and confirmation coverage partial. MEDA/Iditarod and other previously submitted bids remain monitor-only, not new results. Shared authenticated approval/routing remains UNVERIFIED until Adam supplies independent evidence; no sends.
+
+## RFP shortlist, deadlines and proposal states
+| Opportunity | Deadline / milestone | Actual state |
+|---|---|---|
+| Burien website | Dec7 2026 17:00 PST /20:00 EST; answers Dec2 | **Active private v5**, superseding v4 for owner review only. Current42-page source reverified byte-equal Nov29; prior complete reading reused. PDF/editable DOCX/owner-decisions hashes match; no new proposal or qualification gate passed. Bid-specific primary/backup WordPress allocation, three comparable completed projects/references, North-American bidder/legal forms, insurance, validated US-only supplier/audit/recovery/economics, signed forms, final independent QA and exact release remain OPEN. Existing profiles are not confirmed bid capacity. |
+| CARTA software-only | Saved Dec7 14:00; timezone unspecified | Conditional saved narrative/evaluator assembly; attributable JS AND Python, accountable roster/after-hours SLA and validated five-year rates missing. Mobile withheld. No fresh issuer check. |
+| Chilhowie | Saved Nov30 physical receipt; hours/timezone/logistics unresolved | v24 held: historical stop/release, capacity/accessibility and actual delivery evidence unresolved. Urgency does not authorize dispatch. |
+| Vermont Enterprise eSignature | **Addendum1 extends to Dec4 2026 16:30 ET**, superseding Nov30; Nov10 questions elapsed | Newly screened existing-index package, UNQUALIFIED/PARK. Full108-page RFP and response DOCX archived; only RFP1–7 and part8 plus full Addendum1 read. Remaining pages/template unread. Statewide enterprise cloud platform/integration/support, not bounded website work; actual platform/provider and capacity unverified. No application drafted. |
+| Vermont CAD/RMS | Mandatory conference Dec3 15:00 EST; questions Dec7 16:30 EST; saved index closes Dec30 16:30 (closing zone unverified) | Main package unread; Addendum1 only previously read. No registration/attendance. Addendum2025/2026 date discrepancy unresolved. Full scope/eligibility gate before participation recommendation. |
+| Vermont FMIS | Questions Dec1 16:30 EST; RFI Dec16 16:30 EST | Prior12-page informational RFI review retained; market research, not award competition. Existing product/capacity unverified; PARK, no response prepared. |
+| St. Lucie / PEFC | Historical Nov30 / Nov27 elapsed | Preserve St. Lucie owner STOP and PEFC elapsed/unsubmitted hold. Other owner pauses, funding and package holds unchanged. |
+
+Sources: [Burien](https://www.burienwa.gov/city_hall/working_with_us/bids_rfp_rfq/website_redesign_development_migration_services), [CARTA](https://www.gocarta.org/about/business-center/), [Vermont BGS primary index / eSignature documents](https://www.bgs.state.vt.us/pca/bids/bids.php), [CAD/RMS77320](https://www.vermontbusinessregistry.com/BidPreview.aspx?BidID=77320), [FMIS77299](https://www.vermontbusinessregistry.com/BidPreview.aspx?BidID=77299).
+
+Coverage: bounded index/package review, not exhaustive market coverage; no new matched website/internal-tool/iOS candidate qualified. Partial reading is not qualification. No recovery tests or full independent final-package QA performed overnight. Earlier v4-only next actions are superseded by v5; mandatory evidence gates remain. No phase failed in the eight saved checkpoints, but underlying acquisition and proposal work remains partial/blocked.
+
+## Three precise owner decisions / evidence gaps
+1. Burien: supply/confirm bid-specific primary and backup WordPress allocation, comparable completed-project evidence and legal/insurance/signed-form facts; select only a validated, costed US-data/recovery/audit-compliant provider configuration. Otherwise retain v5 PARTIAL/BLOCKED; reconcile Dec2 answers before final QA/release.
+2. CARTA: substantiate attributable JS/Python work and accountable roster/after-hours coverage before rates. More generic prose will not close these gates.
+3. Before Dec3, choose whether actual enterprise capability warrants CAD/RMS full-package qualification/authorized conference participation. eSignature Dec4 also needs demonstrated platform capability plus full108-page/template review before pursuit; neither is currently recommended as qualified. Preserve today's Chilhowie hold.
+
+Sanitized review home: [draft PR191](https://github.com/2NspiraOpsTeam/2nspira-website/pull/191), unmerged. Exact prospect messages, rankings, private mail/contact/personnel/reference details and commercial proposal files remain local; this is the public review summary, not a submission package. No outreach, bid submission, spend, referee contact, deployment or merge.
