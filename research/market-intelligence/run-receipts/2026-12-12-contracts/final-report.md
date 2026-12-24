@@ -1,0 +1,5 @@
+# December 12, 2026 — Contract opportunities
+
+**No verified bid-ready match.** The public [SBA SUBNet sample](https://legacy.sba.gov/federal-contracting/contracting-guide/prime-subcontracting/subcontracting-opportunities) showed mainly facilities and civil scopes. The [NYC PASSPort public page](https://passport.cityofnewyork.us/page.aspx/en/rfp/request_browse_public) showed no fit in the first page checked. Boston’s [Preservica licensing](https://www.boston.gov/bid-listings/ev00018249) and [Azure Local installation](https://www.boston.gov/bid-listings/its-001-26) remain no-bids: named-product resale or hardware installation, not the target work. [MetroPlus Varonis](https://a856-cityrecord.nyc.gov/RequestDetail/20261124043) is past deadline.
+
+NYC City Record’s data query was unavailable, Cambridge’s portal denied public access from this run, and Portland’s Bid List page did not expose tender listings. No authorized Fiverr seller access or received buyer brief was verified. This was a bounded screen, not a claim that no contracts exist. No referral, outreach, bid or spend.

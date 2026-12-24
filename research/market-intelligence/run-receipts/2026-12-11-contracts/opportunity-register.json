@@ -1,0 +1,51 @@
+{
+  "record_version": "2026-12-11-contracts-v1",
+  "checked_at": "2026-12-11T01:02:12-05:00",
+  "opportunities": [],
+  "screened": [
+    {
+      "posting_id": "NYC-MHP-111",
+      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124043",
+      "buyer": "MetroPlus",
+      "scope": "Varonis software licensing",
+      "deadline": "2026-12-11T15:00:00-05:00",
+      "deadline_timezone_basis": "buyer-local Eastern time",
+      "budget": null,
+      "decision": "no-bid",
+      "reason": "Existing product procurement, not custom engineering. Reseller authority unverified.",
+      "rechecked_at": "2026-12-11T01:02:12-05:00",
+      "prior_register": "2026-12-10/contracts/opportunity-register.json"
+    },
+    {
+      "posting_id": "BOS-EV00018249",
+      "url": "https://www.boston.gov/bid-listings/ev00018249",
+      "buyer": "City of Boston Archives",
+      "scope": "Preservica cloud digital preservation licensing",
+      "deadline": "2026-12-21T14:00:00-05:00",
+      "deadline_timezone_basis": "buyer-local Eastern time",
+      "budget": null,
+      "decision": "no-bid",
+      "reason": "Requires qualified publisher or reseller. Not custom engineering. City supplier portal.",
+      "rechecked_at": "2026-12-11T01:02:12-05:00",
+      "prior_register": "2026-12-10/contracts/opportunity-register.json"
+    },
+    {
+      "posting_id": "BPHC-ITS-001-26",
+      "url": "https://www.boston.gov/bid-listings/its-001-26",
+      "buyer": "Boston Public Health Commission ITS",
+      "scope": "Azure Local servers, installation and configuration",
+      "deadline": "2026-12-28T16:00:00-05:00",
+      "deadline_timezone_basis": "buyer-local Eastern time",
+      "budget": null,
+      "decision": "no-bid",
+      "reason": "Hardware and onsite infrastructure capacity unverified; outside target offer.",
+      "rechecked_at": "2026-12-11T01:02:12-05:00",
+      "prior_register": "2026-12-10/contracts/opportunity-register.json"
+    }
+  ],
+  "decision": "no qualified referral",
+  "agent_active_minutes": null,
+  "human_hours": null,
+  "discretionary_cash_spent_usd": 0,
+  "experiments_run": 0
+}

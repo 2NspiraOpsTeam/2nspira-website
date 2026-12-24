@@ -1,0 +1,29 @@
+# Sunday weekly decision memo / shortlist — November29,2026
+Brian accountable, same#188/#199 cadence. Dated snapshot, not connected Cleo dashboard.
+
+## Decisions
+1. MI-001 Adjacent68 remains FIRST_EXPERIMENT_PROPOSED. Three native suppliers refreshed November28, not newly checked today. Prefer one bounded falsification test over further general supplier rereads. Reminders/exception capabilities already exist; only measured workflow advantage could justify $499setup hypothesis.
+2. MI-002 Adjacent60 remains DEEPEN_RESEARCH, deepest research priority. Today Accessible.org/Deque/AccessibilityChecker independently source-checked: scope/WCAG evidence/prioritization/remediation guidance already supplied. AccessibilityChecker is partial scanner/assisted-method substitute, not a full manual/retest assessor. Prior Accessible.org/HalfAccessible/Deque scope/price receipts retained. No independent assessor rate/capacity quote. Do not substitute a $69 annual-billing-equivalent subscription for qualified review or imply $1499 package is sold.
+3. MI-004 NewStream60 remains PARK_COMPARE_NATIVE, best retained new-stream case but NOT launch recommendation. Rev human captions from$1.99/min and AI$0.25/min; 3Play human review/placement/integration; Descript glossary/speaker/caption tools directly constrain novelty. Three independent supplier groups, no independent buyer evidence. Do not rescore upward for stronger supply evidence.
+MI-003 Adjacent59 HOLD_RULE_REVIEW. No fresh legal interpretation check; no compliance certification. Stable IDs/outcomes and originalMI00171/current68 preserved.
+
+## Measured review versus November8 and November22
+Completed experiments0; verified paid experiment sales0; no technical/demand pass/fail/inconclusive receipts. Qualified leads/conversations/false positives null: absence of measured buyer evidence is not zero demand. Evidence-grade upgrades0; supplier refresh does not become funded procurement, original qualified intent or payment. No approved buyer conversations conducted.
+This run human participation0h/discretionary cash$0. Agent-active/category minutes, compute actuals, achieved70/30effort and modeled-vs-actual delivery/acquisition/reviewer cost error null. No retrospective timer or invented aggregate labor. Wall time includes command startup/network stalls.
+November15/22 memos retained, November29 delivered here. December6 next; final measured review December8. No new job. This run did not audit all scheduler or morning delivery history; configured cadence is not proof of delivery.
+
+## Economics and opportunity cost
+Full prior conservative/base/optimistic acquisition-adjusted models retained verbatim in briefs and v2 business cases. Price, hourly labor, compute, acquisition, build/support/maintenance, fees/refunds remain assumptions, not actual margins. Today's supplier prices are different scopes/units, not interchangeable cost quotes. MI-002 unresolved specialist cost can invalidate retained delivery ceiling; no revised profitability claim. Caption native costs reduce price defensibility; incremental independent QA and acquisition labor must be costed before test authorization.
+Repeated broad supplier rereads have diminishing decision value: focus public research on assessor scope/rate evidence and native baselines until a separately approved buyer/channel/reviewer plan exists. No authority inferred for outreach or experiments.
+
+## Next seven-day recommendation
+Uncommitted7hAdjacent(5hMI002assessor/method feasibility,2hMI001native comparison)/3hNewStream(2hcaption incremental-value comparison,1haudio/digital buyer-specific screen). This is proposed effort allocation, not achieved ratio or accepted staffing; shared overhead allocation remains70/30 only when measured. Stop broad price refresh if it cannot change a gate. No weak fifth ID.
+
+## Preferred next experiment — proposal only
+MI-001, Brian research accountable; Maya acquisition and technical support/reviewer are proposals, not accepted assignments. Seven days after exact participant/channel/data/budget authorization; $100cash/12human-hour cap. Independent finance/engineering reviewer cannot be Brian approving his own build.
+30/30 synthetic invoice balances/classes correct, no paid/disputed/duplicate reminders, injection effects or outbound actions. Then5consenting eligible users vs manual/native baseline: pass>=3/5save>=30%time without more errors AND>=2/5request scoped$499pilot with approval path. Fail zero requests,>=3/5native sufficiency or fewer than3/5time/error successes; mixed/one request/recruitment shortfall INCONCLUSIVE. Technical pass or requested quote is not revenue. No prototype, contact or spend executed.
+MI-002 alternative10day/$150cash/12human-hour gate remains inherited; qualified independent manual five-template/retest evidence and deliverycost<=975 plus2/3scoped$1499quote requests. MI-004 alternative7day/$50/8human-hours remains parked. Neither approved execution.
+
+## Lifecycle / independence / authority
+Agent extraction/triage/drafting may assist; humans retain consent/account permissions, source rights, finance/accessibility/caption judgment, procurement and support. Independent QA separately staffed before delivery; author source checking is not independent product signoff. Approved distribution/accounts/integrations, customer-data handling, ongoing support/versioning and scope change orders remain gates. No licensing or policy bypass.
+Cleo sole complete Hub implementation owner per live#186; Adam scoped infrastructure/security support. Brian research/content/independent verification. Dax Etsy/KDP/creative direction, Maya acquisition; no peer messaging or accepted dependencies inferred. Existing D1 transitional; no new infrastructure/security changes. No spend, launch, listing, content release, outreach, bids, merge or deploy. Morning job owns Telegram.

@@ -1,0 +1,60 @@
+{
+  "record_version": "2026-12-12-contracts-v1",
+  "checked_at": "2026-12-12T01:02:42-05:00",
+  "opportunities": [],
+  "screened": [
+    {
+      "posting_id": "NYC-MHP-111",
+      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124043",
+      "buyer": "MetroPlus",
+      "scope": "Varonis software licensing",
+      "deadline": "2026-12-11T15:00:00-05:00",
+      "deadline_timezone_basis": "buyer-local Eastern time",
+      "budget": null,
+      "decision": "expired/no-bid",
+      "reason": "December 11 deadline passed on original notice; named product licensing also out of scope.",
+      "rechecked_at": "2026-12-12T01:02:02-0500",
+      "prior_register": "2026-12-11/contracts/opportunity-register.json",
+      "fit_tag": "Adjacent",
+      "evidence_grade": "primary public notice; no verified company eligibility",
+      "submission_channel": null
+    },
+    {
+      "posting_id": "BOS-EV00018249",
+      "url": "https://www.boston.gov/bid-listings/ev00018249",
+      "buyer": "City of Boston Archives",
+      "scope": "Preservica cloud digital preservation licensing",
+      "deadline": "2026-12-21T14:00:00-05:00",
+      "deadline_timezone_basis": "buyer-local Eastern time",
+      "budget": null,
+      "decision": "no-bid",
+      "reason": "Requires qualified publisher or reseller. Not custom engineering. City supplier portal.",
+      "rechecked_at": "2026-12-12T01:01:11-05:00",
+      "prior_register": "2026-12-11/contracts/opportunity-register.json",
+      "fit_tag": "Adjacent",
+      "evidence_grade": "primary public notice; no verified company eligibility",
+      "submission_channel": "City of Boston Supplier Portal"
+    },
+    {
+      "posting_id": "BPHC-ITS-001-26",
+      "url": "https://www.boston.gov/bid-listings/its-001-26",
+      "buyer": "Boston Public Health Commission ITS",
+      "scope": "Azure Local servers, installation and configuration",
+      "deadline": "2026-12-28T16:00:00-05:00",
+      "deadline_timezone_basis": "buyer-local Eastern time",
+      "budget": null,
+      "decision": "no-bid",
+      "reason": "Hardware and onsite infrastructure capacity unverified; outside target offer.",
+      "rechecked_at": "2026-12-12T01:01:11-05:00",
+      "prior_register": "2026-12-11/contracts/opportunity-register.json",
+      "fit_tag": "Adjacent",
+      "evidence_grade": "primary public notice; no verified company eligibility",
+      "submission_channel": "Electronic per issuer notice"
+    }
+  ],
+  "decision": "no qualified referral",
+  "agent_active_minutes": null,
+  "human_hours": null,
+  "discretionary_cash_spent_usd": 0,
+  "experiments_run": 0
+}

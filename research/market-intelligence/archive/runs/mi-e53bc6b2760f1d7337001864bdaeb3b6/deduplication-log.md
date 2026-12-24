@@ -1,0 +1,3 @@
+# Deduplication
+
+Matched nine authenticated D1 records to the December 8 local register by ID; all exact candidate records carried forward. Reviewed existing dated register titles, local opportunity backlog, #188/#199 comments, and #186/open GitHub backlog titles. No same buyer/job/channel found in reviewed material; live Business Hub inventory not presumed accessible. MI-012 concerns proof of work, not MI-006 insurance collection; MI-013 is new visitor interpretation, not MI-008 recording cleanup; MI-014 is repair-event intake, not MI-009 seed exchange. MI-010 is redirect acceptance, not MI-002 accessibility remediation. MI-011 is sender inventory, not MI-003 AI literacy. IDs MI-010–014 are new hypotheses; scores are not demand.

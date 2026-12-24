@@ -1,0 +1,1 @@
+Read current188/199/186 comments and all-state backlog. Stable four buyer/problem/channel IDs retained from authenticated newest D1. No new ID; no duplicate Dax184/creative182/204/277/279 or Maya185/178 pipeline. November29 weekly memo retained.
