@@ -226,3 +226,37 @@ button, input, select, textarea { font-family: inherit; }
   @keyframes demo-arrive { from { transform: translateY(12px); } to { transform: translateY(0); } }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Editorial flow: keep links and reading surfaces stationary. */
+[data-editorial-flow] :is(#services-heading,#portfolio-heading,#teams-management-heading,#service-outcomes-heading)::before {
+  content:"";display:block;width:5rem;height:4px;margin-bottom:1rem;
+  background:linear-gradient(90deg,#39638c 0 60%,transparent 60% 65%,#639692 65% 86%,transparent 86% 91%,#ca995a 91%);
+  transform-origin:left;
+}
+[data-editorial-flow] :is(a,button,summary):focus-visible {
+  outline:3px solid #174877;outline-offset:3px;box-shadow:0 0 0 4px white;
+}
+[data-editorial-flow] :is(a,button:enabled):active {filter:brightness(.88)}
+[data-editorial-flow] .project-window {
+  background:#10273b;color:white;border-radius:1.25rem;padding:0 clamp(.5rem,1.2vw,1rem) 1rem;
+  box-shadow:0 28px 52px -28px #09203d70;
+}
+.project-window a{display:block;border-radius:.75rem}
+.project-window img {border-radius:.65rem}
+.project-toolbar {display:flex;align-items:center;justify-content:space-between;gap:.75rem;min-height:3.5rem;font-size:clamp(.76rem,1.2vw,.94rem);padding:.5rem}
+.project-toolbar span:last-child{white-space:nowrap;color:#bcf1df}
+.project-window a:is(:hover,:focus-visible) .project-toolbar span:last-child{text-decoration:underline;text-underline-offset:.3em}
+@keyframes editorial-arrival {from{opacity:.85;translate:0 5px}}
+@keyframes editorial-rule {from{scale:.25 1}}
+@keyframes editorial-drift {from{translate:0 9px}to{translate:0 -9px}}
+@media(prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine) and (min-width:900px) {
+  [data-site-depth="on"] [data-editorial-flow] h1 {animation:editorial-arrival .22s ease-out}
+  @supports(animation-timeline:view()){
+    [data-site-depth="on"] [data-editorial-flow] :is(#services-heading,#portfolio-heading,#teams-management-heading,#service-outcomes-heading)::before {
+      animation:editorial-rule linear both;animation-timeline:view();animation-range:entry 0% cover 30%;
+    }
+    [data-site-depth="on"] [data-editorial-flow] :is(.project-window,figure.hero-settle){
+      animation:editorial-drift linear both;animation-timeline:view();
+    }
+  }
+}

@@ -84,7 +84,7 @@ export const dynamic = "force-dynamic";
 export default async function WorkPage() {
   const relationships = await publishedContent();
   return (
-    <main id="main-content" className="min-h-screen bg-surface"><CatalogEffects headings>
+    <main data-editorial-flow="true" id="main-content" className="min-h-screen bg-surface"><CatalogEffects headings>
       {/* --- Hero Section --- */}
       <section className="relative overflow-hidden bg-ink py-24 sm:py-32">
         <div className="absolute inset-0 opacity-40">
@@ -131,16 +131,20 @@ export default async function WorkPage() {
           </Reveal>
 
           <div className="grid gap-10">
-            <div>
-              <Image
+            <figure className="project-window">
+              <a href="/images/work/live-teams-20261105.jpg" target="_blank" rel="noopener noreferrer">
+                <span className="project-toolbar"><span>Teams Management · Public site</span><span>Full size ↗</span></span>
+                <span className="sr-only">Opens in a new tab</span>
+                <Image
                 src="/images/work/live-teams-20261105.jpg"
                 alt="Teams Management public website with property discovery and tenant services"
                 width={1440}
                 height={900}
-                className="w-full h-auto rounded-2xl border border-line shadow-sm"
+                loading="lazy" className="w-full h-auto"
                 sizes="(min-width: 1152px) 1104px, calc(100vw - 32px)"
               />
-            </div >
+              </a>
+            </figure>
             <figure className="space-y-4">
               <h3 className="text-2xl font-medium tracking-tight text-ink">Behind the scenes: Staff workspace</h3>
               <a href="/images/work/teams-management-backend-20261112.png" target="_blank" rel="noopener noreferrer" className="block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent" aria-label="View Teams Management backend dashboard at full size (opens in a new tab)">

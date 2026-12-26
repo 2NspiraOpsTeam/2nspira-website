@@ -87,7 +87,7 @@ const steps = [
 
 export default function ServicesPage() {
   return (
-    <main className={pageMain} id="main-content">
+    <main data-editorial-flow="true" className={pageMain} id="main-content">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
