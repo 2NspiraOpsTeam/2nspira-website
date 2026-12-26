@@ -43,19 +43,23 @@
     "@types/react-dom": "^19",
     "@vitejs/plugin-react": "^6.1.1",
     "@vitejs/plugin-rsc": "^0.5.34",
-    "cheerio": "^1.2.0",
+    "css-select": "^7.0.0",
+    "dom-serializer": "^3.2.0",
+    "domutils": "^4.1.2",
     "esbuild": "^0.28.1",
     "eslint": "^9",
     "eslint-config-next": "16.4.5",
+    "htmlparser2": "^12.0.0",
     "sanitize-html": "^2.17.7",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "vite": "^8.2.2",
+    "vite": "^8.4.4",
     "wrangler": "^4.130.0"
   },
   "type": "module",
   "overrides": {
-    "minimatch": "^11.0.1",
-    "fflate": "^0.8.3"
+    "minimatch": "^11.0.8",
+    "fflate": "^0.8.3",
+    "ws": "^8.23.0"
   }
 }

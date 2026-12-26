@@ -1,4 +1,7 @@
-import { load } from 'cheerio';
+import { parseDocument } from 'htmlparser2';
+import { selectAll, selectOne } from 'css-select';
+import { textContent } from 'domutils';
+import render from 'dom-serializer';
 import sanitizeHtml from 'sanitize-html';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
@@ -12,8 +15,8 @@ async function get(url) {
   return (await run('curl', ['-fsSL', '--max-time', '40', url], { maxBuffer: 20 * 1024 * 1024 })).stdout;
 }
 const source = 'https://www.2nspira.com';
-const xml = load(await get(source + '/blog-posts-sitemap.xml'), { xmlMode: true });
-const urls = xml('url > loc').map((_, el) => xml(el).text()).get();
+const xml = parseDocument(await get(source + '/blog-posts-sitemap.xml'), { xmlMode: true });
+const urls = selectAll('url > loc', xml, {xmlMode:true}).map(el => textContent(el));
 if (!urls.length) throw new Error('No published posts found');
 await mkdir(root + 'src/content/posts', { recursive: true });
 await mkdir(root + 'public/images/posts', { recursive: true });
@@ -28,35 +31,33 @@ async function localImage(url) {
   imageCache.set(url, path);
   return path;
 }
-const categoryPage = load(await get(source + '/blog/categories/trust-is-the-operating-system'));
-const categoryPosts = new Set(categoryPage('main a[href*="/post/"]').map((_,el)=>categoryPage(el).attr('href')).get());
+const categoryPage = parseDocument(await get(source + '/blog/categories/trust-is-the-operating-system'));
+const categoryPosts = new Set(selectAll('main a[href*="/post/"]', categoryPage).map(el => el.attribs.href));
 const posts = [];
 for (const url of urls) {
-  const $ = load(await get(url));
-  const metadata = $('script[type="application/ld+json"]').map((_, node) => {
-    try { return JSON.parse($(node).text()); } catch { return null; }
-  }).get().find(item => item?.['@type'] === 'BlogPosting');
-  const section = $('[data-hook="post-description"]').first();
-  if (!metadata || !section.length || section.text().trim().length < 100) throw new Error('Incomplete post: ' + url);
-  const sourceText = section.text().replace(/[\s\u200b]+/g, '');
-  const unsupported = section.find('iframe,video,audio,table').map((_,el)=>el.tagName).get();
+  const page = parseDocument(await get(url));
+  const metadata = selectAll('script[type="application/ld+json"]', page).map(node => {
+    try { return JSON.parse(textContent(node)); } catch { return null; }
+  }).find(item => item?.['@type'] === 'BlogPosting');
+  const section = selectOne('[data-hook="post-description"]', page);
+  if (!metadata || !section || textContent(section).trim().length < 100) throw new Error('Incomplete post: ' + url);
+  const sourceText = textContent(section).replace(/[\s\u200b]+/g, '');
+  const unsupported = selectAll('iframe,video,audio,table', section).map(el => el.tagName);
   if (unsupported.length) console.log('REVIEW embedded media:', url, unsupported.join(','));
-  for (const element of section.find('img').toArray()) {
-    const image = $(element);
-    const src = image.attr('src');
-    if (src) image.attr('src', await localImage(src));
-    image.attr('loading', 'lazy');
+  for (const image of selectAll('img', section)) {
+    if (image.attribs.src) image.attribs.src = await localImage(image.attribs.src);
+    image.attribs.loading = 'lazy';
   }
-  section.find('a').each((_,el) => {
-    const href = $(el).attr('href');
-    if (href?.startsWith(source + '/')) $(el).attr('href', href.slice(source.length));
-  });
-  const html = sanitizeHtml(section.html(), {
+  for (const link of selectAll('a', section)) {
+    const href = link.attribs.href;
+    if (href?.startsWith(source + '/')) link.attribs.href = href.slice(source.length);
+  }
+  const html = sanitizeHtml(render(section.children), {
     allowedTags: ['div','span','p','h2','h3','h4','h5','h6','ul','ol','li','blockquote','strong','b','em','i','u','s','a','br','hr','img','figure','figcaption','table','thead','tbody','tr','th','td','code','pre'],
     allowedAttributes: { a:['href','title'], img:['src','alt','width','height','loading'], th:['colspan','rowspan'],td:['colspan','rowspan'] },
     allowedSchemes: ['http','https','mailto'],
   });
-  if (load(html).text().replace(/[\s\u200b]+/g, '') !== sourceText) throw new Error('Text changed during sanitization: ' + url);
+  if (textContent(parseDocument(html)).replace(/[\s\u200b]+/g, '') !== sourceText) throw new Error('Text changed during sanitization: ' + url);
   const slug = new URL(url).pathname.split('/').pop();
   const categories = categoryPosts.has(url) ? ['trust-is-the-operating-system'] : [];
   const post = {
