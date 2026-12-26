@@ -97,7 +97,7 @@ export default function ServicePage({
   const isEditorial = visualTreatment === "editorial";
 
   return (
-    <main className={`${pageMain} ${isEditorial ? "overflow-hidden" : ""}`} id="main-content"><ServiceEffects>
+    <main data-editorial-flow="true" className={`${pageMain} ${isEditorial ? "overflow-hidden" : ""}`} id="main-content"><ServiceEffects>
       {jsonLd && (
         <script
           type="application/ld+json"
